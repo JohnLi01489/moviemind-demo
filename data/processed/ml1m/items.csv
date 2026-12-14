@@ -1,0 +1,3126 @@
+item_idx,movie_id,title,year,genres,pop_train
+0,1,Toy Story (1995),1995,Animation|Children's|Comedy,1637
+1,2,Jumanji (1995),1995,Adventure|Children's|Fantasy,278
+2,3,Grumpier Old Men (1995),1995,Comedy|Romance,136
+3,4,Waiting to Exhale (1995),1995,Comedy|Drama,36
+4,5,Father of the Bride Part II (1995),1995,Comedy,95
+5,6,Heat (1995),1995,Action|Crime|Thriller,647
+6,7,Sabrina (1995),1995,Comedy|Romance,207
+7,8,Tom and Huck (1995),1995,Adventure|Children's,20
+8,9,Sudden Death (1995),1995,Action,24
+9,10,GoldenEye (1995),1995,Action|Adventure|Thriller,481
+10,11,"American President, The (1995)",1995,Comedy|Drama|Romance,688
+11,12,Dracula: Dead and Loving It (1995),1995,Comedy|Horror,27
+12,13,Balto (1995),1995,Animation|Children's,44
+13,14,Nixon (1995),1995,Drama,85
+14,15,Cutthroat Island (1995),1995,Action|Adventure|Romance,29
+15,16,Casino (1995),1995,Drama|Thriller,433
+16,17,Sense and Sensibility (1995),1995,Drama|Romance,622
+17,18,Four Rooms (1995),1995,Thriller,67
+18,19,Ace Ventura: When Nature Calls (1995),1995,Comedy,70
+19,20,Money Train (1995),1995,Action,19
+20,21,Get Shorty (1995),1995,Action|Comedy|Drama,769
+21,22,Copycat (1995),1995,Crime|Drama|Thriller,173
+22,23,Assassins (1995),1995,Thriller,33
+23,24,Powder (1995),1995,Drama|Sci-Fi,246
+24,25,Leaving Las Vegas (1995),1995,Drama|Romance,595
+25,26,Othello (1995),1995,Drama,55
+26,27,Now and Then (1995),1995,Drama,16
+27,28,Persuasion (1995),1995,Romance,133
+28,29,"City of Lost Children, The (1995)",1995,Adventure|Sci-Fi,298
+29,30,Shanghai Triad (Yao a yao yao dao waipo qiao) (1995),1995,Drama,38
+30,31,Dangerous Minds (1995),1995,Drama,44
+31,32,Twelve Monkeys (1995),1995,Drama|Sci-Fi,1063
+32,34,Babe (1995),1995,Children's|Comedy|Drama,1213
+33,35,Carrington (1995),1995,Drama|Romance,28
+34,36,Dead Man Walking (1995),1995,Drama,656
+35,37,Across the Sea of Time (1995),1995,Documentary,5
+36,38,It Takes Two (1995),1995,Comedy,8
+37,39,Clueless (1995),1995,Comedy|Romance,808
+38,40,"Cry, the Beloved Country (1995)",1995,Drama,24
+39,41,Richard III (1995),1995,Drama|War,188
+40,42,Dead Presidents (1995),1995,Action|Crime|Drama,56
+41,43,Restoration (1995),1995,Drama,82
+42,44,Mortal Kombat (1995),1995,Action|Adventure,77
+43,45,To Die For (1995),1995,Comedy|Drama,270
+44,46,How to Make an American Quilt (1995),1995,Drama|Romance,54
+45,47,Seven (Se7en) (1995),1995,Crime|Thriller,880
+46,48,Pocahontas (1995),1995,Animation|Children's|Musical|Romance,121
+47,49,When Night Is Falling (1995),1995,Drama|Romance,16
+48,50,"Usual Suspects, The (1995)",1995,Crime|Thriller,1585
+49,52,Mighty Aphrodite (1995),1995,Comedy,255
+50,53,Lamerica (1994),1994,Drama,8
+51,54,"Big Green, The (1995)",1995,Children's|Comedy,8
+52,55,Georgia (1995),1995,Drama,19
+53,57,Home for the Holidays (1995),1995,Drama,46
+54,58,"Postino, Il (The Postman) (1994)",1994,Drama|Romance,376
+55,60,"Indian in the Cupboard, The (1995)",1995,Adventure|Children's|Fantasy,138
+56,61,Eye for an Eye (1996),1996,Drama|Thriller,19
+57,62,Mr. Holland's Opus (1995),1995,Drama,342
+58,63,Don't Be a Menace to South Central While Drinking Your Juice in the Hood (1996),1996,Comedy,33
+59,64,Two if by Sea (1996),1996,Comedy|Romance,5
+60,65,Bio-Dome (1996),1996,Comedy,18
+61,66,Lawnmower Man 2: Beyond Cyberspace (1996),1996,Sci-Fi|Thriller,5
+62,68,French Twist (Gazon maudit) (1995),1995,Comedy|Romance,31
+63,69,Friday (1995),1995,Comedy,186
+64,70,From Dusk Till Dawn (1996),1996,Action|Comedy|Crime|Horror|Thriller,376
+65,71,Fair Game (1995),1995,Action,11
+66,72,Kicking and Screaming (1995),1995,Comedy|Drama,57
+67,73,"Misérables, Les (1995)",1995,Drama|Musical,146
+68,74,Bed of Roses (1996),1996,Drama|Romance,40
+69,76,Screamers (1995),1995,Sci-Fi|Thriller,44
+70,77,Nico Icon (1995),1995,Documentary,21
+71,78,"Crossing Guard, The (1995)",1995,Drama,23
+72,79,"Juror, The (1996)",1996,Drama|Thriller,20
+73,80,"White Balloon, The (Badkonake Sefid ) (1995)",1995,Drama,35
+74,81,Things to Do in Denver when You're Dead (1995),1995,Crime|Drama|Romance,70
+75,82,Antonia's Line (Antonia) (1995),1995,Drama,57
+76,83,Once Upon a Time... When We Were Colored (1995),1995,Drama,19
+77,84,Last Summer in the Hamptons (1995),1995,Comedy|Drama,6
+78,85,Angels and Insects (1995),1995,Drama|Romance,98
+79,86,White Squall (1996),1996,Adventure|Drama,91
+80,87,Dunston Checks In (1996),1996,Children's|Comedy,6
+81,88,Black Sheep (1996),1996,Comedy,54
+82,89,Nick of Time (1995),1995,Action|Thriller,72
+83,92,Mary Reilly (1996),1996,Drama|Thriller,9
+84,93,Vampire in Brooklyn (1995),1995,Comedy|Romance,9
+85,94,Beautiful Girls (1996),1996,Drama,106
+86,95,Broken Arrow (1996),1996,Action|Thriller,180
+87,96,In the Bleak Midwinter (1995),1995,Comedy,10
+88,97,"Hate (Haine, La) (1995)",1995,Drama,32
+89,99,Heidi Fleiss: Hollywood Madam (1995),1995,Documentary,27
+90,100,City Hall (1996),1996,Drama|Thriller,38
+91,101,Bottle Rocket (1996),1996,Comedy,170
+92,102,Mr. Wrong (1996),1996,Comedy,4
+93,103,Unforgettable (1996),1996,Thriller,13
+94,104,Happy Gilmore (1996),1996,Comedy,389
+95,105,"Bridges of Madison County, The (1995)",1995,Drama|Romance,158
+96,106,Nobody Loves Me (Keiner liebt mich) (1994),1994,Comedy|Drama,8
+97,107,Muppet Treasure Island (1996),1996,Adventure|Children's|Comedy|Musical,102
+98,110,Braveheart (1995),1995,Action|Drama|War,1949
+99,111,Taxi Driver (1976),1976,Drama|Thriller,994
+100,112,Rumble in the Bronx (1995),1995,Action|Adventure|Crime,286
+101,113,Before and After (1996),1996,Drama|Mystery,12
+102,116,Anne Frank Remembered (1995),1995,Documentary,33
+103,117,"Young Poisoner's Handbook, The (1995)",1995,Crime,44
+104,118,If Lucy Fell (1996),1996,Comedy|Romance,23
+105,121,"Boys of St. Vincent, The (1993)",1993,Drama,30
+106,122,Boomerang (1992),1992,Comedy|Romance,42
+107,123,Chungking Express (1994),1994,Drama|Mystery|Romance,81
+108,124,"Star Maker, The (Uomo delle stelle, L') (1995)",1995,Drama,5
+109,125,Flirting With Disaster (1996),1996,Comedy,214
+110,126,"NeverEnding Story III, The (1994)",1994,Adventure|Children's|Fantasy,13
+111,128,Jupiter's Wife (1994),1994,Documentary,10
+112,129,Pie in the Sky (1995),1995,Comedy|Romance,7
+113,132,Jade (1995),1995,Thriller,13
+114,135,Down Periscope (1996),1996,Comedy,37
+115,136,From the Journals of Jean Seberg (1995),1995,Documentary,5
+116,140,Up Close and Personal (1996),1996,Drama|Romance,54
+117,141,"Birdcage, The (1996)",1996,Comedy,372
+118,144,"Brothers McMullen, The (1995)",1995,Comedy,201
+119,145,Bad Boys (1995),1995,Action,160
+120,146,"Amazing Panda Adventure, The (1995)",1995,Adventure|Children's,5
+121,147,"Basketball Diaries, The (1995)",1995,Drama,99
+122,148,"Awfully Big Adventure, An (1995)",1995,Drama,6
+123,149,Amateur (1994),1994,Crime|Drama|Thriller,30
+124,150,Apollo 13 (1995),1995,Drama,972
+125,151,Rob Roy (1995),1995,Drama|Romance|War,319
+126,152,"Addiction, The (1995)",1995,Horror,21
+127,153,Batman Forever (1995),1995,Action|Adventure|Comedy|Crime,154
+128,154,Belle de jour (1967),1967,Drama,104
+129,155,Beyond Rangoon (1995),1995,Drama|War,44
+130,156,Blue in the Face (1995),1995,Comedy,32
+131,157,Canadian Bacon (1994),1994,Comedy|War,52
+132,158,Casper (1995),1995,Adventure|Children's,78
+133,159,Clockers (1995),1995,Drama,48
+134,160,Congo (1995),1995,Action|Adventure|Mystery|Sci-Fi,57
+135,161,Crimson Tide (1995),1995,Drama|Thriller|War,476
+136,162,Crumb (1994),1994,Documentary,364
+137,163,Desperado (1995),1995,Action|Romance|Thriller,271
+138,164,Devil in a Blue Dress (1995),1995,Crime|Film-Noir|Mystery|Thriller,209
+139,165,Die Hard: With a Vengeance (1995),1995,Action|Thriller,458
+140,166,"Doom Generation, The (1995)",1995,Comedy|Drama,15
+141,168,First Knight (1995),1995,Action|Adventure|Drama|Romance,120
+142,169,Free Willy 2: The Adventure Home (1995),1995,Adventure|Children's|Drama,8
+143,170,Hackers (1995),1995,Action|Crime|Thriller,117
+144,171,Jeffrey (1995),1995,Comedy,55
+145,172,Johnny Mnemonic (1995),1995,Action|Sci-Fi|Thriller,88
+146,173,Judge Dredd (1995),1995,Action|Adventure|Sci-Fi,72
+147,174,Jury Duty (1995),1995,Comedy,14
+148,175,Kids (1995),1995,Drama,119
+149,176,Living in Oblivion (1995),1995,Comedy,149
+150,177,Lord of Illusions (1995),1995,Horror,39
+151,178,Love & Human Remains (1993),1993,Comedy,10
+152,180,Mallrats (1995),1995,Comedy,251
+153,181,Mighty Morphin Power Rangers: The Movie (1995),1995,Action|Children's,6
+154,182,Moonlight and Valentino (1995),1995,Drama|Romance,18
+155,183,Mute Witness (1994),1994,Thriller,16
+156,184,Nadja (1994),1994,Drama,10
+157,185,"Net, The (1995)",1995,Sci-Fi|Thriller,149
+158,186,Nine Months (1995),1995,Comedy,44
+159,187,Party Girl (1995),1995,Comedy,42
+160,188,"Prophecy, The (1995)",1995,Horror,79
+161,189,Reckless (1995),1995,Comedy,7
+162,190,Safe (1995),1995,Thriller,64
+163,191,"Scarlet Letter, The (1995)",1995,Drama,12
+164,193,Showgirls (1995),1995,Drama,22
+165,194,Smoke (1995),1995,Drama,137
+166,195,Something to Talk About (1995),1995,Comedy|Drama|Romance,33
+167,196,Species (1995),1995,Horror|Sci-Fi,140
+168,197,"Stars Fell on Henrietta, The (1995)",1995,Drama,5
+169,198,Strange Days (1995),1995,Action|Crime|Sci-Fi,264
+170,199,"Umbrellas of Cherbourg, The (Parapluies de Cherbourg, Les) (1964)",1964,Drama|Musical,80
+171,201,Three Wishes (1995),1995,Drama,8
+172,202,Total Eclipse (1995),1995,Drama|Romance,7
+173,203,"To Wong Foo, Thanks for Everything! Julie Newmar (1995)",1995,Comedy,76
+174,204,Under Siege 2: Dark Territory (1995),1995,Action,62
+175,205,Unstrung Heroes (1995),1995,Comedy|Drama,49
+176,206,Unzipped (1995),1995,Documentary,52
+177,207,"Walk in the Clouds, A (1995)",1995,Drama|Romance,92
+178,208,Waterworld (1995),1995,Action|Adventure,149
+179,209,White Man's Burden (1995),1995,Drama,9
+180,210,Wild Bill (1995),1995,Western,12
+181,211,"Browning Version, The (1994)",1994,Drama,20
+182,213,Burnt By the Sun (Utomlyonnye solntsem) (1994),1994,Drama,94
+183,214,Before the Rain (Pred dozhdot) (1994),1994,Drama,23
+184,215,Before Sunrise (1995),1995,Drama|Romance,105
+185,216,Billy Madison (1995),1995,Comedy,138
+186,217,"Babysitter, The (1995)",1995,Drama|Thriller,12
+187,218,Boys on the Side (1995),1995,Comedy|Drama,66
+188,219,"Cure, The (1995)",1995,Drama,9
+189,222,Circle of Friends (1995),1995,Drama|Romance,180
+190,223,Clerks (1994),1994,Comedy,997
+191,224,Don Juan DeMarco (1995),1995,Comedy|Drama|Romance,173
+192,225,Disclosure (1994),1994,Drama|Thriller,96
+193,227,Drop Zone (1994),1994,Action,25
+194,229,Death and the Maiden (1994),1994,Drama|Thriller,56
+195,230,Dolores Claiborne (1994),1994,Drama|Thriller,178
+196,231,Dumb & Dumber (1994),1994,Comedy,286
+197,232,Eat Drink Man Woman (1994),1994,Comedy|Drama,272
+198,233,Exotica (1994),1994,Drama,135
+199,234,Exit to Eden (1994),1994,Comedy,22
+200,235,Ed Wood (1994),1994,Comedy|Drama,581
+201,236,French Kiss (1995),1995,Comedy|Romance,129
+202,237,Forget Paris (1995),1995,Comedy|Romance,72
+203,238,Far From Home: The Adventures of Yellow Dog (1995),1995,Adventure|Children's,9
+204,239,"Goofy Movie, A (1995)",1995,Animation|Children's|Comedy|Romance,50
+205,240,Hideaway (1995),1995,Thriller,8
+206,241,Fluke (1995),1995,Children's|Drama,11
+207,242,Farinelli: il castrato (1994),1994,Drama|Musical,47
+208,246,Hoop Dreams (1994),1994,Documentary,581
+209,247,Heavenly Creatures (1994),1994,Drama|Fantasy|Romance|Thriller,328
+210,248,Houseguest (1994),1994,Comedy,38
+211,249,Immortal Beloved (1994),1994,Drama|Romance,165
+212,250,Heavyweights (1994),1994,Children's|Comedy,5
+213,251,"Hunted, The (1995)",1995,Action,8
+214,252,I.Q. (1994),1994,Comedy|Romance,141
+215,253,Interview with the Vampire (1994),1994,Drama|Horror,392
+216,254,Jefferson in Paris (1995),1995,Drama,11
+217,255,"Jerky Boys, The (1994)",1994,Comedy,7
+218,256,Junior (1994),1994,Comedy|Sci-Fi,47
+219,257,Just Cause (1995),1995,Mystery|Thriller,50
+220,258,"Kid in King Arthur's Court, A (1995)",1995,Adventure|Children's|Comedy|Fantasy|Romance,31
+221,259,Kiss of Death (1995),1995,Crime|Drama|Thriller,28
+222,260,Star Wars: Episode IV - A New Hope (1977),1977,Action|Adventure|Fantasy|Sci-Fi,2595
+223,261,Little Women (1994),1994,Drama,166
+224,262,"Little Princess, A (1995)",1995,Children's|Drama,118
+225,263,Ladybird Ladybird (1994),1994,Drama,23
+226,265,Like Water for Chocolate (Como agua para chocolate) (1992),1992,Drama|Romance,542
+227,266,Legends of the Fall (1994),1994,Drama|Romance|War|Western,345
+228,267,Major Payne (1994),1994,Comedy,38
+229,268,Little Odessa (1994),1994,Drama,26
+230,269,My Crazy Life (Mi vida loca) (1993),1993,Drama,30
+231,270,Love Affair (1994),1994,Drama|Romance,28
+232,271,Losing Isaiah (1995),1995,Drama,25
+233,272,"Madness of King George, The (1994)",1994,Drama,243
+234,273,Mary Shelley's Frankenstein (1994),1994,Drama|Horror,72
+235,275,Mixed Nuts (1994),1994,Comedy,14
+236,276,Milk Money (1994),1994,Comedy|Romance,45
+237,277,Miracle on 34th Street (1994),1994,Drama,63
+238,278,Miami Rhapsody (1995),1995,Comedy,7
+239,279,My Family (1995),1995,Drama,30
+240,280,Murder in the First (1995),1995,Drama|Thriller,125
+241,281,Nobody's Fool (1994),1994,Drama,129
+242,282,Nell (1994),1994,Drama,90
+243,283,New Jersey Drive (1995),1995,Crime|Drama,7
+244,288,Natural Born Killers (1994),1994,Action|Thriller,300
+245,289,Only You (1994),1994,Comedy|Romance,67
+246,290,Once Were Warriors (1994),1994,Crime|Drama,117
+247,291,Poison Ivy II (1995),1995,Thriller,5
+248,292,Outbreak (1995),1995,Action|Drama|Thriller,297
+249,293,"Professional, The (a.k.a. Leon: The Professional) (1994)",1994,Crime|Drama|Romance|Thriller,722
+250,294,"Perez Family, The (1995)",1995,Comedy|Romance,16
+251,295,"Pyromaniac's Love Story, A (1995)",1995,Comedy|Romance,5
+252,296,Pulp Fiction (1994),1994,Crime|Drama,1740
+253,297,Panther (1995),1995,Drama,13
+254,298,Pushing Hands (1992),1992,Comedy,19
+255,299,Priest (1994),1994,Drama,90
+256,300,Quiz Show (1994),1994,Drama,463
+257,301,Picture Bride (1995),1995,Drama|Romance,19
+258,302,Queen Margot (La Reine Margot) (1994),1994,Drama|Romance,56
+259,303,"Quick and the Dead, The (1995)",1995,Action|Adventure|Western,126
+260,304,Roommates (1995),1995,Comedy|Drama,14
+261,305,Ready to Wear (Pret-A-Porter) (1994),1994,Comedy,20
+262,306,Three Colors: Red (1994),1994,Drama,269
+263,307,Three Colors: Blue (1993),1993,Drama,189
+264,308,Three Colors: White (1994),1994,Drama,147
+265,309,"Red Firecracker, Green Firecracker (1994)",1994,Drama,32
+266,312,Stuart Saves His Family (1995),1995,Comedy,19
+267,313,"Swan Princess, The (1994)",1994,Animation|Children's,15
+268,314,"Secret of Roan Inish, The (1994)",1994,Drama,199
+269,315,"Specialist, The (1994)",1994,Action,42
+270,316,Stargate (1994),1994,Action|Adventure|Sci-Fi,579
+271,317,"Santa Clause, The (1994)",1994,Children's|Comedy|Fantasy,262
+272,318,"Shawshank Redemption, The (1994)",1994,Drama,2016
+273,319,Shallow Grave (1994),1994,Thriller,195
+274,320,Suture (1993),1993,Film-Noir|Thriller,14
+275,321,Strawberry and Chocolate (Fresa y chocolate) (1993),1993,Drama,39
+276,322,Swimming with Sharks (1995),1995,Comedy|Drama,123
+277,324,"Sum of Us, The (1994)",1994,Comedy,24
+278,325,National Lampoon's Senior Trip (1995),1995,Comedy,8
+279,326,To Live (Huozhe) (1994),1994,Drama,49
+280,327,Tank Girl (1995),1995,Action|Comedy|Musical|Sci-Fi,90
+281,328,Tales From the Crypt Presents: Demon Knight (1995),1995,Horror,56
+282,329,Star Trek: Generations (1994),1994,Action|Adventure|Sci-Fi,449
+283,330,Tales from the Hood (1995),1995,Comedy|Horror,34
+284,331,Tom & Viv (1994),1994,Drama,5
+285,332,Village of the Damned (1995),1995,Horror|Sci-Fi,27
+286,333,Tommy Boy (1995),1995,Comedy,220
+287,334,Vanya on 42nd Street (1994),1994,Drama,77
+288,335,"Underneath, The (1995)",1995,Mystery|Thriller,22
+289,336,"Walking Dead, The (1995)",1995,Drama|War,6
+290,337,What's Eating Gilbert Grape (1993),1993,Drama,466
+291,338,Virtuosity (1995),1995,Sci-Fi|Thriller,55
+292,339,While You Were Sleeping (1995),1995,Comedy|Romance,336
+293,340,"War, The (1994)",1994,Adventure|Drama,34
+294,341,Double Happiness (1994),1994,Drama,19
+295,342,Muriel's Wedding (1994),1994,Comedy|Romance,319
+296,343,"Baby-Sitters Club, The (1995)",1995,Children's,7
+297,344,Ace Ventura: Pet Detective (1994),1994,Comedy,312
+298,345,"Adventures of Priscilla, Queen of the Desert, The (1994)",1994,Comedy|Drama,311
+299,346,Backbeat (1993),1993,Drama|Musical,66
+300,347,Bitter Moon (1992),1992,Drama,20
+301,348,Bullets Over Broadway (1994),1994,Comedy,284
+302,349,Clear and Present Danger (1994),1994,Action|Adventure|Thriller,681
+303,350,"Client, The (1994)",1994,Drama|Mystery|Thriller,229
+304,351,"Corrina, Corrina (1994)",1994,Comedy|Drama|Romance,119
+305,352,Crooklyn (1994),1994,Comedy,42
+306,353,"Crow, The (1994)",1994,Action|Romance|Thriller,366
+307,354,Cobb (1994),1994,Drama,25
+308,355,"Flintstones, The (1994)",1994,Children's|Comedy,31
+309,356,Forrest Gump (1994),1994,Comedy|Romance|War,1640
+310,357,Four Weddings and a Funeral (1994),1994,Comedy|Romance,781
+311,358,Higher Learning (1995),1995,Drama,53
+312,359,I Like It Like That (1994),1994,Comedy|Drama|Romance,5
+313,360,I Love Trouble (1994),1994,Action|Comedy,23
+314,361,It Could Happen to You (1994),1994,Drama|Romance,124
+315,362,"Jungle Book, The (1994)",1994,Adventure|Children's|Romance,107
+316,363,"Wonderful, Horrible Life of Leni Riefenstahl, The (Die Macht der Bilder) (1993)",1993,Documentary,54
+317,364,"Lion King, The (1994)",1994,Animation|Children's|Musical,747
+318,365,Little Buddha (1993),1993,Drama,29
+319,366,Wes Craven's New Nightmare (1994),1994,Horror,81
+320,367,"Mask, The (1994)",1994,Comedy|Crime|Fantasy,500
+321,368,Maverick (1994),1994,Action|Comedy|Western,413
+322,369,Mrs. Parker and the Vicious Circle (1994),1994,Drama,23
+323,370,Naked Gun 33 1/3: The Final Insult (1994),1994,Comedy,108
+324,371,"Paper, The (1994)",1994,Comedy|Drama,77
+325,372,Reality Bites (1994),1994,Comedy|Drama,153
+326,373,Red Rock West (1992),1992,Thriller,174
+327,374,Richie Rich (1994),1994,Children's|Comedy,19
+328,375,Safe Passage (1994),1994,Drama,7
+329,376,"River Wild, The (1994)",1994,Action|Thriller,134
+330,377,Speed (1994),1994,Action|Romance|Thriller,919
+331,378,Speechless (1994),1994,Comedy|Romance,37
+332,379,Timecop (1994),1994,Action|Sci-Fi,117
+333,380,True Lies (1994),1994,Action|Adventure|Comedy|Romance,802
+334,381,When a Man Loves a Woman (1994),1994,Drama,86
+335,382,Wolf (1994),1994,Drama|Horror,85
+336,383,Wyatt Earp (1994),1994,Western,112
+337,384,Bad Company (1995),1995,Action,11
+338,386,S.F.W. (1994),1994,Drama,9
+339,387,"Low Down Dirty Shame, A (1994)",1994,Action|Comedy,23
+340,388,Boys Life (1995),1995,Drama,59
+341,389,"Colonel Chabert, Le (1994)",1994,Drama|Romance|War,13
+342,390,Faster Pussycat! Kill! Kill! (1965),1965,Action|Comedy|Drama,31
+343,391,Jason's Lyric (1994),1994,Crime|Drama,15
+344,392,"Secret Adventures of Tom Thumb, The (1993)",1993,Adventure|Children's,8
+345,393,Street Fighter (1994),1994,Action,6
+346,394,Coldblooded (1995),1995,Action,9
+347,405,Highlander III: The Sorcerer (1994),1994,Action|Sci-Fi,22
+348,406,Federal Hill (1994),1994,Drama,6
+349,407,In the Mouth of Madness (1995),1995,Horror|Thriller,65
+350,408,8 Seconds (1994),1994,Drama,30
+351,409,Above the Rim (1994),1994,Drama,15
+352,410,Addams Family Values (1993),1993,Comedy,133
+353,412,"Age of Innocence, The (1993)",1993,Drama,154
+354,413,Airheads (1994),1994,Comedy,42
+355,414,"Air Up There, The (1994)",1994,Comedy,21
+356,415,Another Stakeout (1993),1993,Comedy|Thriller,22
+357,416,Bad Girls (1994),1994,Western,10
+358,417,Barcelona (1994),1994,Comedy|Romance,107
+359,418,Being Human (1993),1993,Drama,6
+360,419,"Beverly Hillbillies, The (1993)",1993,Comedy,15
+361,420,Beverly Hills Cop III (1994),1994,Action|Comedy,59
+362,421,Black Beauty (1994),1994,Adventure|Children's,42
+363,422,Blink (1994),1994,Thriller,20
+364,423,Blown Away (1994),1994,Action|Thriller,76
+365,424,Blue Chips (1994),1994,Drama,14
+366,425,Blue Sky (1994),1994,Drama|Romance,59
+367,426,Body Snatchers (1993),1993,Horror|Sci-Fi|Thriller,88
+368,427,Boxing Helena (1993),1993,Mystery|Romance|Thriller,27
+369,428,"Bronx Tale, A (1993)",1993,Drama,192
+370,429,Cabin Boy (1994),1994,Comedy,33
+371,431,Carlito's Way (1993),1993,Crime|Drama,228
+372,432,City Slickers II: The Legend of Curly's Gold (1994),1994,Comedy|Western,59
+373,433,Clean Slate (1994),1994,Comedy,7
+374,434,Cliffhanger (1993),1993,Action|Adventure|Crime,242
+375,435,Coneheads (1993),1993,Comedy|Sci-Fi,110
+376,436,Color of Night (1994),1994,Drama|Thriller,31
+377,438,"Cowboy Way, The (1994)",1994,Action|Comedy,29
+378,440,Dave (1993),1993,Comedy|Romance,631
+379,441,Dazed and Confused (1993),1993,Comedy,381
+380,442,Demolition Man (1993),1993,Action|Sci-Fi,203
+381,443,"Endless Summer 2, The (1994)",1994,Documentary,14
+382,444,Even Cowgirls Get the Blues (1993),1993,Comedy|Romance,11
+383,445,Fatal Instinct (1993),1993,Comedy,20
+384,446,Farewell My Concubine (1993),1993,Drama|Romance,196
+385,448,Fearless (1993),1993,Drama,128
+386,449,Fear of a Black Hat (1993),1993,Comedy,45
+387,450,With Honors (1994),1994,Comedy|Drama,91
+388,451,Flesh and Bone (1993),1993,Drama|Mystery|Romance,37
+389,452,Widows' Peak (1994),1994,Drama,18
+390,453,For Love or Money (1993),1993,Comedy,22
+391,454,"Firm, The (1993)",1993,Drama|Thriller,455
+392,455,Free Willy (1993),1993,Adventure|Children's|Drama,51
+393,456,Fresh (1994),1994,Drama,67
+394,457,"Fugitive, The (1993)",1993,Action|Thriller,1592
+395,458,Geronimo: An American Legend (1993),1993,Drama|Western,35
+396,459,"Getaway, The (1994)",1994,Action,36
+397,461,Go Fish (1994),1994,Drama|Romance,38
+398,462,"Good Man in Africa, A (1994)",1994,Action|Adventure,5
+399,463,Guilty as Sin (1993),1993,Crime|Drama|Thriller,10
+400,464,Hard Target (1993),1993,Action|Adventure|Crime|Thriller,48
+401,465,Heaven & Earth (1993),1993,Action|Drama|War,48
+402,466,Hot Shots! Part Deux (1993),1993,Action|Comedy|War,143
+403,467,Live Nude Girls (1995),1995,Comedy,23
+404,468,"Englishman Who Went Up a Hill, But Came Down a Mountain, The (1995)",1995,Comedy|Romance,143
+405,469,"House of the Spirits, The (1993)",1993,Drama|Romance,21
+406,471,"Hudsucker Proxy, The (1994)",1994,Comedy|Romance,351
+407,472,I'll Do Anything (1994),1994,Comedy|Drama,10
+408,473,In the Army Now (1994),1994,Comedy|War,14
+409,474,In the Line of Fire (1993),1993,Action|Thriller,671
+410,475,In the Name of the Father (1993),1993,Drama,227
+411,476,"Inkwell, The (1994)",1994,Comedy|Drama,8
+412,477,What's Love Got to Do with It? (1993),1993,Drama,103
+413,479,Judgment Night (1993),1993,Action,29
+414,480,Jurassic Park (1993),1993,Action|Adventure|Sci-Fi,1694
+415,481,Kalifornia (1993),1993,Drama|Thriller,138
+416,482,Killing Zoe (1994),1994,Thriller,88
+417,483,King of the Hill (1993),1993,Drama,46
+418,484,Lassie (1994),1994,Adventure|Children's,7
+419,485,Last Action Hero (1993),1993,Action|Comedy,83
+420,486,Life with Mikey (1993),1993,Comedy,17
+421,487,Lightning Jack (1994),1994,Comedy|Western,14
+422,488,M. Butterfly (1993),1993,Drama,18
+423,489,Made in America (1993),1993,Comedy,11
+424,490,Malice (1993),1993,Thriller,86
+425,491,"Man Without a Face, The (1993)",1993,Drama,92
+426,492,Manhattan Murder Mystery (1993),1993,Comedy|Mystery,213
+427,493,Menace II Society (1993),1993,Action|Crime|Drama,175
+428,494,Executive Decision (1996),1996,Action|Thriller,193
+429,495,In the Realm of the Senses (Ai no corrida) (1976),1976,Drama,22
+430,496,What Happened Was... (1994),1994,Comedy|Drama|Romance,15
+431,497,Much Ado About Nothing (1993),1993,Comedy|Romance,487
+432,498,Mr. Jones (1993),1993,Drama|Romance,12
+433,499,Mr. Wonderful (1993),1993,Comedy|Romance,8
+434,500,Mrs. Doubtfire (1993),1993,Comedy,398
+435,501,Naked (1993),1993,Drama,50
+436,502,"Next Karate Kid, The (1994)",1994,Action|Children's,10
+437,503,"New Age, The (1994)",1994,Drama,8
+438,504,No Escape (1994),1994,Action|Sci-Fi,53
+439,505,North (1994),1994,Comedy,10
+440,506,Orlando (1993),1993,Drama,62
+441,507,"Perfect World, A (1993)",1993,Action|Drama,166
+442,508,Philadelphia (1993),1993,Drama,390
+443,509,"Piano, The (1993)",1993,Drama|Romance,380
+444,510,Poetic Justice (1993),1993,Drama,5
+445,511,"Program, The (1993)",1993,Action|Drama,54
+446,512,Robert A. Heinlein's The Puppet Masters (1994),1994,Horror|Sci-Fi,49
+447,513,Radioland Murders (1994),1994,Comedy|Mystery|Romance,26
+448,514,"Ref, The (1994)",1994,Comedy,190
+449,515,"Remains of the Day, The (1993)",1993,Drama,319
+450,516,Renaissance Man (1994),1994,Comedy|Drama|War,62
+451,517,Rising Sun (1993),1993,Action|Drama|Mystery,137
+452,518,"Road to Wellville, The (1994)",1994,Comedy,26
+453,519,Robocop 3 (1993),1993,Sci-Fi|Thriller,11
+454,520,Robin Hood: Men in Tights (1993),1993,Comedy,121
+455,521,Romeo Is Bleeding (1993),1993,Crime|Thriller,58
+456,522,Romper Stomper (1992),1992,Action|Drama,47
+457,523,Ruby in Paradise (1993),1993,Drama,70
+458,524,Rudy (1993),1993,Drama,262
+459,525,"Saint of Fort Washington, The (1993)",1993,Drama,9
+460,527,Schindler's List (1993),1993,Drama|War,2040
+461,528,"Scout, The (1994)",1994,Drama,11
+462,529,Searching for Bobby Fischer (1993),1993,Drama,520
+463,531,"Secret Garden, The (1993)",1993,Children's|Drama,213
+464,532,Serial Mom (1994),1994,Comedy|Crime|Horror,153
+465,533,"Shadow, The (1994)",1994,Action,46
+466,534,Shadowlands (1993),1993,Drama|Romance,191
+467,535,Short Cuts (1993),1993,Drama,201
+468,536,"Simple Twist of Fate, A (1994)",1994,Drama,24
+469,537,Sirens (1994),1994,Comedy|Drama,65
+470,538,Six Degrees of Separation (1993),1993,Drama,200
+471,539,Sleepless in Seattle (1993),1993,Comedy|Romance,612
+472,540,Sliver (1993),1993,Thriller,14
+473,541,Blade Runner (1982),1982,Film-Noir|Sci-Fi,1451
+474,542,Son in Law (1993),1993,Comedy,50
+475,543,So I Married an Axe Murderer (1993),1993,Comedy|Romance|Thriller,325
+476,544,Striking Distance (1993),1993,Action,23
+477,546,Super Mario Bros. (1993),1993,Action|Adventure|Children's|Sci-Fi,24
+478,547,Surviving the Game (1994),1994,Action|Adventure|Thriller,37
+479,548,Terminal Velocity (1994),1994,Action,21
+480,549,Thirty-Two Short Films About Glenn Gould (1993),1993,Documentary,100
+481,550,Threesome (1994),1994,Comedy|Romance,58
+482,551,"Nightmare Before Christmas, The (1993)",1993,Children's|Comedy|Musical,608
+483,552,"Three Musketeers, The (1993)",1993,Action|Adventure|Comedy,216
+484,553,Tombstone (1993),1993,Western,362
+485,554,Trial by Jury (1994),1994,Thriller,5
+486,555,True Romance (1993),1993,Action|Crime|Romance,458
+487,556,"War Room, The (1993)",1993,Documentary,114
+488,558,"Pagemaster, The (1994)",1994,Action|Adventure|Animation|Children's|Fantasy,33
+489,560,"Beans of Egypt, Maine, The (1994)",1994,Drama,5
+490,561,Killer (Bulletproof Heart) (1994),1994,Thriller,8
+491,562,Welcome to the Dollhouse (1995),1995,Comedy|Drama,317
+492,563,Germinal (1993),1993,Drama,7
+493,564,Chasers (1994),1994,Comedy,6
+494,565,Cronos (1992),1992,Horror,24
+495,567,Kika (1993),1993,Drama,7
+496,568,Bhaji on the Beach (1993),1993,Comedy|Drama,27
+497,569,Little Big League (1994),1994,Children's|Comedy,30
+498,570,"Slingshot, The (Kådisbellan ) (1993)",1993,Comedy|Drama,10
+499,571,"Wedding Gift, The (1994)",1994,Drama,19
+500,573,"Ciao, Professore! (Io speriamo che me la cavo ) (1993)",1993,Drama,11
+501,574,Spanking the Monkey (1994),1994,Comedy|Drama,92
+502,575,"Little Rascals, The (1994)",1994,Children's|Comedy,29
+503,577,Andre (1994),1994,Adventure|Children's,20
+504,580,Princess Caraboo (1994),1994,Drama,26
+505,581,"Celluloid Closet, The (1995)",1995,Documentary,109
+506,583,Dear Diary (Caro Diario) (1994),1994,Comedy|Drama,16
+507,585,"Brady Bunch Movie, The (1995)",1995,Comedy,128
+508,586,Home Alone (1990),1990,Children's|Comedy,256
+509,587,Ghost (1990),1990,Comedy|Romance|Thriller,593
+510,588,Aladdin (1992),1992,Animation|Children's|Comedy|Musical,893
+511,589,Terminator 2: Judgment Day (1991),1991,Action|Sci-Fi|Thriller,2024
+512,590,Dances with Wolves (1990),1990,Adventure|Drama|Western,994
+513,592,Batman (1989),1989,Action|Adventure|Crime|Drama,813
+514,593,"Silence of the Lambs, The (1991)",1991,Drama|Thriller,2227
+515,594,Snow White and the Seven Dwarfs (1937),1937,Animation|Children's|Musical,504
+516,595,Beauty and the Beast (1991),1991,Animation|Children's|Musical,718
+517,596,Pinocchio (1940),1940,Animation|Children's,315
+518,597,Pretty Woman (1990),1990,Comedy|Romance,622
+519,598,Window to Paris (1994),1994,Comedy,6
+520,599,"Wild Bunch, The (1969)",1969,Western,209
+521,600,Love and a .45 (1994),1994,Thriller,13
+522,602,"Great Day in Harlem, A (1994)",1994,Documentary,29
+523,603,"Bye Bye, Love (1995)",1995,Comedy,18
+524,605,One Fine Day (1996),1996,Drama|Romance,93
+525,606,Candyman: Farewell to the Flesh (1995),1995,Horror,10
+526,608,Fargo (1996),1996,Crime|Drama|Thriller,2040
+527,609,Homeward Bound II: Lost in San Francisco (1996),1996,Adventure|Children's,17
+528,610,Heavy Metal (1981),1981,Action|Adventure|Animation|Horror|Sci-Fi,316
+529,611,Hellraiser: Bloodline (1996),1996,Action|Horror|Sci-Fi,45
+530,612,"Pallbearer, The (1996)",1996,Comedy,10
+531,613,Jane Eyre (1996),1996,Drama|Romance,49
+532,615,Bread and Chocolate (Pane e cioccolata) (1973),1973,Drama,53
+533,616,"Aristocats, The (1970)",1970,Animation|Children's,132
+534,617,"Flower of My Secret, The (La Flor de Mi Secreto) (1995)",1995,Drama,8
+535,619,Ed (1996),1996,Comedy,7
+536,621,My Favorite Season (1993),1993,Drama,24
+537,627,"Last Supper, The (1995)",1995,Drama|Thriller,66
+538,628,Primal Fear (1996),1996,Drama|Thriller,345
+539,631,All Dogs Go to Heaven 2 (1996),1996,Animation|Children's|Musical,11
+540,632,Land and Freedom (Tierra y libertad) (1995),1995,War,10
+541,633,Denise Calls Up (1995),1995,Comedy,11
+542,635,"Family Thing, A (1996)",1996,Comedy|Drama,39
+543,637,Sgt. Bilko (1996),1996,Comedy,31
+544,638,Jack and Sarah (1995),1995,Romance,9
+545,639,Girl 6 (1996),1996,Comedy,20
+546,640,Diabolique (1996),1996,Drama|Thriller,12
+547,645,Nelly & Monsieur Arnaud (1995),1995,Drama,10
+548,647,Courage Under Fire (1996),1996,Drama|War,233
+549,648,Mission: Impossible (1996),1996,Action|Adventure|Mystery,746
+550,649,Cold Fever (Á köldum klaka) (1994),1994,Comedy|Drama,12
+551,650,Moll Flanders (1996),1996,Drama,46
+552,653,Dragonheart (1996),1996,Action|Adventure|Fantasy,243
+553,656,Eddie (1996),1996,Comedy,8
+554,659,Purple Noon (1960),1960,Crime|Thriller,15
+555,661,James and the Giant Peach (1996),1996,Animation|Children's|Musical,267
+556,662,Fear (1996),1996,Thriller,42
+557,663,Kids in the Hall: Brain Candy (1996),1996,Comedy,133
+558,665,Underground (1995),1995,War,22
+559,667,Bloodsport 2 (1995),1995,Action,5
+560,668,Pather Panchali (1955),1955,Drama,37
+561,669,Aparajito (1956),1956,Drama,19
+562,670,"World of Apu, The (Apur Sansar) (1959)",1959,Drama,48
+563,671,Mystery Science Theater 3000: The Movie (1996),1996,Comedy|Sci-Fi,289
+564,673,Space Jam (1996),1996,Adventure|Animation|Children's|Comedy|Fantasy,97
+565,674,Barbarella (1968),1968,Adventure|Sci-Fi,133
+566,678,Some Folks Call It a Sling Blade (1993),1993,Drama|Thriller,251
+567,680,Alphaville (1965),1965,Sci-Fi,28
+568,681,Clean Slate (Coup de Torchon) (1981),1981,Crime,11
+569,685,It's My Party (1995),1995,Drama,13
+570,688,Operation Dumbo Drop (1995),1995,Action|Adventure|Comedy|War,21
+571,691,Mrs. Winterbourne (1996),1996,Comedy|Romance,43
+572,692,Solo (1996),1996,Action|Sci-Fi|Thriller,13
+573,694,"Substitute, The (1996)",1996,Action,26
+574,695,True Crime (1995),1995,Mystery|Thriller,50
+575,697,Feeling Minnesota (1996),1996,Drama|Romance,15
+576,700,Angus (1995),1995,Comedy,63
+577,702,Faces (1968),1968,Drama,15
+578,704,"Quest, The (1996)",1996,Action|Adventure,8
+579,705,Cosi (1996),1996,Comedy,27
+580,707,Mulholland Falls (1996),1996,Crime|Film-Noir|Thriller,90
+581,708,"Truth About Cats & Dogs, The (1996)",1996,Comedy|Romance,334
+582,709,Oliver & Company (1988),1988,Animation|Children's,52
+583,710,Celtic Pride (1996),1996,Comedy,5
+584,711,Flipper (1996),1996,Adventure|Children's,8
+585,714,Dead Man (1995),1995,Western,101
+586,715,"Horseman on the Roof, The (Hussard sur le toit, Le) (1995)",1995,Drama,31
+587,716,Switchblade Sisters (1975),1975,Crime,6
+588,718,"Visitors, The (Les Visiteurs) (1993)",1993,Comedy|Sci-Fi,19
+589,719,Multiplicity (1996),1996,Comedy,65
+590,720,Wallace & Gromit: The Best of Aardman Animation (1996),1996,Animation,389
+591,722,"Haunted World of Edward D. Wood Jr., The (1995)",1995,Documentary,18
+592,724,"Craft, The (1996)",1996,Drama|Horror,138
+593,725,"Great White Hype, The (1996)",1996,Comedy,21
+594,728,Cold Comfort Farm (1995),1995,Comedy,138
+595,731,Heaven's Prisoners (1996),1996,Mystery|Thriller,10
+596,733,"Rock, The (1996)",1996,Action|Adventure|Thriller,817
+597,735,Cemetery Man (Dellamorte Dellamore) (1994),1994,Comedy|Horror,52
+598,736,Twister (1996),1996,Action|Adventure|Romance|Thriller,445
+599,737,Barb Wire (1996),1996,Action|Sci-Fi,32
+600,741,Ghost in the Shell (Kokaku kidotai) (1995),1995,Animation|Sci-Fi,238
+601,742,Thinner (1996),1996,Horror|Thriller,33
+602,743,Spy Hard (1996),1996,Comedy,22
+603,745,"Close Shave, A (1995)",1995,Animation|Comedy|Thriller,602
+604,746,Force of Evil (1948),1948,Film-Noir,21
+605,747,"Stupids, The (1996)",1996,Comedy,8
+606,748,"Arrival, The (1996)",1996,Action|Sci-Fi|Thriller,144
+607,750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),1963,Sci-Fi|War,1196
+608,751,Careful (1992),1992,Comedy,8
+609,753,"Month by the Lake, A (1995)",1995,Comedy|Drama,13
+610,754,Gold Diggers: The Secret of Bear Mountain (1995),1995,Adventure|Children's,5
+611,755,Kim (1950),1950,Children's|Drama,7
+612,759,Maya Lin: A Strong Clear Vision (1994),1994,Documentary,46
+613,760,Stalingrad (1993),1993,War,15
+614,761,"Phantom, The (1996)",1996,Adventure,29
+615,762,Striptease (1996),1996,Comedy|Crime,32
+616,764,Heavy (1995),1995,Drama|Romance,28
+617,765,Jack (1996),1996,Comedy|Drama,37
+618,766,I Shot Andy Warhol (1996),1996,Drama,55
+619,767,"Grass Harp, The (1995)",1995,Drama,8
+620,769,Marlene Dietrich: Shadow and Light (1996),1996,Documentary,6
+621,771,"Vie est belle, La (Life is Rosey) (1987)",1987,Comedy|Drama,11
+622,778,Trainspotting (1996),1996,Drama,559
+623,779,'Til There Was You (1997),1997,Drama|Romance,12
+624,780,Independence Day (ID4) (1996),1996,Action|Sci-Fi|War,926
+625,781,Stealing Beauty (1996),1996,Drama,52
+626,782,"Fan, The (1996)",1996,Thriller,25
+627,783,"Hunchback of Notre Dame, The (1996)",1996,Animation|Children's|Musical,159
+628,784,"Cable Guy, The (1996)",1996,Comedy,91
+629,785,Kingpin (1996),1996,Comedy,418
+630,786,Eraser (1996),1996,Action|Thriller,168
+631,788,"Nutty Professor, The (1996)",1996,Comedy|Fantasy|Romance|Sci-Fi,310
+632,798,Daylight (1996),1996,Action|Adventure|Thriller,43
+633,799,"Frighteners, The (1996)",1996,Comedy|Horror,159
+634,800,Lone Star (1996),1996,Drama|Mystery,478
+635,801,Harriet the Spy (1996),1996,Children's|Comedy,43
+636,802,Phenomenon (1996),1996,Drama|Romance,227
+637,803,Walking and Talking (1996),1996,Romance,33
+638,804,She's the One (1996),1996,Comedy|Romance,62
+639,805,"Time to Kill, A (1996)",1996,Drama,197
+640,806,American Buffalo (1996),1996,Drama,20
+641,807,"Rendezvous in Paris (Rendez-vous de Paris, Les) (1995)",1995,Comedy|Romance,6
+642,808,Alaska (1996),1996,Adventure|Children's,19
+643,809,Fled (1996),1996,Action|Adventure,17
+644,811,"Bewegte Mann, Der (1994)",1994,Comedy,5
+645,813,Larger Than Life (1996),1996,Comedy,6
+646,818,"Very Brady Sequel, A (1996)",1996,Comedy,43
+647,824,Kaspar Hauser (1993),1993,Drama,20
+648,828,"Adventures of Pinocchio, The (1996)",1996,Adventure|Children's,16
+649,829,Joe's Apartment (1996),1996,Comedy|Musical,18
+650,830,"First Wives Club, The (1996)",1996,Comedy,97
+651,831,Stonewall (1995),1995,Drama,15
+652,832,Ransom (1996),1996,Drama|Thriller,297
+653,833,High School High (1996),1996,Comedy,8
+654,835,Foxfire (1996),1996,Drama,36
+655,836,Chain Reaction (1996),1996,Action|Adventure|Thriller,46
+656,837,Matilda (1996),1996,Children's|Comedy,111
+657,838,Emma (1996),1996,Comedy|Drama|Romance,359
+658,839,"Crow: City of Angels, The (1996)",1996,Action|Thriller,17
+659,840,House Arrest (1996),1996,Comedy,9
+660,841,Eyes Without a Face (1959),1959,Horror,11
+661,842,Tales from the Crypt Presents: Bordello of Blood (1996),1996,Horror,32
+662,846,Flirt (1995),1995,Drama,25
+663,848,"Spitfire Grill, The (1996)",1996,Drama,80
+664,849,Escape from L.A. (1996),1996,Action|Adventure|Sci-Fi|Thriller,99
+665,850,Cyclo (1995),1995,Crime|Drama,16
+666,851,Basquiat (1996),1996,Drama,62
+667,852,Tin Cup (1996),1996,Comedy|Romance,245
+668,854,"Ballad of Narayama, The (Narayama Bushiko) (1958)",1958,Drama,5
+669,858,"Godfather, The (1972)",1972,Action|Crime|Drama,1969
+670,860,"Maybe, Maybe Not (Bewegte Mann, Der) (1994)",1994,Comedy,6
+671,861,Supercop (1992),1992,Action|Thriller,152
+672,862,Manny & Lo (1996),1996,Drama,18
+673,863,Celestial Clockwork (1994),1994,Comedy,5
+674,864,"Wife, The (1995)",1995,Comedy|Drama,7
+675,866,Bound (1996),1996,Crime|Drama|Romance|Thriller,391
+676,869,Kansas City (1996),1996,Crime,15
+677,870,Gone Fishin' (1997),1997,Comedy,8
+678,875,Nothing to Lose (1994),1994,Drama,24
+679,876,Police Story 4: Project S (Chao ji ji hua) (1993),1993,Action,7
+680,877,Girls Town (1996),1996,Drama,10
+681,879,"Relic, The (1997)",1997,Horror,64
+682,880,"Island of Dr. Moreau, The (1996)",1996,Sci-Fi|Thriller,38
+683,881,First Kid (1996),1996,Children's|Comedy,18
+684,882,"Trigger Effect, The (1996)",1996,Drama|Thriller,15
+685,885,Bogus (1996),1996,Children's|Drama|Fantasy,11
+686,886,Bulletproof (1996),1996,Action,27
+687,888,Land Before Time III: The Time of the Great Giving (1995),1995,Animation|Children's,7
+688,891,Halloween: The Curse of Michael Myers (1995),1995,Horror|Thriller,34
+689,892,Twelfth Night (1996),1996,Comedy|Drama|Romance,101
+690,893,Mother Night (1996),1996,Drama,44
+691,896,Wild Reeds (1994),1994,Drama,27
+692,897,For Whom the Bell Tolls (1943),1943,Adventure|War,62
+693,898,"Philadelphia Story, The (1940)",1940,Comedy|Romance,494
+694,899,Singin' in the Rain (1952),1952,Musical|Romance,607
+695,900,"American in Paris, An (1951)",1951,Musical|Romance,226
+696,901,Funny Face (1957),1957,Comedy|Musical,101
+697,902,Breakfast at Tiffany's (1961),1961,Drama|Romance,470
+698,903,Vertigo (1958),1958,Mystery|Thriller,756
+699,904,Rear Window (1954),1954,Mystery|Thriller,948
+700,905,It Happened One Night (1934),1934,Comedy,313
+701,906,Gaslight (1944),1944,Mystery|Thriller,145
+702,907,"Gay Divorcee, The (1934)",1934,Comedy|Musical|Romance,76
+703,908,North by Northwest (1959),1959,Drama|Thriller,1157
+704,909,"Apartment, The (1960)",1960,Comedy|Drama,333
+705,910,Some Like It Hot (1959),1959,Comedy|Crime,694
+706,911,Charade (1963),1963,Comedy|Mystery|Romance|Thriller,249
+707,912,Casablanca (1942),1942,Drama|Romance|War,1414
+708,913,"Maltese Falcon, The (1941)",1941,Film-Noir|Mystery,909
+709,914,My Fair Lady (1964),1964,Musical|Romance,499
+710,915,Sabrina (1954),1954,Comedy|Romance,266
+711,916,Roman Holiday (1953),1953,Comedy|Romance,344
+712,917,"Little Princess, The (1939)",1939,Children's|Drama,49
+713,918,Meet Me in St. Louis (1944),1944,Musical,122
+714,919,"Wizard of Oz, The (1939)",1939,Adventure|Children's|Drama|Musical,1367
+715,920,Gone with the Wind (1939),1939,Drama|Romance|War,805
+716,921,My Favorite Year (1982),1982,Comedy,214
+717,922,Sunset Blvd. (a.k.a. Sunset Boulevard) (1950),1950,Film-Noir,413
+718,923,Citizen Kane (1941),1941,Drama,934
+719,924,2001: A Space Odyssey (1968),1968,Drama|Mystery|Sci-Fi|Thriller,1254
+720,925,Golden Earrings (1947),1947,Adventure|Romance,5
+721,926,All About Eve (1950),1950,Drama,337
+722,927,"Women, The (1939)",1939,Comedy,63
+723,928,Rebecca (1940),1940,Romance|Thriller,309
+724,929,Foreign Correspondent (1940),1940,Thriller,60
+725,930,Notorious (1946),1946,Film-Noir|Romance|Thriller,383
+726,931,Spellbound (1945),1945,Mystery|Romance|Thriller,142
+727,932,"Affair to Remember, An (1957)",1957,Romance,130
+728,933,To Catch a Thief (1955),1955,Comedy|Romance|Thriller,334
+729,934,Father of the Bride (1950),1950,Comedy,173
+730,935,"Band Wagon, The (1953)",1953,Comedy|Musical,42
+731,936,Ninotchka (1939),1939,Comedy|Romance,104
+732,937,Love in the Afternoon (1957),1957,Comedy|Romance,28
+733,938,Gigi (1958),1958,Musical,112
+734,940,"Adventures of Robin Hood, The (1938)",1938,Action|Adventure,282
+735,941,"Mark of Zorro, The (1940)",1940,Adventure,65
+736,942,Laura (1944),1944,Crime|Film-Noir|Mystery,232
+737,943,"Ghost and Mrs. Muir, The (1947)",1947,Drama|Romance,125
+738,944,Lost Horizon (1937),1937,Drama,66
+739,945,Top Hat (1935),1935,Comedy|Musical|Romance,206
+740,946,To Be or Not to Be (1942),1942,Comedy|Drama|War,109
+741,947,My Man Godfrey (1936),1936,Comedy,150
+742,948,Giant (1956),1956,Drama,85
+743,949,East of Eden (1955),1955,Drama,154
+744,950,"Thin Man, The (1934)",1934,Mystery,246
+745,951,His Girl Friday (1940),1940,Comedy,323
+746,952,Around the World in 80 Days (1956),1956,Adventure|Comedy,152
+747,953,It's a Wonderful Life (1946),1946,Drama,589
+748,954,Mr. Smith Goes to Washington (1939),1939,Drama,317
+749,955,Bringing Up Baby (1938),1938,Comedy,321
+750,956,Penny Serenade (1941),1941,Drama|Romance,20
+751,957,"Scarlet Letter, The (1926)",1926,Drama,17
+752,958,Lady of Burlesque (1943),1943,Comedy|Mystery,6
+753,959,Of Human Bondage (1934),1934,Drama,38
+754,960,Angel on My Shoulder (1946),1946,Crime|Drama,9
+755,961,Little Lord Fauntleroy (1936),1936,Drama,15
+756,962,They Made Me a Criminal (1939),1939,Crime|Drama,7
+757,963,"Inspector General, The (1949)",1949,Musical,29
+758,964,Angel and the Badman (1947),1947,Western,21
+759,965,"39 Steps, The (1935)",1935,Thriller,194
+760,966,"Walk in the Sun, A (1945)",1945,Drama,5
+761,967,"Outlaw, The (1943)",1943,Western,8
+762,968,Night of the Living Dead (1968),1968,Horror|Sci-Fi,420
+763,969,"African Queen, The (1951)",1951,Action|Adventure|Romance|War,884
+764,970,Beat the Devil (1954),1954,Comedy|Drama,19
+765,971,Cat on a Hot Tin Roof (1958),1958,Drama,200
+766,973,Meet John Doe (1941),1941,Drama,58
+767,974,Algiers (1938),1938,Drama|Romance,11
+768,976,"Farewell to Arms, A (1932)",1932,Romance|War,33
+769,978,"Blue Angel, The (Blaue Engel, Der) (1930)",1930,Drama,70
+770,982,Picnic (1955),1955,Drama,52
+771,984,"Pompatus of Love, The (1996)",1996,Comedy|Drama,8
+772,986,Fly Away Home (1996),1996,Adventure|Children's,137
+773,987,Bliss (1997),1997,Drama|Romance,9
+774,988,Grace of My Heart (1996),1996,Comedy|Drama,29
+775,990,Maximum Risk (1996),1996,Action|Adventure|Thriller,9
+776,991,Michael Collins (1996),1996,Drama|War,88
+777,994,Big Night (1996),1996,Drama,353
+778,996,Last Man Standing (1996),1996,Action|Drama|Western,66
+779,997,Caught (1996),1996,Drama|Thriller,13
+780,998,Set It Off (1996),1996,Action|Crime,29
+781,999,2 Days in the Valley (1996),1996,Crime,122
+782,1000,Curdled (1996),1996,Crime,8
+783,1002,Ed's Next Move (1996),1996,Comedy,6
+784,1003,Extreme Measures (1996),1996,Drama|Thriller,30
+785,1004,"Glimmer Man, The (1996)",1996,Action|Thriller,25
+786,1005,D3: The Mighty Ducks (1996),1996,Children's|Comedy,23
+787,1006,"Chamber, The (1996)",1996,Drama,22
+788,1007,"Apple Dumpling Gang, The (1975)",1975,Children's|Comedy|Western,63
+789,1008,"Davy Crockett, King of the Wild Frontier (1955)",1955,Western,39
+790,1009,Escape to Witch Mountain (1975),1975,Adventure|Children's|Fantasy,109
+791,1010,"Love Bug, The (1969)",1969,Children's|Comedy,99
+792,1011,Herbie Rides Again (1974),1974,Adventure|Children's|Comedy,23
+793,1012,Old Yeller (1957),1957,Children's|Drama,189
+794,1013,"Parent Trap, The (1961)",1961,Children's|Drama,134
+795,1014,Pollyanna (1960),1960,Children's|Comedy|Drama,63
+796,1015,Homeward Bound: The Incredible Journey (1993),1993,Adventure|Children's,114
+797,1016,"Shaggy Dog, The (1959)",1959,Children's|Comedy,57
+798,1017,Swiss Family Robinson (1960),1960,Adventure|Children's,153
+799,1018,That Darn Cat! (1965),1965,Children's|Comedy|Mystery,52
+800,1019,"20,000 Leagues Under the Sea (1954)",1954,Adventure|Children's|Fantasy|Sci-Fi,338
+801,1020,Cool Runnings (1993),1993,Comedy,154
+802,1021,Angels in the Outfield (1994),1994,Children's|Comedy,63
+803,1022,Cinderella (1950),1950,Animation|Children's|Musical,363
+804,1023,Winnie the Pooh and the Blustery Day (1968),1968,Animation|Children's,164
+805,1024,"Three Caballeros, The (1945)",1945,Animation|Children's|Musical,47
+806,1025,"Sword in the Stone, The (1963)",1963,Animation|Children's,159
+807,1026,So Dear to My Heart (1949),1949,Children's|Drama,5
+808,1027,Robin Hood: Prince of Thieves (1991),1991,Drama,133
+809,1028,Mary Poppins (1964),1964,Children's|Comedy|Musical,672
+810,1029,Dumbo (1941),1941,Animation|Children's|Musical,336
+811,1030,Pete's Dragon (1977),1977,Adventure|Animation|Children's|Musical,106
+812,1031,Bedknobs and Broomsticks (1971),1971,Adventure|Children's|Musical,161
+813,1032,Alice in Wonderland (1951),1951,Animation|Children's|Musical,312
+814,1033,"Fox and the Hound, The (1981)",1981,Animation|Children's,135
+815,1034,Freeway (1996),1996,Crime,99
+816,1035,"Sound of Music, The (1965)",1965,Musical,591
+817,1036,Die Hard (1988),1988,Action|Thriller,1306
+818,1037,"Lawnmower Man, The (1992)",1992,Action|Sci-Fi|Thriller,133
+819,1041,Secrets & Lies (1996),1996,Drama,353
+820,1042,That Thing You Do! (1996),1996,Comedy,265
+821,1043,To Gillian on Her 37th Birthday (1996),1996,Drama|Romance,31
+822,1044,Surviving Picasso (1996),1996,Drama,15
+823,1046,Beautiful Thing (1996),1996,Drama|Romance,69
+824,1047,"Long Kiss Goodnight, The (1996)",1996,Action|Thriller,231
+825,1049,"Ghost and the Darkness, The (1996)",1996,Action|Adventure,205
+826,1050,Looking for Richard (1996),1996,Documentary|Drama,103
+827,1051,Trees Lounge (1996),1996,Drama,51
+828,1053,Normal Life (1996),1996,Crime|Drama,11
+829,1054,Get on the Bus (1996),1996,Drama,44
+830,1056,Jude (1996),1996,Drama,28
+831,1057,Everyone Says I Love You (1996),1996,Comedy|Musical|Romance,152
+832,1058,Bitter Sugar (Azucar Amargo) (1996),1996,Drama,5
+833,1059,William Shakespeare's Romeo and Juliet (1996),1996,Drama|Romance,236
+834,1060,Swingers (1996),1996,Comedy|Drama,553
+835,1061,Sleepers (1996),1996,Crime|Drama,212
+836,1063,Johns (1996),1996,Drama,11
+837,1064,Aladdin and the King of Thieves (1996),1996,Animation|Children's|Comedy,52
+838,1066,Shall We Dance? (1937),1937,Comedy|Musical|Romance,140
+839,1067,"Damsel in Distress, A (1937)",1937,Comedy|Musical|Romance,14
+840,1068,Crossfire (1947),1947,Crime|Film-Noir,22
+841,1069,"Murder, My Sweet (1944)",1944,Film-Noir|Thriller,79
+842,1073,Willy Wonka and the Chocolate Factory (1971),1971,Adventure|Children's|Comedy|Fantasy,857
+843,1076,"Innocents, The (1961)",1961,Thriller,16
+844,1077,Sleeper (1973),1973,Comedy|Sci-Fi,554
+845,1078,Bananas (1971),1971,Comedy|War,255
+846,1079,"Fish Called Wanda, A (1988)",1988,Comedy,969
+847,1080,Monty Python's Life of Brian (1979),1979,Comedy,679
+848,1081,Victor/Victoria (1982),1982,Comedy|Musical,237
+849,1082,"Candidate, The (1972)",1972,Drama,94
+850,1083,"Great Race, The (1965)",1965,Comedy|Musical,86
+851,1084,Bonnie and Clyde (1967),1967,Crime|Drama,527
+852,1085,"Old Man and the Sea, The (1958)",1958,Adventure|Drama,84
+853,1086,Dial M for Murder (1954),1954,Mystery|Thriller,291
+854,1087,Madame Butterfly (1995),1995,Musical,11
+855,1088,Dirty Dancing (1987),1987,Musical|Romance,299
+856,1089,Reservoir Dogs (1992),1992,Crime|Thriller,972
+857,1090,Platoon (1986),1986,Drama|War,882
+858,1091,Weekend at Bernie's (1989),1989,Comedy,97
+859,1092,Basic Instinct (1992),1992,Mystery|Thriller,404
+860,1093,"Doors, The (1991)",1991,Drama|Musical,321
+861,1094,"Crying Game, The (1992)",1992,Drama|Romance|War,773
+862,1095,Glengarry Glen Ross (1992),1992,Drama,388
+863,1096,Sophie's Choice (1982),1982,Drama,245
+864,1097,E.T. the Extra-Terrestrial (1982),1982,Children's|Drama|Fantasy|Sci-Fi,1612
+865,1099,"Christmas Carol, A (1938)",1938,Drama,146
+866,1100,Days of Thunder (1990),1990,Action|Romance,108
+867,1101,Top Gun (1986),1986,Action|Romance,601
+868,1103,Rebel Without a Cause (1955),1955,Drama,281
+869,1104,"Streetcar Named Desire, A (1951)",1951,Drama,383
+870,1105,Children of the Corn IV: The Gathering (1996),1996,Horror,5
+871,1111,Microcosmos (Microcosmos: Le peuple de l'herbe) (1996),1996,Documentary,73
+872,1112,Palookaville (1996),1996,Action|Drama,16
+873,1113,"Associate, The (1996)",1996,Comedy,18
+874,1114,"Funeral, The (1996)",1996,Drama,8
+875,1116,"Single Girl, A (La Fille Seule) (1995)",1995,Drama,8
+876,1117,"Eighth Day, The (Le Huitième jour ) (1996)",1996,Drama,10
+877,1119,Drunks (1997),1997,Drama,15
+878,1120,"People vs. Larry Flynt, The (1996)",1996,Drama,264
+879,1123,"Perfect Candidate, A (1996)",1996,Documentary,20
+880,1124,On Golden Pond (1981),1981,Drama,242
+881,1125,"Return of the Pink Panther, The (1974)",1974,Comedy,264
+882,1126,Drop Dead Fred (1991),1991,Comedy|Fantasy,52
+883,1127,"Abyss, The (1989)",1989,Action|Adventure|Sci-Fi|Thriller,1004
+884,1128,"Fog, The (1980)",1980,Horror,50
+885,1129,Escape from New York (1981),1981,Action|Adventure|Sci-Fi|Thriller,444
+886,1130,"Howling, The (1980)",1980,Horror,94
+887,1131,Jean de Florette (1986),1986,Drama,181
+888,1132,Manon of the Spring (Manon des sources) (1986),1986,Drama,178
+889,1135,Private Benjamin (1980),1980,Comedy,147
+890,1136,Monty Python and the Holy Grail (1974),1974,Comedy,1347
+891,1138,Dadetown (1995),1995,Documentary,5
+892,1144,"Line King: Al Hirschfeld, The (1996)",1996,Documentary,10
+893,1147,When We Were Kings (1996),1996,Documentary,234
+894,1148,"Wrong Trousers, The (1993)",1993,Animation|Comedy,806
+895,1150,"Return of Martin Guerre, The (Retour de Martin Guerre, Le) (1982)",1982,Drama,116
+896,1151,Faust (1994),1994,Animation|Comedy|Thriller,17
+897,1152,He Walked by Night (1948),1948,Crime|Film-Noir|Thriller,13
+898,1153,Raw Deal (1948),1948,Film-Noir,6
+899,1154,T-Men (1947),1947,Film-Noir,9
+900,1161,"Tin Drum, The (Blechtrommel, Die) (1979)",1979,Drama,72
+901,1162,"Ruling Class, The (1972)",1972,Comedy,66
+902,1163,Mina Tannenbaum (1994),1994,Drama,7
+903,1167,Dear God (1996),1996,Comedy,27
+904,1169,American Dream (1990),1990,Documentary,24
+905,1171,Bob Roberts (1992),1992,Comedy,261
+906,1172,Cinema Paradiso (1988),1988,Comedy|Drama|Romance,518
+907,1173,"Cook the Thief His Wife & Her Lover, The (1989)",1989,Drama,97
+908,1175,Delicatessen (1991),1991,Comedy|Sci-Fi,266
+909,1176,"Double Life of Veronique, The (La Double Vie de Véronique) (1991)",1991,Drama,88
+910,1177,Enchanted April (1991),1991,Drama,110
+911,1178,Paths of Glory (1957),1957,Drama|War,203
+912,1179,"Grifters, The (1990)",1990,Crime|Drama|Film-Noir,585
+913,1180,Hear My Song (1991),1991,Comedy,34
+914,1183,"English Patient, The (1996)",1996,Drama|Romance|War,563
+915,1184,Mediterraneo (1991),1991,Comedy|War,61
+916,1185,My Left Foot (1989),1989,Drama,334
+917,1186,"Sex, Lies, and Videotape (1989)",1989,Drama,314
+918,1187,Passion Fish (1992),1992,Drama,89
+919,1188,Strictly Ballroom (1992),1992,Comedy|Romance,484
+920,1189,"Thin Blue Line, The (1988)",1988,Documentary,219
+921,1190,Tie Me Up! Tie Me Down! (1990),1990,Drama,69
+922,1191,Madonna: Truth or Dare (1991),1991,Documentary,67
+923,1192,Paris Is Burning (1990),1990,Documentary,78
+924,1193,One Flew Over the Cuckoo's Nest (1975),1975,Drama,1509
+925,1194,Up in Smoke (1978),1978,Comedy,104
+926,1196,Star Wars: Episode V - The Empire Strikes Back (1980),1980,Action|Adventure|Drama|Sci-Fi|War,2495
+927,1197,"Princess Bride, The (1987)",1987,Action|Adventure|Comedy|Romance,1901
+928,1198,Raiders of the Lost Ark (1981),1981,Action|Adventure,2238
+929,1199,Brazil (1985),1985,Sci-Fi,688
+930,1200,Aliens (1986),1986,Action|Sci-Fi|Thriller|War,1402
+931,1201,"Good, The Bad and The Ugly, The (1966)",1966,Action|Western,648
+932,1202,Withnail and I (1987),1987,Comedy,40
+933,1203,12 Angry Men (1957),1957,Drama,512
+934,1204,Lawrence of Arabia (1962),1962,Adventure|War,702
+935,1205,"Transformers: The Movie, The (1986)",1986,Action|Animation|Children's|Sci-Fi|Thriller|War,116
+936,1206,"Clockwork Orange, A (1971)",1971,Sci-Fi,917
+937,1207,To Kill a Mockingbird (1962),1962,Drama,813
+938,1208,Apocalypse Now (1979),1979,Drama|War,940
+939,1209,Once Upon a Time in the West (1969),1969,Western,126
+940,1210,Star Wars: Episode VI - Return of the Jedi (1983),1983,Action|Adventure|Romance|Sci-Fi|War,2102
+941,1211,Wings of Desire (Der Himmel über Berlin) (1987),1987,Comedy|Drama|Romance,181
+942,1212,"Third Man, The (1949)",1949,Mystery|Thriller,418
+943,1213,GoodFellas (1990),1990,Crime|Drama,1351
+944,1214,Alien (1979),1979,Action|Horror|Sci-Fi|Thriller,1595
+945,1215,Army of Darkness (1993),1993,Action|Adventure|Comedy|Horror|Sci-Fi,618
+946,1216,"Big Blue, The (Le Grand Bleu) (1988)",1988,Adventure|Romance,48
+947,1217,Ran (1985),1985,Drama|War,294
+948,1218,"Killer, The (Die xue shuang xiong) (1989)",1989,Action|Thriller,190
+949,1219,Psycho (1960),1960,Horror|Thriller,1008
+950,1220,"Blues Brothers, The (1980)",1980,Action|Comedy|Musical,923
+951,1221,"Godfather: Part II, The (1974)",1974,Action|Crime|Drama,1420
+952,1222,Full Metal Jacket (1987),1987,Action|Drama|War,969
+953,1223,"Grand Day Out, A (1992)",1992,Animation|Comedy,407
+954,1224,Henry V (1989),1989,Drama|War,360
+955,1225,Amadeus (1984),1984,Drama,1140
+956,1226,"Quiet Man, The (1952)",1952,Comedy|Romance,167
+957,1227,Once Upon a Time in America (1984),1984,Crime|Drama|Thriller,161
+958,1228,Raging Bull (1980),1980,Drama,537
+959,1230,Annie Hall (1977),1977,Comedy|Romance,1043
+960,1231,"Right Stuff, The (1983)",1983,Drama,582
+961,1232,Stalker (1979),1979,Mystery|Sci-Fi,33
+962,1233,"Boat, The (Das Boot) (1981)",1981,Action|Drama|War,841
+963,1234,"Sting, The (1973)",1973,Comedy|Crime,892
+964,1235,Harold and Maude (1971),1971,Comedy,541
+965,1236,Trust (1990),1990,Comedy|Drama,72
+966,1237,"Seventh Seal, The (Sjunde inseglet, Det) (1957)",1957,Drama,236
+967,1238,Local Hero (1983),1983,Comedy,253
+968,1240,"Terminator, The (1984)",1984,Action|Sci-Fi|Thriller,1647
+969,1241,Braindead (1992),1992,Comedy|Horror,39
+970,1242,Glory (1989),1989,Action|Drama|War,894
+971,1243,Rosencrantz and Guildenstern Are Dead (1990),1990,Comedy|Drama,225
+972,1244,Manhattan (1979),1979,Comedy|Drama|Romance,539
+973,1245,Miller's Crossing (1990),1990,Drama,255
+974,1246,Dead Poets Society (1989),1989,Drama,619
+975,1247,"Graduate, The (1967)",1967,Drama|Romance,1024
+976,1248,Touch of Evil (1958),1958,Crime|Film-Noir|Thriller,407
+977,1249,Nikita (La Femme Nikita) (1990),1990,Thriller,547
+978,1250,"Bridge on the River Kwai, The (1957)",1957,Drama|War,821
+979,1251,8 1/2 (1963),1963,Drama,172
+980,1252,Chinatown (1974),1974,Film-Noir|Mystery|Thriller,1001
+981,1253,"Day the Earth Stood Still, The (1951)",1951,Drama|Sci-Fi,431
+982,1254,"Treasure of the Sierra Madre, The (1948)",1948,Adventure,384
+983,1255,Bad Taste (1987),1987,Comedy|Horror,28
+984,1256,Duck Soup (1933),1933,Comedy|War,482
+985,1257,Better Off Dead... (1985),1985,Comedy,328
+986,1258,"Shining, The (1980)",1980,Horror,823
+987,1259,Stand by Me (1986),1986,Adventure|Comedy|Drama,1398
+988,1260,M (1931),1931,Crime|Film-Noir|Thriller,261
+989,1261,Evil Dead II (Dead By Dawn) (1987),1987,Action|Adventure|Comedy|Horror,367
+990,1262,"Great Escape, The (1963)",1963,Adventure|War,612
+991,1263,"Deer Hunter, The (1978)",1978,Drama|War,545
+992,1264,Diva (1981),1981,Action|Drama|Mystery|Romance|Thriller,195
+993,1265,Groundhog Day (1993),1993,Comedy|Romance,1643
+994,1266,Unforgiven (1992),1992,Western,756
+995,1267,"Manchurian Candidate, The (1962)",1962,Film-Noir|Thriller,647
+996,1268,Pump Up the Volume (1990),1990,Drama,160
+997,1269,Arsenic and Old Lace (1944),1944,Comedy|Mystery|Thriller,538
+998,1270,Back to the Future (1985),1985,Comedy|Sci-Fi,1897
+999,1271,Fried Green Tomatoes (1991),1991,Drama,393
+1000,1272,Patton (1970),1970,Drama|War,537
+1001,1273,Down by Law (1986),1986,Comedy|Drama,106
+1002,1274,Akira (1988),1988,Adventure|Animation|Sci-Fi|Thriller,311
+1003,1275,Highlander (1986),1986,Action|Adventure,501
+1004,1276,Cool Hand Luke (1967),1967,Comedy|Drama,771
+1005,1277,Cyrano de Bergerac (1990),1990,Action|Drama|Romance,243
+1006,1278,Young Frankenstein (1974),1974,Comedy|Horror,972
+1007,1279,Night on Earth (1991),1991,Comedy|Drama,119
+1008,1280,Raise the Red Lantern (1991),1991,Drama,223
+1009,1281,"Great Dictator, The (1940)",1940,Comedy,155
+1010,1282,Fantasia (1940),1940,Animation|Children's|Musical,637
+1011,1283,High Noon (1952),1952,Western,320
+1012,1284,"Big Sleep, The (1946)",1946,Film-Noir|Mystery,460
+1013,1285,Heathers (1989),1989,Comedy,520
+1014,1286,Somewhere in Time (1980),1980,Drama|Romance,164
+1015,1287,Ben-Hur (1959),1959,Action|Adventure|Drama,543
+1016,1288,This Is Spinal Tap (1984),1984,Comedy|Drama|Musical,890
+1017,1289,Koyaanisqatsi (1983),1983,Documentary|War,129
+1018,1290,Some Kind of Wonderful (1987),1987,Drama|Romance,130
+1019,1291,Indiana Jones and the Last Crusade (1989),1989,Action|Adventure,1283
+1020,1292,Being There (1979),1979,Comedy,437
+1021,1293,Gandhi (1982),1982,Drama,530
+1022,1294,M*A*S*H (1970),1970,Comedy|War,860
+1023,1295,"Unbearable Lightness of Being, The (1988)",1988,Drama,146
+1024,1296,"Room with a View, A (1986)",1986,Drama|Romance,408
+1025,1297,Real Genius (1985),1985,Comedy,272
+1026,1298,Pink Floyd - The Wall (1982),1982,Drama|Musical|War,230
+1027,1299,"Killing Fields, The (1984)",1984,Drama|War,609
+1028,1300,My Life as a Dog (Mitt liv som hund) (1985),1985,Drama,261
+1029,1301,Forbidden Planet (1956),1956,Sci-Fi,271
+1030,1302,Field of Dreams (1989),1989,Drama,544
+1031,1303,"Man Who Would Be King, The (1975)",1975,Adventure,235
+1032,1304,Butch Cassidy and the Sundance Kid (1969),1969,Action|Comedy|Western,1148
+1033,1305,"Paris, Texas (1984)",1984,Drama,77
+1034,1306,Until the End of the World (Bis ans Ende der Welt) (1991),1991,Drama|Sci-Fi,73
+1035,1307,When Harry Met Sally... (1989),1989,Comedy|Romance,1187
+1036,1310,Hype! (1996),1996,Documentary,21
+1037,1312,Female Perversions (1996),1996,Drama,14
+1038,1317,I'm Not Rappaport (1996),1996,Comedy,13
+1039,1320,Alien³ (1992),1992,Action|Horror|Sci-Fi|Thriller,305
+1040,1321,"American Werewolf in London, An (1981)",1981,Horror,365
+1041,1326,Amityville II: The Possession (1982),1982,Horror,6
+1042,1327,"Amityville Horror, The (1979)",1979,Horror,105
+1043,1329,Blood For Dracula (Andy Warhol's Dracula) (1974),1974,Horror,8
+1044,1330,April Fool's Day (1986),1986,Comedy|Horror,40
+1045,1331,Audrey Rose (1977),1977,Horror,18
+1046,1332,"Believers, The (1987)",1987,Horror|Thriller,29
+1047,1333,"Birds, The (1963)",1963,Horror,495
+1048,1334,"Blob, The (1958)",1958,Horror|Sci-Fi,125
+1049,1336,Body Parts (1991),1991,Horror,7
+1050,1337,"Body Snatcher, The (1945)",1945,Horror,37
+1051,1339,Bram Stoker's Dracula (1992),1992,Horror|Romance,314
+1052,1340,Bride of Frankenstein (1935),1935,Horror,149
+1053,1341,Burnt Offerings (1976),1976,Horror,15
+1054,1342,Candyman (1992),1992,Horror,73
+1055,1343,Cape Fear (1991),1991,Thriller,418
+1056,1344,Cape Fear (1962),1962,Film-Noir|Thriller,261
+1057,1345,Carrie (1976),1976,Horror,325
+1058,1346,Cat People (1982),1982,Horror,58
+1059,1347,"Nightmare on Elm Street, A (1984)",1984,Horror,245
+1060,1348,"Nosferatu (Nosferatu, eine Symphonie des Grauens) (1922)",1922,Horror,173
+1061,1349,Nosferatu a Venezia (1986),1986,Horror,7
+1062,1350,"Omen, The (1976)",1976,Horror,248
+1063,1351,Blood & Wine (1997),1997,Drama,13
+1064,1352,Albino Alligator (1996),1996,Crime|Thriller,19
+1065,1353,"Mirror Has Two Faces, The (1996)",1996,Comedy|Romance,68
+1066,1354,Breaking the Waves (1996),1996,Drama,179
+1067,1355,Nightwatch (1997),1997,Horror|Thriller,29
+1068,1356,Star Trek: First Contact (1996),1996,Action|Adventure|Sci-Fi,818
+1069,1357,Shine (1996),1996,Drama|Romance,365
+1070,1358,Sling Blade (1996),1996,Drama|Thriller,967
+1071,1359,Jingle All the Way (1996),1996,Adventure|Children's|Comedy,35
+1072,1361,Paradise Lost: The Child Murders at Robin Hood Hills (1996),1996,Documentary,126
+1073,1362,"Garden of Finzi-Contini, The (Giardino dei Finzi-Contini, Il) (1970)",1970,Drama,73
+1074,1363,"Preacher's Wife, The (1996)",1996,Drama,27
+1075,1365,Ridicule (1996),1996,Drama,40
+1076,1366,"Crucible, The (1996)",1996,Drama,44
+1077,1367,101 Dalmatians (1996),1996,Children's|Comedy,123
+1078,1370,Die Hard 2 (1990),1990,Action|Thriller,611
+1079,1371,Star Trek: The Motion Picture (1979),1979,Action|Adventure|Sci-Fi,294
+1080,1372,Star Trek VI: The Undiscovered Country (1991),1991,Action|Adventure|Sci-Fi,499
+1081,1373,Star Trek V: The Final Frontier (1989),1989,Action|Adventure|Sci-Fi,149
+1082,1374,Star Trek: The Wrath of Khan (1982),1982,Action|Adventure|Sci-Fi,995
+1083,1375,Star Trek III: The Search for Spock (1984),1984,Action|Adventure|Sci-Fi,394
+1084,1376,Star Trek IV: The Voyage Home (1986),1986,Action|Adventure|Sci-Fi,682
+1085,1377,Batman Returns (1992),1992,Action|Adventure|Comedy|Crime,294
+1086,1378,Young Guns (1988),1988,Action|Comedy|Western,280
+1087,1379,Young Guns II (1990),1990,Action|Comedy|Western,105
+1088,1380,Grease (1978),1978,Comedy|Musical|Romance,450
+1089,1381,Grease 2 (1982),1982,Comedy|Musical|Romance,23
+1090,1382,Marked for Death (1990),1990,Action|Drama,29
+1091,1385,Under Siege (1992),1992,Action,207
+1092,1387,Jaws (1975),1975,Action|Horror,1247
+1093,1388,Jaws 2 (1978),1978,Action|Horror,54
+1094,1389,Jaws 3-D (1983),1983,Action|Horror,11
+1095,1390,My Fellow Americans (1996),1996,Comedy,44
+1096,1391,Mars Attacks! (1996),1996,Action|Comedy|Sci-Fi|War,362
+1097,1392,Citizen Ruth (1996),1996,Comedy|Drama,151
+1098,1393,Jerry Maguire (1996),1996,Drama|Romance,870
+1099,1394,Raising Arizona (1987),1987,Comedy,1052
+1100,1395,Tin Men (1987),1987,Comedy|Drama,127
+1101,1396,Sneakers (1992),1992,Crime|Drama|Sci-Fi,677
+1102,1397,Bastard Out of Carolina (1996),1996,Drama,38
+1103,1398,In Love and War (1996),1996,Romance|War,23
+1104,1399,Marvin's Room (1996),1996,Drama,33
+1105,1401,Ghosts of Mississippi (1996),1996,Drama,79
+1106,1404,Night Falls on Manhattan (1997),1997,Crime|Drama,29
+1107,1405,Beavis and Butt-head Do America (1996),1996,Animation|Comedy,182
+1108,1406,"Cérémonie, La (1995)",1995,Drama,14
+1109,1407,Scream (1996),1996,Horror|Thriller,513
+1110,1408,"Last of the Mohicans, The (1992)",1992,Action|Romance|War,636
+1111,1409,Michael (1996),1996,Comedy|Romance,128
+1112,1410,"Evening Star, The (1996)",1996,Comedy|Drama,22
+1113,1411,Hamlet (1996),1996,Drama,275
+1114,1412,Some Mother's Son (1996),1996,Drama,15
+1115,1413,"Whole Wide World, The (1996)",1996,Drama,21
+1116,1414,Mother (1996),1996,Comedy,101
+1117,1415,"Thieves (Voleurs, Les) (1996)",1996,Crime|Drama|Romance,21
+1118,1416,Evita (1996),1996,Drama|Musical,136
+1119,1417,"Portrait of a Lady, The (1996)",1996,Drama,11
+1120,1419,Walkabout (1971),1971,Drama,96
+1121,1420,Message to Love: The Isle of Wight Festival (1996),1996,Documentary,5
+1122,1421,Grateful Dead (1995),1995,Documentary,8
+1123,1422,Murder at 1600 (1997),1997,Mystery|Thriller,80
+1124,1423,Hearts and Minds (1996),1996,Drama,10
+1125,1425,Fierce Creatures (1997),1997,Comedy,70
+1126,1427,Turbulence (1997),1997,Thriller,7
+1127,1428,Angel Baby (1995),1995,Drama,20
+1128,1429,Jackie Chan's First Strike (1996),1996,Action,137
+1129,1431,Beverly Hills Ninja (1997),1997,Action|Comedy,36
+1130,1432,Metro (1997),1997,Action,23
+1131,1437,"Cement Garden, The (1993)",1993,Drama,7
+1132,1438,Dante's Peak (1997),1997,Action|Thriller,76
+1133,1439,Meet Wally Sparks (1997),1997,Comedy,7
+1134,1440,Amos & Andrew (1993),1993,Comedy,13
+1135,1441,Benny & Joon (1993),1993,Comedy|Romance,235
+1136,1442,Prefontaine (1997),1997,Drama,23
+1137,1445,McHale's Navy (1997),1997,Comedy|War,18
+1138,1446,Kolya (1996),1996,Comedy,150
+1139,1447,Gridlock'd (1997),1997,Crime,22
+1140,1449,Waiting for Guffman (1996),1996,Comedy,359
+1141,1450,Prisoner of the Mountains (Kavkazsky Plennik) (1996),1996,War,10
+1142,1453,"Beautician and the Beast, The (1997)",1997,Comedy|Romance,25
+1143,1454,SubUrbia (1997),1997,Comedy,34
+1144,1456,"Pest, The (1997)",1997,Comedy,13
+1145,1457,Fools Rush In (1997),1997,Comedy|Romance,84
+1146,1458,Touch (1997),1997,Romance,8
+1147,1459,Absolute Power (1997),1997,Mystery|Thriller,176
+1148,1460,That Darn Cat! (1997),1997,Children's|Comedy|Mystery,24
+1149,1461,Vegas Vacation (1997),1997,Comedy,44
+1150,1463,That Old Feeling (1997),1997,Comedy|Romance,13
+1151,1464,Lost Highway (1997),1997,Mystery,78
+1152,1465,Rosewood (1997),1997,Drama,65
+1153,1466,Donnie Brasco (1997),1997,Crime|Drama,473
+1154,1468,Booty Call (1997),1997,Comedy|Romance,39
+1155,1472,City of Industry (1997),1997,Crime|Thriller,19
+1156,1473,Best Men (1997),1997,Action|Comedy|Crime|Drama,13
+1157,1474,Jungle2Jungle (a.k.a. Jungle 2 Jungle) (1997),1997,Children's|Comedy,26
+1158,1475,Kama Sutra: A Tale of Love (1996),1996,Romance,31
+1159,1476,Private Parts (1997),1997,Comedy|Drama,262
+1160,1477,Love Jones (1997),1997,Romance,13
+1161,1479,"Saint, The (1997)",1997,Action|Romance|Thriller,227
+1162,1480,Smilla's Sense of Snow (1997),1997,Action|Drama|Thriller,111
+1163,1482,"Van, The (1996)",1996,Comedy|Drama,29
+1164,1483,Crash (1996),1996,Drama|Thriller,40
+1165,1484,"Daytrippers, The (1996)",1996,Mystery,78
+1166,1485,Liar Liar (1997),1997,Comedy,339
+1167,1487,Selena (1997),1997,Drama|Musical,58
+1168,1488,"Devil's Own, The (1997)",1997,Action|Drama|Thriller|War,69
+1169,1489,Cats Don't Dance (1997),1997,Animation|Children's|Musical,8
+1170,1493,Love and Other Catastrophes (1996),1996,Romance,10
+1171,1496,Anna Karenina (1997),1997,Drama|Romance,9
+1172,1497,Double Team (1997),1997,Action,7
+1173,1498,Inventing the Abbotts (1997),1997,Drama|Romance,48
+1174,1499,Anaconda (1997),1997,Action|Adventure|Thriller,42
+1175,1500,Grosse Pointe Blank (1997),1997,Comedy|Crime,761
+1176,1502,Kissed (1996),1996,Romance,6
+1177,1503,8 Heads in a Duffel Bag (1997),1997,Comedy,15
+1178,1504,Hollow Reed (1996),1996,Drama,8
+1179,1507,Paradise Road (1997),1997,Drama|War,21
+1180,1508,Traveller (1997),1997,Drama,16
+1181,1509,All Over Me (1997),1997,Drama,13
+1182,1511,A Chef in Love (1996),1996,Comedy,14
+1183,1513,Romy and Michele's High School Reunion (1997),1997,Comedy,247
+1184,1515,Volcano (1997),1997,Drama|Thriller,29
+1185,1516,Children of the Revolution (1996),1996,Comedy,32
+1186,1517,Austin Powers: International Man of Mystery (1997),1997,Comedy,757
+1187,1518,Breakdown (1997),1997,Action|Thriller,174
+1188,1523,"Truth or Consequences, N.M. (1997)",1997,Action|Crime|Romance,14
+1189,1525,Warriors of Virtue (1997),1997,Action|Adventure|Children's|Fantasy,6
+1190,1526,Fathers' Day (1997),1997,Comedy,13
+1191,1527,"Fifth Element, The (1997)",1997,Action|Sci-Fi,825
+1192,1529,Nowhere (1997),1997,Drama,14
+1193,1531,Losing Chase (1996),1996,Drama,5
+1194,1533,"Promise, The (La Promesse) (1996)",1996,Drama,19
+1195,1535,Love! Valour! Compassion! (1997),1997,Drama|Romance,58
+1196,1537,Shall We Dance? (Shall We Dansu?) (1996),1996,Comedy,284
+1197,1541,Addicted to Love (1997),1997,Comedy|Romance,74
+1198,1542,Brassed Off (1996),1996,Comedy|Drama|Romance,135
+1199,1544,"Lost World: Jurassic Park, The (1997)",1997,Action|Adventure|Sci-Fi|Thriller,410
+1200,1545,Ponette (1996),1996,Drama,51
+1201,1546,Schizopolis (1996),1996,Comedy,31
+1202,1547,Shiloh (1997),1997,Children's|Drama,17
+1203,1549,Rough Magic (1995),1995,Drama|Romance,5
+1204,1550,Trial and Error (1997),1997,Comedy|Romance,14
+1205,1551,Buddy (1997),1997,Adventure|Children's|Drama,8
+1206,1552,Con Air (1997),1997,Action|Adventure|Thriller,406
+1207,1554,"Pillow Book, The (1995)",1995,Drama|Romance,78
+1208,1556,Speed 2: Cruise Control (1997),1997,Action|Romance|Thriller,16
+1209,1562,Batman & Robin (1997),1997,Action|Adventure|Crime,85
+1210,1563,Dream With the Fishes (1997),1997,Drama,21
+1211,1564,Roseanna's Grave (For Roseanna) (1997),1997,Comedy|Romance,24
+1212,1565,Head Above Water (1996),1996,Comedy|Thriller,5
+1213,1566,Hercules (1997),1997,Adventure|Animation|Children's|Comedy|Musical,205
+1214,1569,My Best Friend's Wedding (1997),1997,Comedy|Romance,398
+1215,1570,Tetsuo II: Body Hammer (1992),1992,Sci-Fi,11
+1216,1571,When the Cats Away (Chacun cherche son chat) (1996),1996,Comedy|Romance,34
+1217,1572,Contempt (Le Mépris) (1963),1963,Drama,12
+1218,1573,Face/Off (1997),1997,Action|Sci-Fi|Thriller,721
+1219,1575,Gabbeh (1996),1996,Drama,8
+1220,1580,Men in Black (1997),1997,Action|Adventure|Comedy|Sci-Fi,1611
+1221,1581,Out to Sea (1997),1997,Comedy,16
+1222,1582,Wild America (1997),1997,Adventure|Children's,23
+1223,1583,"Simple Wish, A (1997)",1997,Children's|Fantasy,6
+1224,1584,Contact (1997),1997,Drama|Sci-Fi,871
+1225,1585,Love Serenade (1996),1996,Comedy,13
+1226,1586,G.I. Jane (1997),1997,Action|Drama|War,200
+1227,1587,Conan the Barbarian (1982),1982,Action|Adventure,275
+1228,1588,George of the Jungle (1997),1997,Children's|Comedy,113
+1229,1589,Cop Land (1997),1997,Crime|Drama|Mystery,226
+1230,1590,Event Horizon (1997),1997,Action|Mystery|Sci-Fi|Thriller,92
+1231,1591,Spawn (1997),1997,Action|Adventure|Sci-Fi|Thriller,99
+1232,1592,Air Bud (1997),1997,Children's|Comedy,22
+1233,1593,Picture Perfect (1997),1997,Comedy|Romance,31
+1234,1594,In the Company of Men (1997),1997,Drama,200
+1235,1596,Career Girls (1997),1997,Drama,19
+1236,1597,Conspiracy Theory (1997),1997,Action|Mystery|Romance|Thriller,387
+1237,1598,Desperate Measures (1998),1998,Crime|Drama|Thriller,16
+1238,1599,Steel (1997),1997,Action,6
+1239,1600,She's So Lovely (1997),1997,Drama|Romance,23
+1240,1601,Hoodlum (1997),1997,Crime|Drama|Film-Noir,16
+1241,1603,Mimic (1997),1997,Sci-Fi|Thriller,90
+1242,1604,Money Talks (1997),1997,Action|Comedy,16
+1243,1605,Excess Baggage (1997),1997,Adventure|Romance,17
+1244,1606,Kull the Conqueror (1997),1997,Action|Adventure,17
+1245,1608,Air Force One (1997),1997,Action|Thriller,617
+1246,1609,187 (1997),1997,Drama,10
+1247,1610,"Hunt for Red October, The (1990)",1990,Action|Thriller,1278
+1248,1611,My Own Private Idaho (1991),1991,Drama,113
+1249,1612,"Kiss Me, Guido (1997)",1997,Comedy,26
+1250,1613,Star Maps (1997),1997,Drama,9
+1251,1614,In & Out (1997),1997,Comedy,188
+1252,1615,"Edge, The (1997)",1997,Adventure|Thriller,127
+1253,1616,"Peacemaker, The (1997)",1997,Action|Thriller|War,133
+1254,1617,L.A. Confidential (1997),1997,Crime|Film-Noir|Mystery|Thriller,1836
+1255,1619,Seven Years in Tibet (1997),1997,Drama|War,174
+1256,1620,Kiss the Girls (1997),1997,Crime|Drama|Thriller,179
+1257,1621,Soul Food (1997),1997,Drama,36
+1258,1623,Wishmaster (1997),1997,Horror,12
+1259,1624,"Thousand Acres, A (1997)",1997,Drama,16
+1260,1625,"Game, The (1997)",1997,Mystery|Thriller,625
+1261,1626,Fire Down Below (1997),1997,Action|Drama|Thriller,17
+1262,1627,U Turn (1997),1997,Action|Crime|Mystery,97
+1263,1629,"MatchMaker, The (1997)",1997,Comedy|Romance,31
+1264,1631,"Assignment, The (1997)",1997,Thriller,28
+1265,1633,Ulee's Gold (1997),1997,Drama,157
+1266,1635,"Ice Storm, The (1997)",1997,Drama,339
+1267,1639,Chasing Amy (1997),1997,Drama|Romance,645
+1268,1640,How to Be a Player (1997),1997,Comedy,17
+1269,1641,"Full Monty, The (1997)",1997,Comedy,827
+1270,1642,Indian Summer (a.k.a. Alive & Kicking) (1996),1996,Comedy|Drama,25
+1271,1643,"Mrs. Brown (Her Majesty, Mrs. Brown) (1997)",1997,Drama|Romance,188
+1272,1644,I Know What You Did Last Summer (1997),1997,Horror|Mystery|Thriller,102
+1273,1645,"Devil's Advocate, The (1997)",1997,Crime|Horror|Mystery|Thriller,408
+1274,1646,Rocket Man (1997),1997,Comedy,22
+1275,1647,Playing God (1997),1997,Crime|Thriller,20
+1276,1648,"House of Yes, The (1997)",1997,Comedy|Drama|Thriller,108
+1277,1649,"Fast, Cheap & Out of Control (1997)",1997,Documentary,126
+1278,1650,Washington Square (1997),1997,Drama,24
+1279,1651,Telling Lies in America (1997),1997,Drama,5
+1280,1653,Gattaca (1997),1997,Drama|Sci-Fi|Thriller,656
+1281,1654,FairyTale: A True Story (1997),1997,Children's|Drama|Fantasy,45
+1282,1655,Phantoms (1998),1998,Horror,13
+1283,1656,Swept from the Sea (1997),1997,Romance,6
+1284,1657,Wonderland (1997),1997,Documentary,10
+1285,1658,"Life Less Ordinary, A (1997)",1997,Romance|Thriller,50
+1286,1660,Eve's Bayou (1997),1997,Drama,95
+1287,1661,Switchback (1997),1997,Thriller,31
+1288,1662,Gang Related (1997),1997,Crime,5
+1289,1663,Stripes (1981),1981,Comedy,500
+1290,1665,Bean (1997),1997,Comedy,48
+1291,1666,Hugo Pool (1997),1997,Romance,6
+1292,1667,Mad City (1997),1997,Action|Drama,27
+1293,1668,One Night Stand (1997),1997,Drama,7
+1294,1669,"Tango Lesson, The (1997)",1997,Romance,19
+1295,1670,Welcome To Sarajevo (1997),1997,Drama|War,46
+1296,1671,Deceiver (1997),1997,Crime,9
+1297,1672,"Rainmaker, The (1997)",1997,Drama,178
+1298,1673,Boogie Nights (1997),1997,Drama,723
+1299,1674,Witness (1985),1985,Drama|Romance|Thriller,792
+1300,1676,Starship Troopers (1997),1997,Action|Adventure|Sci-Fi|War,478
+1301,1677,Critical Care (1997),1997,Comedy,10
+1302,1678,"Joy Luck Club, The (1993)",1993,Drama,309
+1303,1680,Sliding Doors (1998),1998,Drama|Romance,313
+1304,1681,Mortal Kombat: Annihilation (1997),1997,Action|Adventure,12
+1305,1682,"Truman Show, The (1998)",1998,Drama,676
+1306,1683,"Wings of the Dove, The (1997)",1997,Drama|Romance|Thriller,141
+1307,1684,Mrs. Dalloway (1997),1997,Romance,35
+1308,1686,Red Corner (1997),1997,Crime|Thriller,39
+1309,1687,"Jackal, The (1997)",1997,Action|Thriller,109
+1310,1688,Anastasia (1997),1997,Animation|Children's|Musical,159
+1311,1689,"Man Who Knew Too Little, The (1997)",1997,Comedy|Mystery,91
+1312,1690,Alien: Resurrection (1997),1997,Action|Horror|Sci-Fi,253
+1313,1692,Alien Escape (1995),1995,Horror|Sci-Fi,5
+1314,1693,Amistad (1997),1997,Drama,218
+1315,1694,"Apostle, The (1997)",1997,Drama,293
+1316,1695,Artemisia (1997),1997,Drama,20
+1317,1696,Bent (1997),1997,Drama|War,17
+1318,1699,"Butcher Boy, The (1998)",1998,Drama,85
+1319,1701,Deconstructing Harry (1997),1997,Comedy|Drama,140
+1320,1702,Flubber (1997),1997,Children's|Comedy|Fantasy,57
+1321,1703,For Richer or Poorer (1997),1997,Comedy,19
+1322,1704,Good Will Hunting (1997),1997,Drama,1231
+1323,1707,Home Alone 3 (1997),1997,Children's|Comedy,19
+1324,1711,Midnight in the Garden of Good and Evil (1997),1997,Comedy|Crime|Drama|Mystery,269
+1325,1713,Mouse Hunt (1997),1997,Children's|Comedy,81
+1326,1715,Office Killer (1997),1997,Thriller,6
+1327,1717,Scream 2 (1997),1997,Horror|Thriller,156
+1328,1719,"Sweet Hereafter, The (1997)",1997,Drama,275
+1329,1721,Titanic (1997),1997,Drama|Romance,874
+1330,1722,Tomorrow Never Dies (1997),1997,Action|Romance|Thriller,426
+1331,1725,"Education of Little Tree, The (1997)",1997,Drama,15
+1332,1726,"Postman, The (1997)",1997,Drama,45
+1333,1727,"Horse Whisperer, The (1998)",1998,Drama,89
+1334,1728,"Winter Guest, The (1997)",1997,Drama,9
+1335,1729,Jackie Brown (1997),1997,Crime|Drama,449
+1336,1730,Kundun (1997),1997,Drama,116
+1337,1731,Mr. Magoo (1997),1997,Comedy,6
+1338,1732,"Big Lebowski, The (1998)",1998,Comedy|Crime|Mystery|Thriller,666
+1339,1733,Afterglow (1997),1997,Drama|Romance,24
+1340,1734,My Life in Pink (Ma vie en rose) (1997),1997,Comedy|Drama,139
+1341,1735,Great Expectations (1998),1998,Drama|Romance,98
+1342,1743,Arguing the World (1996),1996,Documentary,7
+1343,1744,Firestorm (1998),1998,Action|Adventure|Thriller,19
+1344,1746,Senseless (1998),1998,Comedy,14
+1345,1747,Wag the Dog (1997),1997,Comedy|Drama,464
+1346,1748,Dark City (1998),1998,Film-Noir|Sci-Fi|Thriller,560
+1347,1749,"Leading Man, The (1996)",1996,Romance,5
+1348,1750,Star Kid (1997),1997,Adventure|Children's|Fantasy|Sci-Fi,10
+1349,1752,Hard Rain (1998),1998,Action|Thriller,36
+1350,1753,Half Baked (1998),1998,Comedy,84
+1351,1754,Fallen (1998),1998,Action|Mystery|Thriller,176
+1352,1755,Shooting Fish (1997),1997,Romance,18
+1353,1756,"Prophecy II, The (1998)",1998,Horror,12
+1354,1758,Dangerous Beauty (1998),1998,Drama,56
+1355,1759,Four Days in September (1997),1997,Drama,41
+1356,1760,Spice World (1997),1997,Comedy|Musical,12
+1357,1762,Deep Rising (1998),1998,Action|Horror|Sci-Fi,55
+1358,1767,Music From Another Room (1998),1998,Drama|Romance,8
+1359,1769,"Replacement Killers, The (1998)",1998,Action|Thriller,115
+1360,1770,B. Monkey (1998),1998,Romance|Thriller,10
+1361,1771,Night Flier (1997),1997,Horror,11
+1362,1772,Blues Brothers 2000 (1998),1998,Action|Comedy|Musical,39
+1363,1777,"Wedding Singer, The (1998)",1998,Comedy|Romance,483
+1364,1779,Sphere (1998),1998,Adventure|Sci-Fi|Thriller,110
+1365,1780,Ayn Rand: A Sense of Life (1997),1997,Documentary,4
+1366,1783,Palmetto (1998),1998,Film-Noir|Mystery|Thriller,74
+1367,1784,As Good As It Gets (1997),1997,Comedy|Drama,1025
+1368,1785,King of New York (1990),1990,Action|Crime,84
+1369,1788,Men With Guns (1997),1997,Action|Drama,63
+1370,1791,Twilight (1998),1998,Crime|Drama,16
+1371,1792,U.S. Marshalls (1998),1998,Action|Thriller,165
+1372,1794,Love and Death on Long Island (1997),1997,Comedy|Drama,80
+1373,1797,Everest (1998),1998,Documentary,127
+1374,1798,Hush (1998),1998,Thriller,10
+1375,1799,Suicide Kings (1997),1997,Crime|Drama,102
+1376,1801,"Man in the Iron Mask, The (1998)",1998,Action|Drama|Romance,139
+1377,1804,"Newton Boys, The (1998)",1998,Crime|Drama,35
+1378,1805,Wild Things (1998),1998,Crime|Drama|Mystery|Thriller,317
+1379,1806,Paulie (1998),1998,Adventure|Children's|Comedy,56
+1380,1807,"Cool Dry Place, A (1998)",1998,Drama,7
+1381,1809,Hana-bi (1997),1997,Comedy|Crime|Drama,25
+1382,1810,Primary Colors (1998),1998,Drama,193
+1383,1811,"Niagara, Niagara (1997)",1997,Drama,10
+1384,1812,Wide Awake (1998),1998,Children's|Comedy|Drama,18
+1385,1814,"Price Above Rubies, A (1998)",1998,Drama,10
+1386,1816,Two Girls and a Guy (1997),1997,Comedy|Drama,35
+1387,1821,"Object of My Affection, The (1998)",1998,Comedy|Romance,79
+1388,1824,Homegrown (1998),1998,Comedy|Thriller,45
+1389,1825,"Player's Club, The (1998)",1998,Action|Drama,6
+1390,1827,"Big One, The (1997)",1997,Comedy|Documentary,74
+1391,1829,Chinese Box (1997),1997,Drama|Romance,11
+1392,1831,Lost in Space (1998),1998,Action|Sci-Fi|Thriller,142
+1393,1833,Mercury Rising (1998),1998,Action|Drama|Thriller,79
+1394,1834,"Spanish Prisoner, The (1997)",1997,Drama|Thriller,358
+1395,1835,City of Angels (1998),1998,Romance,164
+1396,1836,"Last Days of Disco, The (1998)",1998,Drama,68
+1397,1837,"Odd Couple II, The (1998)",1998,Comedy,16
+1398,1839,My Giant (1998),1998,Comedy,5
+1399,1840,He Got Game (1998),1998,Drama,75
+1400,1841,"Gingerbread Man, The (1998)",1998,Drama|Thriller,25
+1401,1844,Live Flesh (1997),1997,Drama,20
+1402,1845,Zero Effect (1998),1998,Comedy|Thriller,188
+1403,1846,Nil By Mouth (1997),1997,Drama,8
+1404,1848,"Borrowers, The (1997)",1997,Adventure|Children's|Comedy|Fantasy,62
+1405,1854,Kissing a Fool (1998),1998,Comedy|Romance,10
+1406,1855,Krippendorf's Tribe (1998),1998,Comedy,21
+1407,1856,Kurt & Courtney (1998),1998,Documentary|Musical,26
+1408,1857,"Real Blonde, The (1997)",1997,Comedy,7
+1409,1858,Mr. Nice Guy (1997),1997,Action|Comedy,78
+1410,1859,Taste of Cherry (1997),1997,Drama,18
+1411,1860,Character (Karakter) (1997),1997,Drama,31
+1412,1862,Species II (1998),1998,Horror|Sci-Fi,18
+1413,1863,Major League: Back to the Minors (1998),1998,Comedy,19
+1414,1865,Wild Man Blues (1998),1998,Documentary,31
+1415,1866,"Big Hit, The (1998)",1998,Action|Comedy,80
+1416,1867,Tarzan and the Lost City (1998),1998,Action|Adventure,6
+1417,1869,Black Dog (1998),1998,Action|Thriller,6
+1418,1870,"Dancer, Texas Pop. 81 (1998)",1998,Comedy|Drama,40
+1419,1873,"Misérables, Les (1998)",1998,Drama,162
+1420,1874,Still Breathing (1997),1997,Comedy|Romance,12
+1421,1875,Clockwatchers (1997),1997,Comedy,75
+1422,1876,Deep Impact (1998),1998,Action|Drama|Sci-Fi|Thriller,354
+1423,1879,"Hanging Garden, The (1997)",1997,Drama,14
+1424,1880,Lawn Dogs (1997),1997,Drama,12
+1425,1881,Quest for Camelot (1998),1998,Adventure|Animation|Children's|Fantasy,16
+1426,1882,Godzilla (1998),1998,Action|Sci-Fi,79
+1427,1883,Bulworth (1998),1998,Comedy,345
+1428,1884,Fear and Loathing in Las Vegas (1998),1998,Comedy|Drama,152
+1429,1885,"Opposite of Sex, The (1998)",1998,Comedy|Drama,385
+1430,1887,Almost Heroes (1998),1998,Adventure|Comedy,13
+1431,1888,Hope Floats (1998),1998,Comedy|Drama|Romance,122
+1432,1889,Insomnia (1997),1997,Thriller,37
+1433,1892,"Perfect Murder, A (1998)",1998,Mystery|Thriller,175
+1434,1893,Beyond Silence (1996),1996,Drama,14
+1435,1894,Six Days Seven Nights (1998),1998,Adventure|Comedy|Romance,127
+1436,1895,Can't Hardly Wait (1998),1998,Comedy|Drama|Romance,124
+1437,1896,Cousin Bette (1998),1998,Comedy,13
+1438,1897,High Art (1998),1998,Drama|Romance,73
+1439,1898,"Land Girls, The (1998)",1998,Drama|War,9
+1440,1899,Passion in the Desert (1998),1998,Adventure|Drama,5
+1441,1900,"Children of Heaven, The (Bacheha-Ye Aseman) (1997)",1997,Drama,46
+1442,1902,Dream for an Insomniac (1996),1996,Drama|Romance,12
+1443,1904,Henry Fool (1997),1997,Comedy|Drama,59
+1444,1906,Mr. Jealousy (1997),1997,Comedy|Romance,11
+1445,1907,Mulan (1998),1998,Animation|Children's,314
+1446,1909,"X-Files: Fight the Future, The (1998)",1998,Mystery|Sci-Fi|Thriller,498
+1447,1910,I Went Down (1997),1997,Action|Comedy|Crime,27
+1448,1911,Doctor Dolittle (1998),1998,Comedy,156
+1449,1912,Out of Sight (1998),1998,Action|Crime|Romance,580
+1450,1913,Picnic at Hanging Rock (1975),1975,Drama|Mystery,115
+1451,1914,Smoke Signals (1998),1998,Comedy|Drama,244
+1452,1916,Buffalo 66 (1998),1998,Action|Comedy|Drama,203
+1453,1917,Armageddon (1998),1998,Action|Adventure|Sci-Fi|Thriller,481
+1454,1918,Lethal Weapon 4 (1998),1998,Action|Comedy|Crime|Drama,267
+1455,1919,Madeline (1998),1998,Children's|Comedy,46
+1456,1920,Small Soldiers (1998),1998,Animation|Children's|Fantasy|War,93
+1457,1921,Pi (1998),1998,Sci-Fi|Thriller,400
+1458,1922,Whatever (1998),1998,Drama,25
+1459,1923,There's Something About Mary (1998),1998,Comedy,960
+1460,1924,Plan 9 from Outer Space (1958),1958,Horror|Sci-Fi,81
+1461,1925,Wings (1927),1927,Drama|Romance|War,31
+1462,1926,"Broadway Melody, The (1929)",1929,Musical,13
+1463,1927,All Quiet on the Western Front (1930),1930,War,212
+1464,1928,Cimarron (1931),1931,Western,14
+1465,1929,Grand Hotel (1932),1932,Drama,54
+1466,1931,Mutiny on the Bounty (1935),1935,Adventure,174
+1467,1932,"Great Ziegfeld, The (1936)",1936,Musical,18
+1468,1933,"Life of Émile Zola, The (1937)",1937,Drama,9
+1469,1934,You Can't Take It With You (1938),1938,Comedy,62
+1470,1935,How Green Was My Valley (1941),1941,Drama,84
+1471,1936,Mrs. Miniver (1942),1942,Drama|War,58
+1472,1937,Going My Way (1944),1944,Comedy,42
+1473,1938,"Lost Weekend, The (1945)",1945,Drama,86
+1474,1939,"Best Years of Our Lives, The (1946)",1946,Drama|War,176
+1475,1940,Gentleman's Agreement (1947),1947,Drama,68
+1476,1941,Hamlet (1948),1948,Drama,72
+1477,1942,All the King's Men (1949),1949,Drama,92
+1478,1943,"Greatest Show on Earth, The (1952)",1952,Drama,27
+1479,1944,From Here to Eternity (1953),1953,Drama|Romance|War,279
+1480,1945,On the Waterfront (1954),1954,Crime|Drama,424
+1481,1946,Marty (1955),1955,Drama|Romance,155
+1482,1947,West Side Story (1961),1961,Musical|Romance,564
+1483,1948,Tom Jones (1963),1963,Comedy,131
+1484,1949,"Man for All Seasons, A (1966)",1966,Drama,180
+1485,1950,In the Heat of the Night (1967),1967,Drama|Mystery,281
+1486,1951,Oliver! (1968),1968,Musical,129
+1487,1952,Midnight Cowboy (1969),1969,Drama,503
+1488,1953,"French Connection, The (1971)",1971,Action|Crime|Drama|Thriller,672
+1489,1954,Rocky (1976),1976,Action|Drama,787
+1490,1955,Kramer Vs. Kramer (1979),1979,Drama,288
+1491,1956,Ordinary People (1980),1980,Drama,361
+1492,1957,Chariots of Fire (1981),1981,Drama,411
+1493,1958,Terms of Endearment (1983),1983,Comedy|Drama,289
+1494,1959,Out of Africa (1985),1985,Drama|Romance,365
+1495,1960,"Last Emperor, The (1987)",1987,Drama|War,464
+1496,1961,Rain Man (1988),1988,Drama,1014
+1497,1962,Driving Miss Daisy (1989),1989,Drama,440
+1498,1963,Take the Money and Run (1969),1969,Comedy,190
+1499,1964,Klute (1971),1971,Drama|Mystery,205
+1500,1965,Repo Man (1984),1984,Comedy|Sci-Fi,445
+1501,1966,Metropolitan (1990),1990,Comedy,112
+1502,1967,Labyrinth (1986),1986,Adventure|Children's|Fantasy,312
+1503,1968,"Breakfast Club, The (1985)",1985,Comedy|Drama,1057
+1504,1969,"Nightmare on Elm Street Part 2: Freddy's Revenge, A (1985)",1985,Horror,46
+1505,1970,"Nightmare on Elm Street 3: Dream Warriors, A (1987)",1987,Horror,71
+1506,1971,"Nightmare on Elm Street 4: The Dream Master, A (1988)",1988,Horror,28
+1507,1972,"Nightmare on Elm Street 5: The Dream Child, A (1989)",1989,Horror,17
+1508,1973,Freddy's Dead: The Final Nightmare (1991),1991,Horror,25
+1509,1974,Friday the 13th (1980),1980,Horror,106
+1510,1975,Friday the 13th Part 2 (1981),1981,Horror,29
+1511,1976,Friday the 13th Part 3: 3D (1982),1982,Horror,18
+1512,1977,Friday the 13th: The Final Chapter (1984),1984,Horror,26
+1513,1978,Friday the 13th Part V: A New Beginning (1985),1985,Horror,15
+1514,1979,Friday the 13th Part VI: Jason Lives (1986),1986,Horror,14
+1515,1980,Friday the 13th Part VII: The New Blood (1988),1988,Horror,15
+1516,1981,Friday the 13th Part VIII: Jason Takes Manhattan (1989),1989,Horror,10
+1517,1982,Halloween (1978),1978,Horror,315
+1518,1983,Halloween II (1981),1981,Horror,48
+1519,1984,Halloween III: Season of the Witch (1983),1983,Horror,14
+1520,1985,Halloween 4: The Return of Michael Myers (1988),1988,Horror,30
+1521,1986,Halloween 5: The Revenge of Michael Myers (1989),1989,Horror,15
+1522,1987,Prom Night (1980),1980,Horror,10
+1523,1988,Hello Mary Lou: Prom Night II (1987),1987,Horror,5
+1524,1991,Child's Play (1988),1988,Horror,59
+1525,1992,Child's Play 2 (1990),1990,Horror,14
+1526,1993,Child's Play 3 (1992),1992,Horror,7
+1527,1994,Poltergeist (1982),1982,Horror|Thriller,475
+1528,1995,Poltergeist II: The Other Side (1986),1986,Horror|Thriller,24
+1529,1996,Poltergeist III (1988),1988,Horror|Thriller,9
+1530,1997,"Exorcist, The (1973)",1973,Horror,624
+1531,1998,Exorcist II: The Heretic (1977),1977,Horror,7
+1532,1999,"Exorcist III, The (1990)",1990,Horror,33
+1533,2000,Lethal Weapon (1987),1987,Action|Comedy|Crime|Drama,1143
+1534,2001,Lethal Weapon 2 (1989),1989,Action|Comedy|Crime|Drama,561
+1535,2002,Lethal Weapon 3 (1992),1992,Action|Comedy|Crime|Drama,319
+1536,2003,Gremlins (1984),1984,Comedy|Horror,310
+1537,2004,Gremlins 2: The New Batch (1990),1990,Comedy|Horror,75
+1538,2005,"Goonies, The (1985)",1985,Adventure|Children's|Fantasy,378
+1539,2006,"Mask of Zorro, The (1998)",1998,Action|Adventure|Romance,541
+1540,2007,Polish Wedding (1998),1998,Comedy,9
+1541,2009,Soylent Green (1973),1973,Sci-Fi|Thriller,215
+1542,2010,Metropolis (1926),1926,Sci-Fi,288
+1543,2011,Back to the Future Part II (1989),1989,Comedy|Sci-Fi,521
+1544,2012,Back to the Future Part III (1990),1990,Comedy|Sci-Fi|Western,444
+1545,2013,"Poseidon Adventure, The (1972)",1972,Action|Adventure,304
+1546,2014,Freaky Friday (1977),1977,Children's|Comedy,66
+1547,2015,"Absent Minded Professor, The (1961)",1961,Children's|Comedy|Fantasy,184
+1548,2016,"Apple Dumpling Gang Rides Again, The (1979)",1979,Children's|Comedy|Western,21
+1549,2017,Babes in Toyland (1961),1961,Children's|Fantasy|Musical,41
+1550,2018,Bambi (1942),1942,Animation|Children's,355
+1551,2019,Seven Samurai (The Magnificent Seven) (Shichinin no samurai) (1954),1954,Action|Drama,557
+1552,2020,Dangerous Liaisons (1988),1988,Drama|Romance,562
+1553,2021,Dune (1984),1984,Fantasy|Sci-Fi,371
+1554,2022,"Last Temptation of Christ, The (1988)",1988,Drama,143
+1555,2023,"Godfather: Part III, The (1990)",1990,Action|Crime|Drama,352
+1556,2024,"Rapture, The (1991)",1991,Drama|Mystery,64
+1557,2025,Lolita (1997),1997,Drama|Romance,91
+1558,2026,Disturbing Behavior (1998),1998,Horror|Thriller,31
+1559,2027,Mafia! (1998),1998,Comedy|Crime,21
+1560,2028,Saving Private Ryan (1998),1998,Action|Drama|War,2225
+1561,2029,Billy's Hollywood Screen Kiss (1997),1997,Comedy|Romance,49
+1562,2031,"$1,000,000 Duck (1971)",1971,Children's|Comedy,11
+1563,2032,"Barefoot Executive, The (1971)",1971,Children's|Comedy,10
+1564,2033,"Black Cauldron, The (1985)",1985,Animation|Children's,76
+1565,2034,"Black Hole, The (1979)",1979,Sci-Fi,66
+1566,2035,Blackbeard's Ghost (1968),1968,Children's|Comedy,19
+1567,2036,Blank Check (1994),1994,Children's|Comedy,11
+1568,2037,Candleshoe (1977),1977,Adventure|Children's|Comedy,30
+1569,2038,"Cat from Outer Space, The (1978)",1978,Children's|Comedy|Sci-Fi,49
+1570,2040,"Computer Wore Tennis Shoes, The (1970)",1970,Children's|Comedy,38
+1571,2041,Condorman (1981),1981,Action|Adventure|Children's|Comedy,30
+1572,2042,D2: The Mighty Ducks (1994),1994,Children's|Comedy,40
+1573,2043,Darby O'Gill and the Little People (1959),1959,Adventure|Children's|Fantasy,63
+1574,2044,"Devil and Max Devlin, The (1981)",1981,Comedy,6
+1575,2045,"Far Off Place, A (1993)",1993,Adventure|Children's|Drama|Romance,26
+1576,2046,Flight of the Navigator (1986),1986,Adventure|Children's|Sci-Fi,265
+1577,2047,"Gnome-Mobile, The (1967)",1967,Children's,7
+1578,2048,"Great Mouse Detective, The (1986)",1986,Animation|Children's,66
+1579,2049,"Happiest Millionaire, The (1967)",1967,Comedy|Musical,15
+1580,2050,Herbie Goes Bananas (1980),1980,Adventure|Children's|Comedy,24
+1581,2051,Herbie Goes to Monte Carlo (1977),1977,Adventure|Children's|Comedy,18
+1582,2052,Hocus Pocus (1993),1993,Children's|Comedy,61
+1583,2053,"Honey, I Blew Up the Kid (1992)",1992,Children's|Comedy|Sci-Fi,43
+1584,2054,"Honey, I Shrunk the Kids (1989)",1989,Adventure|Children's|Comedy|Fantasy|Sci-Fi,264
+1585,2055,Hot Lead and Cold Feet (1978),1978,Comedy|Western,7
+1586,2056,In Search of the Castaways (1962),1962,Adventure|Children's,10
+1587,2057,"Incredible Journey, The (1963)",1963,Adventure|Children's,42
+1588,2058,"Negotiator, The (1998)",1998,Action|Thriller,460
+1589,2059,"Parent Trap, The (1998)",1998,Children's|Drama,122
+1590,2060,BASEketball (1998),1998,Comedy,60
+1591,2062,"Governess, The (1998)",1998,Drama|Romance,27
+1592,2064,Roger & Me (1989),1989,Comedy|Documentary,616
+1593,2065,"Purple Rose of Cairo, The (1985)",1985,Comedy|Drama|Romance,266
+1594,2066,Out of the Past (1947),1947,Film-Noir,81
+1595,2067,Doctor Zhivago (1965),1965,Drama|Romance|War,412
+1596,2068,Fanny and Alexander (1982),1982,Drama,86
+1597,2069,"Trip to Bountiful, The (1985)",1985,Drama,86
+1598,2070,Tender Mercies (1983),1983,Drama,176
+1599,2071,And the Band Played On (1993),1993,Drama,119
+1600,2072,"'burbs, The (1989)",1989,Comedy,88
+1601,2073,Fandango (1985),1985,Comedy,39
+1602,2074,"Night Porter, The (Il Portiere di notte) (1974)",1974,Drama,11
+1603,2075,Mephisto (1981),1981,Drama|War,49
+1604,2076,Blue Velvet (1986),1986,Drama|Mystery,422
+1605,2077,"Journey of Natty Gann, The (1985)",1985,Adventure|Children's,82
+1606,2078,"Jungle Book, The (1967)",1967,Animation|Children's|Comedy|Musical,439
+1607,2079,Kidnapped (1960),1960,Children's|Drama,8
+1608,2080,Lady and the Tramp (1955),1955,Animation|Children's|Comedy|Musical|Romance,580
+1609,2081,"Little Mermaid, The (1989)",1989,Animation|Children's|Comedy|Musical|Romance,649
+1610,2082,"Mighty Ducks, The (1992)",1992,Children's|Comedy,99
+1611,2083,"Muppet Christmas Carol, The (1992)",1992,Children's|Musical,147
+1612,2084,Newsies (1992),1992,Children's|Musical,34
+1613,2085,101 Dalmatians (1961),1961,Animation|Children's,325
+1614,2086,One Magic Christmas (1985),1985,Drama|Fantasy,16
+1615,2087,Peter Pan (1953),1953,Animation|Children's|Fantasy|Musical,365
+1616,2088,Popeye (1980),1980,Adventure|Comedy|Musical,88
+1617,2089,"Rescuers Down Under, The (1990)",1990,Animation|Children's,91
+1618,2090,"Rescuers, The (1977)",1977,Animation|Children's,131
+1619,2091,Return from Witch Mountain (1978),1978,Children's|Sci-Fi,60
+1620,2092,"Return of Jafar, The (1993)",1993,Animation|Children's|Musical,18
+1621,2093,Return to Oz (1985),1985,Adventure|Children's|Fantasy|Sci-Fi,79
+1622,2094,"Rocketeer, The (1991)",1991,Action|Adventure|Sci-Fi,257
+1623,2095,"Shaggy D.A., The (1976)",1976,Children's|Comedy,32
+1624,2096,Sleeping Beauty (1959),1959,Animation|Children's|Musical,310
+1625,2097,Something Wicked This Way Comes (1983),1983,Children's|Horror,108
+1626,2098,Son of Flubber (1963),1963,Children's|Comedy,28
+1627,2099,Song of the South (1946),1946,Adventure|Animation|Children's|Musical,136
+1628,2100,Splash (1984),1984,Comedy|Fantasy|Romance,541
+1629,2101,Squanto: A Warrior's Tale (1994),1994,Adventure|Drama,9
+1630,2102,Steamboat Willie (1940),1940,Animation|Children's|Comedy|Musical,90
+1631,2103,Tall Tale (1994),1994,Adventure|Children's,14
+1632,2104,Tex (1982),1982,Drama,21
+1633,2105,Tron (1982),1982,Action|Adventure|Fantasy|Sci-Fi,428
+1634,2106,Swing Kids (1993),1993,Drama|War,78
+1635,2107,Halloween: H20 (1998),1998,Horror|Thriller,50
+1636,2108,L.A. Story (1991),1991,Comedy|Romance,505
+1637,2109,"Jerk, The (1979)",1979,Comedy,365
+1638,2110,Dead Men Don't Wear Plaid (1982),1982,Comedy|Crime|Thriller,148
+1639,2111,"Man with Two Brains, The (1983)",1983,Comedy,126
+1640,2112,Grand Canyon (1991),1991,Crime|Drama,182
+1641,2113,Graveyard Shift (1990),1990,Horror|Thriller,10
+1642,2114,"Outsiders, The (1983)",1983,Drama,153
+1643,2115,Indiana Jones and the Temple of Doom (1984),1984,Action|Adventure,660
+1644,2116,"Lord of the Rings, The (1978)",1978,Adventure|Animation|Children's|Sci-Fi,204
+1645,2117,Nineteen Eighty-Four (1984),1984,Drama|Sci-Fi,175
+1646,2118,"Dead Zone, The (1983)",1983,Horror|Thriller,218
+1647,2119,Maximum Overdrive (1986),1986,Horror,20
+1648,2120,Needful Things (1993),1993,Drama|Horror,69
+1649,2121,Cujo (1983),1983,Horror|Thriller,57
+1650,2122,Children of the Corn (1984),1984,Horror|Thriller,48
+1651,2123,All Dogs Go to Heaven (1989),1989,Animation|Children's,58
+1652,2124,"Addams Family, The (1991)",1991,Comedy,262
+1653,2125,Ever After: A Cinderella Story (1998),1998,Drama|Romance,259
+1654,2126,Snake Eyes (1998),1998,Action|Crime|Mystery|Thriller,111
+1655,2128,Safe Men (1998),1998,Comedy,12
+1656,2129,"Saltmen of Tibet, The (1997)",1997,Documentary,6
+1657,2130,Atlantic City (1980),1980,Crime|Drama|Romance,201
+1658,2131,Autumn Sonata (Höstsonaten ) (1978),1978,Drama,17
+1659,2132,Who's Afraid of Virginia Woolf? (1966),1966,Drama,226
+1660,2133,Adventures in Babysitting (1987),1987,Adventure|Comedy,220
+1661,2134,Weird Science (1985),1985,Comedy,240
+1662,2135,Doctor Dolittle (1967),1967,Adventure|Musical,87
+1663,2136,"Nutty Professor, The (1963)",1963,Comedy,77
+1664,2137,Charlotte's Web (1973),1973,Animation|Children's,328
+1665,2138,Watership Down (1978),1978,Animation|Children's|Drama|Fantasy,200
+1666,2139,"Secret of NIMH, The (1982)",1982,Animation|Children's,243
+1667,2140,"Dark Crystal, The (1982)",1982,Children's|Fantasy|Sci-Fi,405
+1668,2141,"American Tail, An (1986)",1986,Animation|Children's|Comedy,195
+1669,2142,"American Tail: Fievel Goes West, An (1991)",1991,Animation|Children's|Comedy,49
+1670,2143,Legend (1985),1985,Adventure|Fantasy|Romance,151
+1671,2144,Sixteen Candles (1984),1984,Comedy,430
+1672,2145,Pretty in Pink (1986),1986,Comedy|Drama|Romance,308
+1673,2146,St. Elmo's Fire (1985),1985,Drama|Romance,115
+1674,2147,"Clan of the Cave Bear, The (1986)",1986,Drama,38
+1675,2148,House (1986),1986,Comedy|Horror,47
+1676,2149,House II: The Second Story (1987),1987,Comedy|Horror,12
+1677,2150,"Gods Must Be Crazy, The (1980)",1980,Comedy,439
+1678,2151,"Gods Must Be Crazy II, The (1989)",1989,Comedy,51
+1679,2152,Air Bud: Golden Receiver (1998),1998,Children's|Comedy,10
+1680,2153,"Avengers, The (1998)",1998,Action|Adventure,23
+1681,2154,How Stella Got Her Groove Back (1998),1998,Drama|Romance,32
+1682,2155,"Slums of Beverly Hills, The (1998)",1998,Comedy,122
+1683,2156,"Best Man, The (Il Testimone dello sposo) (1997)",1997,Comedy|Drama,6
+1684,2157,"Chambermaid on the Titanic, The (1998)",1998,Romance,9
+1685,2158,"Henry: Portrait of a Serial Killer, Part 2 (1996)",1996,Crime|Horror,6
+1686,2159,Henry: Portrait of a Serial Killer (1990),1990,Crime|Horror,120
+1687,2160,Rosemary's Baby (1968),1968,Horror|Thriller,479
+1688,2161,"NeverEnding Story, The (1984)",1984,Adventure|Children's|Fantasy,395
+1689,2162,"NeverEnding Story II: The Next Chapter, The (1990)",1990,Adventure|Children's|Fantasy,29
+1690,2163,Attack of the Killer Tomatoes! (1980),1980,Comedy|Horror,52
+1691,2165,Your Friends and Neighbors (1998),1998,Drama,49
+1692,2166,Return to Paradise (1998),1998,Drama|Romance,76
+1693,2167,Blade (1998),1998,Action|Adventure|Horror,427
+1694,2168,Dance with Me (1998),1998,Drama|Romance,25
+1695,2169,Dead Man on Campus (1998),1998,Comedy,31
+1696,2170,Wrongfully Accused (1998),1998,Action|Comedy,29
+1697,2171,"Next Stop, Wonderland (1998)",1998,Comedy|Drama|Romance,127
+1698,2173,"Navigator: A Mediaeval Odyssey, The (1988)",1988,Adventure|Fantasy|Sci-Fi,57
+1699,2174,Beetlejuice (1988),1988,Comedy|Fantasy,839
+1700,2175,Déjà Vu (1997),1997,Drama|Romance,12
+1701,2176,Rope (1948),1948,Thriller,125
+1702,2177,Family Plot (1976),1976,Comedy|Thriller,34
+1703,2178,Frenzy (1972),1972,Thriller,61
+1704,2179,Topaz (1969),1969,Thriller,12
+1705,2180,Torn Curtain (1966),1966,Thriller,26
+1706,2181,Marnie (1964),1964,Thriller,64
+1707,2182,"Wrong Man, The (1956)",1956,Drama|Film-Noir|Thriller,56
+1708,2183,"Man Who Knew Too Much, The (1956)",1956,Thriller,132
+1709,2184,"Trouble with Harry, The (1955)",1955,Mystery|Thriller,80
+1710,2185,I Confess (1953),1953,Thriller,10
+1711,2186,Strangers on a Train (1951),1951,Film-Noir|Thriller,411
+1712,2187,Stage Fright (1950),1950,Mystery|Thriller,14
+1713,2188,54 (1998),1998,Drama,58
+1714,2189,I Married A Strange Person (1997),1997,Animation,12
+1715,2190,Why Do Fools Fall In Love? (1998),1998,Drama,12
+1716,2193,Willow (1988),1988,Action|Adventure|Fantasy,405
+1717,2194,"Untouchables, The (1987)",1987,Action|Crime|Drama,844
+1718,2195,Dirty Work (1998),1998,Comedy,46
+1719,2197,Firelight (1997),1997,Drama,9
+1720,2201,"Paradine Case, The (1947)",1947,Drama,8
+1721,2202,Lifeboat (1944),1944,Drama|Thriller|War,151
+1722,2203,Shadow of a Doubt (1943),1943,Film-Noir|Thriller,193
+1723,2204,Saboteur (1942),1942,Thriller,62
+1724,2205,Mr. & Mrs. Smith (1941),1941,Comedy,18
+1725,2206,Suspicion (1941),1941,Mystery|Thriller,124
+1726,2208,"Lady Vanishes, The (1938)",1938,Comedy|Mystery|Romance|Thriller,155
+1727,2210,Sabotage (1936),1936,Thriller,34
+1728,2211,Secret Agent (1936),1936,Thriller,11
+1729,2212,"Man Who Knew Too Much, The (1934)",1934,Thriller,87
+1730,2215,Rich and Strange (1932),1932,Comedy|Romance,7
+1731,2219,Murder! (1930),1930,Mystery|Thriller,5
+1732,2221,Blackmail (1929),1929,Thriller,5
+1733,2227,"Lodger, The (1926)",1926,Thriller,12
+1734,2231,Rounders (1998),1998,Crime|Drama,198
+1735,2232,Cube (1997),1997,Sci-Fi|Thriller,122
+1736,2236,Simon Birch (1998),1998,Drama,121
+1737,2237,Without Limits (1998),1998,Drama,22
+1738,2238,Seven Beauties (Pasqualino Settebellezze) (1976),1976,Comedy|Drama,54
+1739,2239,Swept Away (Travolti da un insolito destino nell'azzurro mare d'Agosto) (1975),1975,Comedy|Drama,65
+1740,2240,My Bodyguard (1980),1980,Drama,127
+1741,2241,Class (1983),1983,Comedy,26
+1742,2243,Broadcast News (1987),1987,Comedy|Drama|Romance,492
+1743,2245,Working Girl (1988),1988,Comedy|Drama,254
+1744,2247,Married to the Mob (1988),1988,Comedy,131
+1745,2248,Say Anything... (1989),1989,Comedy|Drama|Romance,671
+1746,2249,My Blue Heaven (1990),1990,Comedy,92
+1747,2250,Men Don't Leave (1990),1990,Drama,23
+1748,2252,Hero (1992),1992,Comedy|Drama,53
+1749,2253,Toys (1992),1992,Action|Comedy|Fantasy,103
+1750,2255,Young Doctors in Love (1982),1982,Comedy,15
+1751,2256,Parasite (1982),1982,Horror|Sci-Fi,5
+1752,2257,No Small Affair (1984),1984,Comedy|Romance,6
+1753,2259,Blame It on Rio (1984),1984,Comedy|Romance,40
+1754,2260,Wisdom (1986),1986,Action|Crime,15
+1755,2261,One Crazy Summer (1986),1986,Comedy,71
+1756,2262,About Last Night... (1986),1986,Comedy|Drama|Romance,116
+1757,2263,"Seventh Sign, The (1988)",1988,Thriller,68
+1758,2264,We're No Angels (1989),1989,Drama,11
+1759,2265,Nothing But Trouble (1991),1991,Adventure|Comedy,10
+1760,2266,"Butcher's Wife, The (1991)",1991,Comedy|Romance,45
+1761,2267,Mortal Thoughts (1991),1991,Mystery|Thriller,20
+1762,2268,"Few Good Men, A (1992)",1992,Crime|Drama,753
+1763,2269,Indecent Proposal (1993),1993,Drama,41
+1764,2271,Permanent Midnight (1998),1998,Drama,31
+1765,2272,One True Thing (1998),1998,Drama,60
+1766,2273,Rush Hour (1998),1998,Action|Thriller,343
+1767,2275,Six-String Samurai (1998),1998,Action|Adventure|Sci-Fi,36
+1768,2276,"Soldier's Daughter Never Cries, A (1998)",1998,Drama,44
+1769,2278,Ronin (1998),1998,Action|Crime|Thriller,425
+1770,2279,Urban Legend (1998),1998,Horror|Thriller,53
+1771,2280,Clay Pigeons (1998),1998,Crime,62
+1772,2281,Monument Ave. (1998),1998,Crime,6
+1773,2282,Pecker (1998),1998,Comedy|Drama,171
+1774,2283,"Sheltering Sky, The (1990)",1990,Drama,14
+1775,2284,Bandit Queen (1994),1994,Drama,26
+1776,2285,If.... (1968),1968,Drama,40
+1777,2286,"Fiendish Plot of Dr. Fu Manchu, The (1980)",1980,Comedy,8
+1778,2287,Them! (1954),1954,Sci-Fi|Thriller|War,134
+1779,2288,"Thing, The (1982)",1982,Action|Horror|Sci-Fi|Thriller,467
+1780,2289,"Player, The (1992)",1992,Comedy|Drama,711
+1781,2290,Stardust Memories (1980),1980,Comedy|Drama,45
+1782,2291,Edward Scissorhands (1990),1990,Drama|Romance,840
+1783,2293,Shadrach (1998),1998,Drama,9
+1784,2294,Antz (1998),1998,Animation|Children's,326
+1785,2295,"Impostors, The (1998)",1998,Comedy,50
+1786,2296,"Night at the Roxbury, A (1998)",1998,Comedy,26
+1787,2297,What Dreams May Come (1998),1998,Drama|Romance,132
+1788,2300,"Producers, The (1968)",1968,Comedy|Musical,511
+1789,2301,History of the World: Part I (1981),1981,Comedy,204
+1790,2302,My Cousin Vinny (1992),1992,Comedy,708
+1791,2303,Nashville (1975),1975,Drama|Musical,214
+1792,2304,Love Is the Devil (1998),1998,Drama,5
+1793,2305,Slam (1998),1998,Drama,15
+1794,2306,Holy Man (1998),1998,Comedy,21
+1795,2307,One Tough Cop (1998),1998,Action|Drama,7
+1796,2310,"Mighty, The (1998)",1998,Drama,91
+1797,2311,2010 (1984),1984,Mystery|Sci-Fi,224
+1798,2312,Children of a Lesser God (1986),1986,Drama,221
+1799,2313,"Elephant Man, The (1980)",1980,Drama,339
+1800,2314,Beloved (1998),1998,Drama,46
+1801,2315,Bride of Chucky (1998),1998,Horror|Thriller,28
+1802,2316,Practical Magic (1998),1998,Drama|Romance,77
+1803,2318,Happiness (1998),1998,Comedy,225
+1804,2320,Apt Pupil (1998),1998,Drama|Thriller,68
+1805,2321,Pleasantville (1998),1998,Comedy,715
+1806,2322,Soldier (1998),1998,Action|Adventure|Sci-Fi|Thriller|War,88
+1807,2323,"Cruise, The (1998)",1998,Documentary,23
+1808,2324,Life Is Beautiful (La Vita è bella) (1997),1997,Comedy|Drama,966
+1809,2325,Orgazmo (1997),1997,Comedy,52
+1810,2327,Tales from the Darkside: The Movie (1990),1990,Horror,22
+1811,2328,Vampires (1998),1998,Horror,52
+1812,2329,American History X (1998),1998,Drama,515
+1813,2330,Hands on a Hard Body (1996),1996,Documentary,69
+1814,2331,Living Out Loud (1998),1998,Comedy|Romance,74
+1815,2333,Gods and Monsters (1998),1998,Drama,386
+1816,2334,"Siege, The (1998)",1998,Action|Thriller,135
+1817,2335,"Waterboy, The (1998)",1998,Comedy,139
+1818,2336,Elizabeth (1998),1998,Drama,708
+1819,2337,Velvet Goldmine (1998),1998,Drama,53
+1820,2338,I Still Know What You Did Last Summer (1998),1998,Horror|Mystery|Thriller,42
+1821,2339,I'll Be Home For Christmas (1998),1998,Comedy|Romance,7
+1822,2340,Meet Joe Black (1998),1998,Romance,148
+1823,2341,Dancing at Lughnasa (1998),1998,Drama,19
+1824,2342,Hard Core Logo (1996),1996,Comedy,5
+1825,2344,Runaway Train (1985),1985,Action|Adventure|Drama|Thriller,93
+1826,2345,Desert Bloom (1986),1986,Drama,17
+1827,2346,"Stepford Wives, The (1975)",1975,Sci-Fi|Thriller,127
+1828,2347,"Pope of Greenwich Village, The (1984)",1984,Action,63
+1829,2348,Sid and Nancy (1986),1986,Drama,167
+1830,2349,Mona Lisa (1986),1986,Comedy|Thriller,100
+1831,2351,Nights of Cabiria (Le Notti di Cabiria) (1957),1957,Drama,86
+1832,2352,"Big Chill, The (1983)",1983,Comedy|Drama,560
+1833,2353,Enemy of the State (1998),1998,Action|Thriller,607
+1834,2354,"Rugrats Movie, The (1998)",1998,Animation|Children's|Comedy,43
+1835,2355,"Bug's Life, A (1998)",1998,Animation|Children's|Comedy,1165
+1836,2356,Celebrity (1998),1998,Comedy,25
+1837,2357,Central Station (Central do Brasil) (1998),1998,Drama,187
+1838,2359,Waking Ned Devine (1998),1998,Comedy,486
+1839,2360,"Celebration, The (Festen) (1998)",1998,Drama,98
+1840,2361,Pink Flamingos (1972),1972,Comedy,73
+1841,2362,Glen or Glenda (1953),1953,Drama,19
+1842,2363,Godzilla (Gojira) (1954),1954,Action|Sci-Fi,144
+1843,2364,Godzilla (Gojira) (1984),1984,Action|Sci-Fi,29
+1844,2365,King Kong vs. Godzilla (Kingukongu tai Gojira) (1962),1962,Action|Sci-Fi,37
+1845,2366,King Kong (1933),1933,Action|Adventure|Horror,427
+1846,2367,King Kong (1976),1976,Action|Adventure|Horror,65
+1847,2369,Desperately Seeking Susan (1985),1985,Comedy|Romance,243
+1848,2370,"Emerald Forest, The (1985)",1985,Action|Adventure|Drama,77
+1849,2371,Fletch (1985),1985,Comedy,330
+1850,2372,Fletch Lives (1989),1989,Comedy,80
+1851,2373,Red Sonja (1985),1985,Action|Adventure,31
+1852,2374,Gung Ho (1986),1986,Comedy|Drama,62
+1853,2375,"Money Pit, The (1986)",1986,Comedy,114
+1854,2376,"View to a Kill, A (1985)",1985,Action,125
+1855,2377,Lifeforce (1985),1985,Horror|Sci-Fi,56
+1856,2378,Police Academy (1984),1984,Comedy,137
+1857,2379,Police Academy 2: Their First Assignment (1985),1985,Comedy,31
+1858,2380,Police Academy 3: Back in Training (1986),1986,Comedy,14
+1859,2381,Police Academy 4: Citizens on Patrol (1987),1987,Comedy,12
+1860,2382,Police Academy 5: Assignment: Miami Beach (1988),1988,Comedy,10
+1861,2383,Police Academy 6: City Under Siege (1989),1989,Comedy,6
+1862,2384,Babe: Pig in the City (1998),1998,Children's|Comedy,243
+1863,2385,Home Fries (1998),1998,Comedy|Romance,23
+1864,2386,Jerry Springer: Ringmaster (1998),1998,Drama,7
+1865,2387,Very Bad Things (1998),1998,Comedy|Crime,67
+1866,2388,Steam: The Turkish Bath (Hamam) (1997),1997,Drama|Romance,7
+1867,2389,Psycho (1998),1998,Crime|Horror|Thriller,59
+1868,2390,Little Voice (1998),1998,Comedy,200
+1869,2391,"Simple Plan, A (1998)",1998,Crime|Thriller,490
+1870,2392,Jack Frost (1998),1998,Comedy|Drama,22
+1871,2393,Star Trek: Insurrection (1998),1998,Action|Sci-Fi,370
+1872,2394,"Prince of Egypt, The (1998)",1998,Animation|Musical,311
+1873,2395,Rushmore (1998),1998,Comedy,804
+1874,2396,Shakespeare in Love (1998),1998,Comedy|Romance,1827
+1875,2397,Mass Appeal (1984),1984,Drama,11
+1876,2398,Miracle on 34th Street (1947),1947,Drama,265
+1877,2399,Santa Claus: The Movie (1985),1985,Adventure|Children's|Fantasy,50
+1878,2400,Prancer (1989),1989,Children's|Drama,9
+1879,2401,Pale Rider (1985),1985,Western,202
+1880,2402,Rambo: First Blood Part II (1985),1985,Action|War,103
+1881,2403,First Blood (1982),1982,Action,218
+1882,2404,Rambo III (1988),1988,Action|War,42
+1883,2405,"Jewel of the Nile, The (1985)",1985,Action|Adventure|Comedy|Romance,245
+1884,2406,Romancing the Stone (1984),1984,Action|Adventure|Comedy|Romance,806
+1885,2407,Cocoon (1985),1985,Comedy|Sci-Fi,536
+1886,2408,Cocoon: The Return (1988),1988,Comedy|Sci-Fi,29
+1887,2409,Rocky II (1979),1979,Action|Drama,155
+1888,2410,Rocky III (1982),1982,Action|Drama,108
+1889,2411,Rocky IV (1985),1985,Action|Drama,81
+1890,2412,Rocky V (1990),1990,Action|Drama,30
+1891,2413,Clue (1985),1985,Comedy|Mystery,183
+1892,2414,Young Sherlock Holmes (1985),1985,Action|Adventure|Mystery,170
+1893,2415,Violets Are Blue... (1986),1986,Drama|Romance,4
+1894,2416,Back to School (1986),1986,Comedy,133
+1895,2417,Heartburn (1986),1986,Comedy|Drama,22
+1896,2418,Nothing in Common (1986),1986,Comedy,39
+1897,2419,Extremities (1986),1986,Drama|Thriller,27
+1898,2420,"Karate Kid, The (1984)",1984,Drama,236
+1899,2421,"Karate Kid, Part II, The (1986)",1986,Action|Adventure|Drama,86
+1900,2422,"Karate Kid III, The (1989)",1989,Action|Adventure|Drama,18
+1901,2423,Christmas Vacation (1989),1989,Comedy,290
+1902,2424,You've Got Mail (1998),1998,Comedy|Romance,381
+1903,2425,"General, The (1998)",1998,Crime,37
+1904,2426,"Theory of Flight, The (1998)",1998,Comedy|Drama|Romance,11
+1905,2427,"Thin Red Line, The (1998)",1998,Action|Drama|War,389
+1906,2428,"Faculty, The (1998)",1998,Horror|Sci-Fi,120
+1907,2429,Mighty Joe Young (1998),1998,Adventure|Children's|Drama,44
+1908,2430,Mighty Joe Young (1949),1949,Adventure|Children's|Drama,54
+1909,2431,Patch Adams (1998),1998,Comedy|Drama,185
+1910,2432,Stepmom (1998),1998,Drama,55
+1911,2433,"Civil Action, A (1998)",1998,Drama,274
+1912,2434,Down in the Delta (1998),1998,Drama,34
+1913,2435,Hurlyburly (1998),1998,Drama,36
+1914,2436,Tea with Mussolini (1999),1999,Comedy,70
+1915,2437,Wilde (1997),1997,Drama,52
+1916,2439,Affliction (1997),1997,Drama,112
+1917,2440,Another Day in Paradise (1998),1998,Drama,24
+1918,2441,"Hi-Lo Country, The (1998)",1998,Drama|Western,9
+1919,2442,Hilary and Jackie (1998),1998,Drama,111
+1920,2443,Playing by Heart (1998),1998,Drama|Romance,69
+1921,2445,At First Sight (1999),1999,Drama,15
+1922,2446,In Dreams (1999),1999,Thriller,12
+1923,2447,Varsity Blues (1999),1999,Comedy|Drama,95
+1924,2448,Virus (1999),1999,Horror|Sci-Fi,26
+1925,2450,Howard the Duck (1986),1986,Adventure|Children's|Sci-Fi,51
+1926,2451,"Gate, The (1987)",1987,Horror,27
+1927,2453,"Boy Who Could Fly, The (1986)",1986,Drama|Fantasy,73
+1928,2454,"Fly, The (1958)",1958,Horror|Sci-Fi,222
+1929,2455,"Fly, The (1986)",1986,Horror|Sci-Fi,540
+1930,2456,"Fly II, The (1989)",1989,Horror|Sci-Fi,33
+1931,2457,Running Scared (1986),1986,Action|Comedy,121
+1932,2458,Armed and Dangerous (1986),1986,Comedy|Crime,17
+1933,2459,"Texas Chainsaw Massacre, The (1974)",1974,Horror,119
+1934,2460,"Texas Chainsaw Massacre 2, The (1986)",1986,Horror,19
+1935,2461,Leatherface: Texas Chainsaw Massacre III (1990),1990,Horror,6
+1936,2462,"Return of the Texas Chainsaw Massacre, The (1994)",1994,Horror,6
+1937,2463,Ruthless People (1986),1986,Comedy,231
+1938,2466,Belizaire the Cajun (1986),1986,Drama,6
+1939,2467,"Name of the Rose, The (1986)",1986,Mystery,223
+1940,2468,Jumpin' Jack Flash (1986),1986,Action|Comedy|Romance|Thriller,98
+1941,2469,Peggy Sue Got Married (1986),1986,Comedy|Romance,207
+1942,2470,Crocodile Dundee (1986),1986,Adventure|Comedy,442
+1943,2471,Crocodile Dundee II (1988),1988,Adventure|Comedy,77
+1944,2472,Tough Guys (1986),1986,Comedy,17
+1945,2473,Soul Man (1986),1986,Comedy,21
+1946,2474,"Color of Money, The (1986)",1986,Drama,169
+1947,2475,52 Pick-Up (1986),1986,Action|Mystery|Thriller,59
+1948,2476,Heartbreak Ridge (1986),1986,Action|War,123
+1949,2478,Three Amigos! (1986),1986,Comedy|Western,212
+1950,2481,My Name Is Joe (1998),1998,Drama|Romance,21
+1951,2482,Still Crazy (1998),1998,Comedy|Romance,13
+1952,2483,"Day of the Beast, The (El Día de la bestia) (1995)",1995,Comedy|Horror|Thriller,12
+1953,2485,She's All That (1999),1999,Comedy|Romance,129
+1954,2488,Peeping Tom (1960),1960,Drama|Horror|Thriller,65
+1955,2490,Payback (1999),1999,Action|Thriller,415
+1956,2491,Simply Irresistible (1999),1999,Comedy|Romance,33
+1957,2492,20 Dates (1998),1998,Comedy,43
+1958,2493,"Harmonists, The (1997)",1997,Drama,22
+1959,2494,"Last Days, The (1998)",1998,Documentary,20
+1960,2495,"Fantastic Planet, The (La Planète sauvage) (1973)",1973,Animation|Sci-Fi,58
+1961,2496,Blast from the Past (1999),1999,Comedy|Romance,170
+1962,2497,Message in a Bottle (1999),1999,Romance,54
+1963,2498,My Favorite Martian (1999),1999,Comedy|Sci-Fi,13
+1964,2499,God Said 'Ha!' (1998),1998,Comedy,32
+1965,2500,Jawbreaker (1999),1999,Comedy,25
+1966,2501,October Sky (1999),1999,Drama,468
+1967,2502,Office Space (1999),1999,Comedy|Romance,574
+1968,2503,"Apple, The (Sib) (1998)",1998,Drama,9
+1969,2504,200 Cigarettes (1999),1999,Comedy|Drama,53
+1970,2505,8MM (1999),1999,Thriller,80
+1971,2506,"Other Sister, The (1999)",1999,Comedy|Drama|Romance,85
+1972,2507,Breakfast of Champions (1999),1999,Comedy,23
+1973,2509,Eight Days a Week (1997),1997,Comedy,5
+1974,2511,"Long Goodbye, The (1973)",1973,Crime,53
+1975,2512,"Ballad of Narayama, The (Narayama Bushiko) (1982)",1982,Drama,14
+1976,2513,Pet Sematary (1989),1989,Horror,104
+1977,2514,Pet Sematary II (1992),1992,Horror,13
+1978,2516,Children of the Corn III (1994),1994,Horror,4
+1979,2517,Christine (1983),1983,Horror,90
+1980,2518,Night Shift (1982),1982,Comedy,150
+1981,2519,House on Haunted Hill (1958),1958,Horror,42
+1982,2520,Airport (1970),1970,Drama,70
+1983,2521,Airport 1975 (1974),1974,Drama,13
+1984,2522,Airport '77 (1977),1977,Drama,7
+1985,2523,Rollercoaster (1977),1977,Drama|Thriller,4
+1986,2524,"Towering Inferno, The (1974)",1974,Action|Drama,80
+1987,2525,Alligator (1980),1980,Action|Horror|Sci-Fi,20
+1988,2526,Meteor (1979),1979,Sci-Fi,16
+1989,2527,Westworld (1973),1973,Action|Sci-Fi|Thriller|Western,319
+1990,2528,Logan's Run (1976),1976,Action|Adventure|Sci-Fi,320
+1991,2529,Planet of the Apes (1968),1968,Action|Sci-Fi,704
+1992,2530,Beneath the Planet of the Apes (1970),1970,Action|Sci-Fi,115
+1993,2531,Battle for the Planet of the Apes (1973),1973,Action|Sci-Fi,78
+1994,2532,Conquest of the Planet of the Apes (1972),1972,Action|Sci-Fi,92
+1995,2533,Escape from the Planet of the Apes (1971),1971,Action|Sci-Fi,150
+1996,2535,Earthquake (1974),1974,Action,27
+1997,2539,Analyze This (1999),1999,Comedy,292
+1998,2540,"Corruptor, The (1999)",1999,Action|Crime|Drama|Thriller,48
+1999,2541,Cruel Intentions (1999),1999,Drama,227
+2000,2542,"Lock, Stock & Two Smoking Barrels (1998)",1998,Comedy|Crime|Thriller,423
+2001,2546,"Deep End of the Ocean, The (1999)",1999,Drama,38
+2002,2548,"Rage: Carrie 2, The (1999)",1999,Horror,9
+2003,2549,Wing Commander (1999),1999,Action|Sci-Fi,28
+2004,2550,"Haunting, The (1963)",1963,Horror|Thriller,102
+2005,2551,Dead Ringers (1988),1988,Drama|Thriller,87
+2006,2552,My Boyfriend's Back (1993),1993,Comedy,7
+2007,2553,Village of the Damned (1960),1960,Horror|Sci-Fi|Thriller,106
+2008,2554,Children of the Damned (1963),1963,Horror|Sci-Fi|Thriller,56
+2009,2555,Baby Geniuses (1999),1999,Comedy,8
+2010,2558,Forces of Nature (1999),1999,Comedy|Romance,44
+2011,2559,"King and I, The (1999)",1999,Animation|Children's,6
+2012,2560,Ravenous (1999),1999,Drama|Horror,66
+2013,2561,True Crime (1999),1999,Crime|Thriller,43
+2014,2562,Bandits (1997),1997,Drama,7
+2015,2565,"King and I, The (1956)",1956,Musical,272
+2016,2566,Doug's 1st Movie (1999),1999,Animation|Children's,5
+2017,2567,EDtv (1999),1999,Comedy,113
+2018,2568,"Mod Squad, The (1999)",1999,Action|Crime,17
+2019,2569,Among Giants (1998),1998,Drama|Romance,5
+2020,2570,"Walk on the Moon, A (1999)",1999,Drama|Romance,61
+2021,2571,"Matrix, The (1999)",1999,Action|Sci-Fi|Thriller,2141
+2022,2572,10 Things I Hate About You (1999),1999,Comedy|Romance,347
+2023,2573,Tango (1998),1998,Drama,22
+2024,2574,"Out-of-Towners, The (1999)",1999,Comedy,43
+2025,2575,"Dreamlife of Angels, The (La Vie rêvée des anges) (1998)",1998,Drama,102
+2026,2577,Metroland (1997),1997,Comedy|Drama,9
+2027,2579,Following (1998),1998,Drama,19
+2028,2580,Go (1999),1999,Crime,493
+2029,2581,Never Been Kissed (1999),1999,Comedy|Romance,237
+2030,2582,Twin Dragons (Shuang long hui) (1992),1992,Action|Comedy,26
+2031,2583,Cookie's Fortune (1999),1999,Mystery,134
+2032,2585,"Lovers of the Arctic Circle, The (Los Amantes del Círculo Polar) (1998)",1998,Drama|Romance,32
+2033,2586,"Goodbye, Lover (1999)",1999,Comedy|Crime|Thriller,10
+2034,2587,Life (1999),1999,Comedy,28
+2035,2589,Friends & Lovers (1999),1999,Comedy|Drama|Romance,16
+2036,2590,Hideous Kinky (1998),1998,Drama,17
+2037,2593,"Monster, The (Il Mostro) (1994)",1994,Comedy,23
+2038,2594,Open Your Eyes (Abre los ojos) (1997),1997,Drama|Romance|Sci-Fi,43
+2039,2596,SLC Punk! (1998),1998,Comedy|Drama,79
+2040,2597,Lost & Found (1999),1999,Comedy|Romance,13
+2041,2598,Pushing Tin (1999),1999,Comedy,168
+2042,2599,Election (1999),1999,Comedy,1110
+2043,2600,eXistenZ (1999),1999,Action|Sci-Fi|Thriller,184
+2044,2605,Entrapment (1999),1999,Crime|Thriller,296
+2045,2606,Idle Hands (1999),1999,Comedy|Horror,68
+2046,2607,Get Real (1998),1998,Drama,51
+2047,2609,"King of Masks, The (Bian Lian) (1996)",1996,Drama,59
+2048,2610,Three Seasons (1999),1999,Drama,29
+2049,2611,"Winslow Boy, The (1998)",1998,Drama,102
+2050,2612,Mildred Pierce (1945),1945,Drama,104
+2051,2613,Night of the Comet (1984),1984,Action|Horror|Sci-Fi,97
+2052,2615,My Science Project (1985),1985,Adventure|Sci-Fi,58
+2053,2616,Dick Tracy (1990),1990,Action|Crime,116
+2054,2617,"Mummy, The (1999)",1999,Action|Adventure|Horror|Thriller,481
+2055,2618,"Castle, The (1997)",1997,Comedy,32
+2056,2620,This Is My Father (1998),1998,Drama|Romance,24
+2057,2621,Xiu Xiu: The Sent-Down Girl (Tian yu) (1998),1998,Drama|Romance,43
+2058,2622,"Midsummer Night's Dream, A (1999)",1999,Comedy|Fantasy,185
+2059,2624,After Life (1998),1998,Drama,78
+2060,2625,Black Mask (Hak hap) (1996),1996,Action,24
+2061,2626,Edge of Seventeen (1998),1998,Comedy|Drama|Romance,22
+2062,2627,Endurance (1998),1998,Documentary|Drama,8
+2063,2628,Star Wars: Episode I - The Phantom Menace (1999),1999,Action|Adventure|Fantasy|Sci-Fi,1112
+2064,2629,"Love Letter, The (1999)",1999,Comedy|Romance,34
+2065,2630,Besieged (L' Assedio) (1998),1998,Drama,24
+2066,2632,"Saragossa Manuscript, The (Rekopis znaleziony w Saragossie) (1965)",1965,Drama,6
+2067,2633,"Mummy, The (1932)",1932,Horror|Romance,83
+2068,2634,"Mummy, The (1959)",1959,Horror,36
+2069,2635,"Mummy's Curse, The (1944)",1944,Horror,14
+2070,2637,"Mummy's Hand, The (1940)",1940,Horror,5
+2071,2638,"Mummy's Tomb, The (1942)",1942,Horror,10
+2072,2639,Mommie Dearest (1981),1981,Drama,67
+2073,2640,Superman (1978),1978,Action|Adventure|Sci-Fi,650
+2074,2641,Superman II (1980),1980,Action|Adventure|Sci-Fi,311
+2075,2642,Superman III (1983),1983,Action|Adventure|Sci-Fi,56
+2076,2643,Superman IV: The Quest for Peace (1987),1987,Action|Adventure|Sci-Fi,20
+2077,2644,Dracula (1931),1931,Horror,162
+2078,2645,Dracula (1958),1958,Horror,48
+2079,2646,House of Dracula (1945),1945,Horror,14
+2080,2647,House of Frankenstein (1944),1944,Horror,23
+2081,2648,Frankenstein (1931),1931,Horror,289
+2082,2649,Son of Frankenstein (1939),1939,Horror,28
+2083,2650,"Ghost of Frankenstein, The (1942)",1942,Horror,8
+2084,2651,Frankenstein Meets the Wolf Man (1943),1943,Horror,34
+2085,2652,"Curse of Frankenstein, The (1957)",1957,Horror,22
+2086,2653,Son of Dracula (1943),1943,Horror,12
+2087,2654,"Wolf Man, The (1941)",1941,Horror,85
+2088,2656,Tarantula (1955),1955,Horror|Sci-Fi,17
+2089,2657,"Rocky Horror Picture Show, The (1975)",1975,Comedy|Horror|Musical|Sci-Fi,573
+2090,2659,It Came from Hollywood (1982),1982,Comedy|Documentary,19
+2091,2660,"Thing From Another World, The (1951)",1951,Sci-Fi,90
+2092,2661,It Came from Outer Space (1953),1953,Sci-Fi,40
+2093,2662,"War of the Worlds, The (1953)",1953,Action|Sci-Fi|War,377
+2094,2663,It Came from Beneath the Sea (1955),1955,Sci-Fi,17
+2095,2664,Invasion of the Body Snatchers (1956),1956,Horror|Sci-Fi,433
+2096,2665,Earth Vs. the Flying Saucers (1956),1956,Sci-Fi,35
+2097,2666,It Conquered the World (1956),1956,Sci-Fi,13
+2098,2667,"Mole People, The (1956)",1956,Sci-Fi,14
+2099,2668,Swamp Thing (1982),1982,Horror|Sci-Fi,38
+2100,2669,Pork Chop Hill (1959),1959,War,65
+2101,2670,"Run Silent, Run Deep (1958)",1958,War,171
+2102,2671,Notting Hill (1999),1999,Comedy|Romance,467
+2103,2672,"Thirteenth Floor, The (1999)",1999,Drama|Sci-Fi|Thriller,150
+2104,2673,Eternity and a Day (Mia eoniotita ke mia mera ) (1998),1998,Drama,5
+2105,2674,"Loss of Sexual Innocence, The (1999)",1999,Drama,7
+2106,2675,Twice Upon a Yesterday (1998),1998,Comedy|Drama|Romance,5
+2107,2676,Instinct (1999),1999,Drama|Thriller,93
+2108,2677,Buena Vista Social Club (1999),1999,Documentary,171
+2109,2678,Desert Blue (1999),1999,Drama,8
+2110,2681,Free Enterprise (1998),1998,Comedy|Romance|Sci-Fi,24
+2111,2682,Limbo (1999),1999,Drama,73
+2112,2683,Austin Powers: The Spy Who Shagged Me (1999),1999,Comedy,693
+2113,2686,"Red Violin, The (Le Violon rouge) (1998)",1998,Drama|Mystery,415
+2114,2687,Tarzan (1999),1999,Animation|Children's,262
+2115,2688,"General's Daughter, The (1999)",1999,Drama|Thriller,243
+2116,2689,Get Bruce (1999),1999,Documentary,18
+2117,2690,"Ideal Husband, An (1999)",1999,Comedy,244
+2118,2691,"Legend of 1900, The (Leggenda del pianista sull'oceano) (1998)",1998,Drama,5
+2119,2692,Run Lola Run (Lola rennt) (1998),1998,Action|Crime|Romance,881
+2120,2693,Trekkies (1997),1997,Documentary,156
+2121,2694,Big Daddy (1999),1999,Comedy,293
+2122,2696,"Dinner Game, The (Le Dîner de cons) (1998)",1998,Comedy,51
+2123,2697,My Son the Fanatic (1998),1998,Comedy|Drama|Romance,32
+2124,2699,Arachnophobia (1990),1990,Action|Comedy|Sci-Fi|Thriller,426
+2125,2700,"South Park: Bigger, Longer and Uncut (1999)",1999,Animation|Comedy,835
+2126,2701,Wild Wild West (1999),1999,Action|Sci-Fi|Western,96
+2127,2702,Summer of Sam (1999),1999,Drama,130
+2128,2704,"Lovers on the Bridge, The (Les Amants du Pont-Neuf) (1991)",1991,Drama|Romance,16
+2129,2706,American Pie (1999),1999,Comedy,866
+2130,2707,Arlington Road (1999),1999,Thriller,343
+2131,2708,"Autumn Tale, An (Conte d'automne) (1998)",1998,Romance,33
+2132,2709,Muppets From Space (1999),1999,Children's|Comedy,94
+2133,2710,"Blair Witch Project, The (1999)",1999,Horror,503
+2134,2711,My Life So Far (1999),1999,Drama,18
+2135,2712,Eyes Wide Shut (1999),1999,Drama,418
+2136,2713,Lake Placid (1999),1999,Horror|Thriller,81
+2137,2714,"Wood, The (1999)",1999,Drama,31
+2138,2716,Ghostbusters (1984),1984,Comedy|Horror,1524
+2139,2717,Ghostbusters II (1989),1989,Comedy|Horror,145
+2140,2718,Drop Dead Gorgeous (1999),1999,Comedy,151
+2141,2719,"Haunting, The (1999)",1999,Horror|Thriller,72
+2142,2720,Inspector Gadget (1999),1999,Action|Adventure|Children's|Comedy,35
+2143,2721,Trick (1999),1999,Romance,50
+2144,2722,Deep Blue Sea (1999),1999,Action|Sci-Fi|Thriller,164
+2145,2723,Mystery Men (1999),1999,Action|Adventure|Comedy,298
+2146,2724,Runaway Bride (1999),1999,Comedy|Romance,229
+2147,2725,Twin Falls Idaho (1999),1999,Drama,59
+2148,2726,"Killing, The (1956)",1956,Crime|Film-Noir,107
+2149,2727,Killer's Kiss (1955),1955,Film-Noir,15
+2150,2728,Spartacus (1960),1960,Drama,313
+2151,2729,Lolita (1962),1962,Drama,136
+2152,2730,Barry Lyndon (1975),1975,Drama,87
+2153,2731,"400 Blows, The (Les Quatre cents coups) (1959)",1959,Drama,155
+2154,2732,Jules and Jim (Jules et Jim) (1961),1961,Drama,107
+2155,2733,Vibes (1988),1988,Adventure|Comedy,10
+2156,2734,"Mosquito Coast, The (1986)",1986,Drama,210
+2157,2735,"Golden Child, The (1986)",1986,Action|Adventure|Comedy,121
+2158,2736,Brighton Beach Memoirs (1986),1986,Comedy,103
+2159,2737,Assassination (1987),1987,Action,7
+2160,2738,Crimes of the Heart (1986),1986,Comedy|Drama,40
+2161,2739,"Color Purple, The (1985)",1985,Drama,304
+2162,2741,No Mercy (1986),1986,Action|Thriller,25
+2163,2743,Native Son (1986),1986,Drama,8
+2164,2744,Otello (1986),1986,Drama,21
+2165,2745,"Mission, The (1986)",1986,Drama,159
+2166,2746,Little Shop of Horrors (1986),1986,Comedy|Horror|Musical,433
+2167,2747,"Little Shop of Horrors, The (1960)",1960,Comedy|Horror,150
+2168,2748,Allan Quartermain and the Lost City of Gold (1987),1987,Action|Adventure,10
+2169,2749,"Morning After, The (1986)",1986,Drama|Mystery,31
+2170,2750,Radio Days (1987),1987,Comedy|Drama,176
+2171,2751,From the Hip (1987),1987,Comedy,16
+2172,2752,Outrageous Fortune (1987),1987,Comedy|Mystery,48
+2173,2753,"Bedroom Window, The (1987)",1987,Thriller,31
+2174,2755,Light of Day (1987),1987,Drama,4
+2175,2756,Wanted: Dead or Alive (1987),1987,Action,11
+2176,2757,Frances (1982),1982,Drama,92
+2177,2758,Plenty (1985),1985,Drama,9
+2178,2759,Dick (1999),1999,Comedy,198
+2179,2761,"Iron Giant, The (1999)",1999,Animation|Children's,504
+2180,2762,"Sixth Sense, The (1999)",1999,Thriller,2076
+2181,2763,"Thomas Crown Affair, The (1999)",1999,Action|Thriller,612
+2182,2764,"Thomas Crown Affair, The (1968)",1968,Crime|Drama|Thriller,151
+2183,2766,"Adventures of Sebastian Cole, The (1998)",1998,Comedy|Drama,18
+2184,2767,Illuminata (1998),1998,Comedy,10
+2185,2768,Stiff Upper Lips (1998),1998,Comedy,7
+2186,2769,"Yards, The (1999)",1999,Crime|Mystery,25
+2187,2770,Bowfinger (1999),1999,Comedy,389
+2188,2771,Brokedown Palace (1999),1999,Drama,47
+2189,2772,Detroit Rock City (1999),1999,Comedy,82
+2190,2773,Alice and Martin (Alice et Martin) (1998),1998,Drama,4
+2191,2774,Better Than Chocolate (1999),1999,Comedy|Romance,37
+2192,2775,Head On (1998),1998,Drama,5
+2193,2776,"Marcello Mastroianni: I Remember Yes, I Remember (1997)",1997,Documentary,7
+2194,2779,Heaven Can Wait (1978),1978,Comedy,189
+2195,2780,"Raven, The (1963)",1963,Comedy|Horror,29
+2196,2781,"Tingler, The (1959)",1959,Horror,24
+2197,2782,Pit and the Pendulum (1961),1961,Horror,59
+2198,2784,"Masque of the Red Death, The (1964)",1964,Horror,26
+2199,2785,Tales of Terror (1962),1962,Horror,10
+2200,2786,Haunted Honeymoon (1986),1986,Comedy,11
+2201,2787,Cat's Eye (1985),1985,Horror,37
+2202,2788,And Now for Something Completely Different (1971),1971,Comedy,363
+2203,2789,Damien: Omen II (1978),1978,Horror,48
+2204,2790,"Final Conflict, The (a.k.a. Omen III: The Final Conflict) (1981)",1981,Horror,11
+2205,2791,Airplane! (1980),1980,Comedy,1249
+2206,2792,Airplane II: The Sequel (1982),1982,Comedy,175
+2207,2793,"American Werewolf in Paris, An (1997)",1997,Comedy|Horror,72
+2208,2794,European Vacation (1985),1985,Comedy,112
+2209,2795,Vacation (1983),1983,Comedy,370
+2210,2796,Funny Farm (1988),1988,Comedy,76
+2211,2797,Big (1988),1988,Comedy|Fantasy,1033
+2212,2798,Problem Child (1990),1990,Comedy,10
+2213,2799,Problem Child 2 (1991),1991,Comedy,7
+2214,2800,Little Nemo: Adventures in Slumberland (1992),1992,Animation|Children's,9
+2215,2801,Oscar and Lucinda (a.k.a. Oscar & Lucinda) (1997),1997,Drama|Romance,50
+2216,2802,Tequila Sunrise (1988),1988,Action|Romance|Thriller,96
+2217,2803,"Pelican Brief, The (1993)",1993,Thriller,144
+2218,2804,"Christmas Story, A (1983)",1983,Comedy|Drama,1094
+2219,2805,Mickey Blue Eyes (1999),1999,Comedy|Romance,110
+2220,2806,Teaching Mrs. Tingle (1999),1999,Comedy|Thriller,40
+2221,2808,Universal Soldier (1992),1992,Action|Sci-Fi,58
+2222,2809,Love Stinks (1999),1999,Comedy,6
+2223,2810,Perfect Blue (1997),1997,Animation|Mystery,26
+2224,2812,In Too Deep (1999),1999,Action|Thriller,17
+2225,2813,"Source, The (1999)",1999,Documentary,18
+2226,2815,Iron Eagle (1986),1986,Action|War,49
+2227,2816,Iron Eagle II (1988),1988,Action|War,8
+2228,2817,Aces: Iron Eagle III (1992),1992,Action|War,8
+2229,2819,Three Days of the Condor (1975),1975,Thriller,243
+2230,2820,Hamlet (1964),1964,Drama,28
+2231,2822,Medicine Man (1992),1992,Adventure|Romance,83
+2232,2824,On the Ropes (1999),1999,Documentary,9
+2233,2826,"13th Warrior, The (1999)",1999,Action|Horror|Thriller,324
+2234,2827,"Astronaut's Wife, The (1999)",1999,Sci-Fi|Thriller,52
+2235,2828,Dudley Do-Right (1999),1999,Children's|Comedy,9
+2236,2829,"Muse, The (1999)",1999,Comedy|Drama,45
+2237,2830,Cabaret Balkan (Bure Baruta) (1998),1998,Drama,8
+2238,2833,Lucie Aubrac (1997),1997,Romance|War,5
+2239,2834,"Very Thought of You, The (1998)",1998,Comedy|Romance,10
+2240,2835,Chill Factor (1999),1999,Action|Thriller,6
+2241,2836,Outside Providence (1999),1999,Comedy,66
+2242,2837,Bedrooms & Hallways (1998),1998,Comedy|Romance,11
+2243,2839,West Beirut (West Beyrouth) (1998),1998,Drama,7
+2244,2840,Stigmata (1999),1999,Thriller,127
+2245,2841,Stir of Echoes (1999),1999,Thriller,283
+2246,2842,Best Laid Plans (1999),1999,Crime|Drama,21
+2247,2843,"Black Cat, White Cat (Crna macka, beli macor) (1998)",1998,Comedy|Romance,16
+2248,2844,"Minus Man, The (1999)",1999,Drama|Mystery,35
+2249,2846,"Adventures of Milo and Otis, The (1986)",1986,Children's,74
+2250,2847,Only Angels Have Wings (1939),1939,Drama,23
+2251,2848,Othello (1952),1952,Drama,30
+2252,2849,Queens Logic (1991),1991,Comedy|Drama,8
+2253,2851,Saturn 3 (1979),1979,Adventure|Sci-Fi|Thriller,17
+2254,2852,"Soldier's Story, A (1984)",1984,Drama,106
+2255,2853,"Communion (a.k.a. Alice, Sweet Alice/Holy Terror) (1977)",1977,Horror,6
+2256,2856,I Saw What You Did (1965),1965,Thriller,22
+2257,2857,Yellow Submarine (1968),1968,Animation|Musical,244
+2258,2858,American Beauty (1999),1999,Comedy|Drama,2808
+2259,2859,Stop Making Sense (1984),1984,Documentary,202
+2260,2860,Blue Streak (1999),1999,Comedy,49
+2261,2861,For Love of the Game (1999),1999,Comedy|Drama,151
+2262,2862,Caligula (1980),1980,Drama,20
+2263,2863,"Hard Day's Night, A (1964)",1964,Comedy|Musical,350
+2264,2864,Splendor (1999),1999,Comedy,11
+2265,2865,Sugar Town (1999),1999,Comedy,5
+2266,2866,"Buddy Holly Story, The (1978)",1978,Drama,119
+2267,2867,Fright Night (1985),1985,Comedy|Horror,156
+2268,2868,Fright Night Part II (1989),1989,Horror,6
+2269,2870,Barefoot in the Park (1967),1967,Comedy,109
+2270,2871,Deliverance (1972),1972,Adventure|Thriller,525
+2271,2872,Excalibur (1981),1981,Action|Drama|Fantasy|Romance,483
+2272,2874,"Pajama Game, The (1957)",1957,Comedy,34
+2273,2875,Sommersby (1993),1993,Drama|Mystery|Romance,122
+2274,2876,Thumbelina (1994),1994,Animation|Children's,12
+2275,2877,Tommy (1975),1975,Drama|Musical,61
+2276,2879,Operation Condor (Feiying gaiwak) (1990),1990,Action|Adventure|Comedy,79
+2277,2880,Operation Condor 2 (Longxiong hudi) (1990),1990,Action|Adventure|Comedy,39
+2278,2881,Double Jeopardy (1999),1999,Action|Thriller,321
+2279,2882,Jakob the Liar (1999),1999,Drama,37
+2280,2883,Mumford (1999),1999,Comedy,155
+2281,2884,Dog Park (1998),1998,Comedy|Romance,5
+2282,2885,Guinevere (1999),1999,Drama|Romance,29
+2283,2886,"Adventures of Elmo in Grouchland, The (1999)",1999,Children's|Comedy,7
+2284,2888,Drive Me Crazy (1999),1999,Comedy|Romance,29
+2285,2889,"Mystery, Alaska (1999)",1999,Comedy,151
+2286,2890,Three Kings (1999),1999,Drama|War,696
+2287,2891,"Happy, Texas (1999)",1999,Comedy,99
+2288,2893,Plunkett & MaCleane (1999),1999,Action|Drama,17
+2289,2894,Romance (1999),1999,Drama|Romance,5
+2290,2896,Alvarez Kelly (1966),1966,Western,10
+2291,2897,And the Ship Sails On (E la nave va) (1984),1984,Comedy|War,9
+2292,2898,"Dark Half, The (1993)",1993,Horror|Mystery,20
+2293,2899,Gulliver's Travels (1939),1939,Adventure|Animation|Children's,62
+2294,2900,Monkey Shines (1988),1988,Horror|Sci-Fi,40
+2295,2901,Phantasm (1979),1979,Horror|Sci-Fi,135
+2296,2902,Psycho II (1983),1983,Horror|Thriller,19
+2297,2903,Psycho III (1986),1986,Horror|Thriller,6
+2298,2904,Rain (1932),1932,Drama,11
+2299,2905,Sanjuro (1962),1962,Action|Adventure,65
+2300,2906,Random Hearts (1999),1999,Drama|Romance,31
+2301,2907,Superstar (1999),1999,Comedy,44
+2302,2908,Boys Don't Cry (1999),1999,Drama,617
+2303,2912,"Limey, The (1999)",1999,Action|Crime|Drama,284
+2304,2913,"Mating Habits of the Earthbound Human, The (1998)",1998,Comedy,7
+2305,2915,Risky Business (1983),1983,Comedy,483
+2306,2916,Total Recall (1990),1990,Action|Adventure|Sci-Fi|Thriller,1225
+2307,2917,Body Heat (1981),1981,Crime|Thriller,382
+2308,2918,Ferris Bueller's Day Off (1986),1986,Comedy,1149
+2309,2919,Year of Living Dangerously (1982),1982,Drama|Romance,278
+2310,2920,Children of Paradise (Les enfants du paradis) (1945),1945,Drama|Romance,80
+2311,2921,High Plains Drifter (1972),1972,Western,224
+2312,2922,Hang 'em High (1967),1967,Western,156
+2313,2923,Citizen's Band (a.k.a. Handle with Care) (1977),1977,Comedy,8
+2314,2924,Drunken Master (Zui quan) (1979),1979,Action|Comedy,95
+2315,2925,"Conformist, The (Il Conformista) (1970)",1970,Drama,47
+2316,2926,Hairspray (1988),1988,Comedy|Drama,211
+2317,2927,Brief Encounter (1946),1946,Drama|Romance,75
+2318,2928,"Razor's Edge, The (1984)",1984,Drama,33
+2319,2929,Reds (1981),1981,Drama,121
+2320,2931,Time of the Gypsies (Dom za vesanje) (1989),1989,Drama,7
+2321,2932,Days of Heaven (1978),1978,Drama,81
+2322,2933,"Fire Within, The (Le Feu Follet) (1963)",1963,Drama,5
+2323,2935,"Lady Eve, The (1941)",1941,Comedy|Romance,117
+2324,2936,Sullivan's Travels (1942),1942,Comedy,123
+2325,2937,"Palm Beach Story, The (1942)",1942,Comedy,81
+2326,2938,Man Facing Southeast (Hombre Mirando al Sudeste) (1986),1986,Drama,21
+2327,2939,Niagara (1953),1953,Drama|Thriller,24
+2328,2940,Gilda (1946),1946,Film-Noir,77
+2329,2941,South Pacific (1958),1958,Musical|Romance|War,145
+2330,2942,Flashdance (1983),1983,Drama|Romance,124
+2331,2943,Indochine (1992),1992,Drama|Romance,102
+2332,2944,"Dirty Dozen, The (1967)",1967,Action|War,531
+2333,2945,Mike's Murder (1984),1984,Mystery,6
+2334,2946,Help! (1965),1965,Comedy|Musical,176
+2335,2947,Goldfinger (1964),1964,Action,668
+2336,2948,From Russia with Love (1963),1963,Action,539
+2337,2949,Dr. No (1962),1962,Action,459
+2338,2950,"Blue Lagoon, The (1980)",1980,Adventure|Drama|Romance,39
+2339,2951,"Fistful of Dollars, A (1964)",1964,Action|Western,395
+2340,2952,"Hard 8 (a.k.a. Sydney, a.k.a. Hard Eight) (1996)",1996,Crime|Thriller,123
+2341,2953,Home Alone 2: Lost in New York (1992),1992,Children's|Comedy,49
+2342,2956,Someone to Watch Over Me (1987),1987,Action|Crime|Thriller,46
+2343,2959,Fight Club (1999),1999,Drama,1059
+2344,2961,"Story of Us, The (1999)",1999,Comedy|Drama,72
+2345,2963,Joe the King (1999),1999,Crime|Drama,11
+2346,2964,Julien Donkey-Boy (1999),1999,Drama,6
+2347,2965,"Omega Code, The (1999)",1999,Action,7
+2348,2966,"Straight Story, The (1999)",1999,Drama,319
+2349,2967,"Bad Seed, The (1956)",1956,Drama|Thriller,80
+2350,2968,Time Bandits (1981),1981,Adventure|Fantasy|Sci-Fi,606
+2351,2969,"Man and a Woman, A (Un Homme et une Femme) (1966)",1966,Drama|Romance,64
+2352,2970,Fitzcarraldo (1982),1982,Adventure|Drama,69
+2353,2971,All That Jazz (1979),1979,Musical,209
+2354,2972,Red Sorghum (Hong Gao Liang) (1987),1987,Drama|War,48
+2355,2973,Crimes and Misdemeanors (1989),1989,Comedy,347
+2356,2975,"Best Man, The (1999)",1999,Drama,36
+2357,2976,Bringing Out the Dead (1999),1999,Drama|Horror,212
+2358,2977,Crazy in Alabama (1999),1999,Comedy|Drama,13
+2359,2978,Three to Tango (1999),1999,Comedy|Romance,27
+2360,2979,Body Shots (1999),1999,Drama,5
+2361,2981,"Brother, Can You Spare a Dime? (1975)",1975,Documentary,9
+2362,2983,"Ipcress File, The (1965)",1965,Thriller,61
+2363,2984,On Any Sunday (1971),1971,Documentary,5
+2364,2985,Robocop (1987),1987,Action|Crime|Sci-Fi,625
+2365,2986,Robocop 2 (1990),1990,Action|Crime|Sci-Fi,52
+2366,2987,Who Framed Roger Rabbit? (1988),1988,Adventure|Animation|Film-Noir,1031
+2367,2988,Melvin and Howard (1980),1980,Drama,61
+2368,2989,For Your Eyes Only (1981),1981,Action,215
+2369,2990,Licence to Kill (1989),1989,Action,149
+2370,2991,Live and Let Die (1973),1973,Action,236
+2371,2992,Rawhead Rex (1986),1986,Horror|Thriller,7
+2372,2993,Thunderball (1965),1965,Action,245
+2373,2994,"City, The (1998)",1998,Drama,5
+2374,2995,"House on Haunted Hill, The (1999)",1999,Horror,43
+2375,2996,Music of the Heart (1999),1999,Drama,69
+2376,2997,Being John Malkovich (1999),1999,Comedy,1730
+2377,2998,Dreaming of Joseph Lees (1998),1998,Romance,7
+2378,3000,"Princess Mononoke, The (Mononoke Hime) (1997)",1997,Action|Adventure|Animation,261
+2379,3002,My Best Fiend (Mein liebster Feind) (1999),1999,Documentary,23
+2380,3004,"Bachelor, The (1999)",1999,Comedy|Romance,42
+2381,3005,"Bone Collector, The (1999)",1999,Thriller,296
+2382,3006,"Insider, The (1999)",1999,Drama,672
+2383,3007,American Movie (1999),1999,Documentary,211
+2384,3008,Last Night (1998),1998,Thriller,33
+2385,3010,Rosetta (1999),1999,Drama,20
+2386,3011,"They Shoot Horses, Don't They? (1969)",1969,Drama,87
+2387,3013,Bride of Re-Animator (1990),1990,Comedy|Horror,20
+2388,3014,Bustin' Loose (1981),1981,Comedy,12
+2389,3015,Coma (1978),1978,Thriller,68
+2390,3016,Creepshow (1982),1982,Horror,149
+2391,3017,Creepshow 2 (1987),1987,Horror,13
+2392,3018,Re-Animator (1985),1985,Horror,133
+2393,3019,Drugstore Cowboy (1989),1989,Crime|Drama,307
+2394,3020,Falling Down (1993),1993,Action|Drama,263
+2395,3021,"Funhouse, The (1981)",1981,Horror,13
+2396,3022,"General, The (1927)",1927,Comedy,176
+2397,3024,Piranha (1978),1978,Horror|Sci-Fi,24
+2398,3025,Rough Night in Jericho (1967),1967,Western,6
+2399,3028,"Taming of the Shrew, The (1967)",1967,Comedy,84
+2400,3029,Nighthawks (1981),1981,Action|Drama,76
+2401,3030,Yojimbo (1961),1961,Comedy|Drama|Western,194
+2402,3031,Repossessed (1990),1990,Comedy,8
+2403,3032,"Omega Man, The (1971)",1971,Sci-Fi,119
+2404,3033,Spaceballs (1987),1987,Comedy|Sci-Fi,421
+2405,3034,Robin Hood (1973),1973,Animation|Children's,218
+2406,3035,Mister Roberts (1955),1955,Comedy|Drama|War,340
+2407,3036,Quest for Fire (1981),1981,Adventure,78
+2408,3037,Little Big Man (1970),1970,Comedy|Drama|Western,441
+2409,3038,"Face in the Crowd, A (1957)",1957,Drama,62
+2410,3039,Trading Places (1983),1983,Comedy,562
+2411,3040,Meatballs (1979),1979,Comedy,132
+2412,3044,Dead Again (1991),1991,Mystery|Romance|Thriller,402
+2413,3045,Peter's Friends (1992),1992,Comedy|Drama,40
+2414,3046,"Incredibly True Adventure of Two Girls in Love, The (1995)",1995,Comedy|Romance,45
+2415,3047,Experience Preferred... But Not Essential (1982),1982,Drama,8
+2416,3048,Under the Rainbow (1981),1981,Comedy,10
+2417,3049,How I Won the War (1967),1967,Comedy|War,13
+2418,3050,Light It Up (1999),1999,Drama,8
+2419,3051,Anywhere But Here (1999),1999,Drama,42
+2420,3052,Dogma (1999),1999,Comedy,615
+2421,3053,"Messenger: The Story of Joan of Arc, The (1999)",1999,Drama|War,126
+2422,3054,Pokémon: The First Movie (1998),1998,Animation|Children's,15
+2423,3055,Felicia's Journey (1999),1999,Thriller,41
+2424,3060,"Commitments, The (1991)",1991,Comedy|Drama,382
+2425,3061,Holiday Inn (1942),1942,Comedy|Musical,194
+2426,3062,"Longest Day, The (1962)",1962,Action|Drama|War,255
+2427,3063,Poison Ivy (1992),1992,Thriller,30
+2428,3064,Poison Ivy: New Seduction (1997),1997,Thriller,12
+2429,3066,Tora! Tora! Tora! (1970),1970,War,113
+2430,3067,Women on the Verge of a Nervous Breakdown (1988),1988,Comedy|Drama,249
+2431,3068,"Verdict, The (1982)",1982,Drama,257
+2432,3069,"Effect of Gamma Rays on Man-in-the-Moon Marigolds, The (1972)",1972,Drama,35
+2433,3070,"Adventures of Buckaroo Bonzai Across the 8th Dimension, The (1984)",1984,Adventure|Comedy|Sci-Fi,297
+2434,3071,Stand and Deliver (1987),1987,Drama,213
+2435,3072,Moonstruck (1987),1987,Comedy,638
+2436,3073,"Sandpiper, The (1965)",1965,Drama|Romance,13
+2437,3074,Jeremiah Johnson (1972),1972,Western,137
+2438,3075,Repulsion (1965),1965,Thriller,51
+2439,3076,Irma la Douce (1963),1963,Comedy,56
+2440,3077,42 Up (1998),1998,Documentary,73
+2441,3078,Liberty Heights (1999),1999,Drama,91
+2442,3079,Mansfield Park (1999),1999,Drama,106
+2443,3081,Sleepy Hollow (1999),1999,Horror|Romance,586
+2444,3082,"World Is Not Enough, The (1999)",1999,Action|Thriller,398
+2445,3083,All About My Mother (Todo Sobre Mi Madre) (1999),1999,Comedy|Drama,301
+2446,3086,March of the Wooden Soldiers (a.k.a. Laurel & Hardy in Toyland) (1934),1934,Comedy,47
+2447,3087,Scrooged (1988),1988,Comedy,254
+2448,3088,Harvey (1950),1950,Comedy,270
+2449,3089,"Bicycle Thief, The (Ladri di biciclette) (1948)",1948,Drama,209
+2450,3090,Matewan (1987),1987,Drama,149
+2451,3091,Kagemusha (1980),1980,Drama|War,120
+2452,3092,Chushingura (1962),1962,Drama,14
+2453,3093,McCabe & Mrs. Miller (1971),1971,Drama|Western,117
+2454,3094,Maurice (1987),1987,Drama|Romance,65
+2455,3095,"Grapes of Wrath, The (1940)",1940,Drama,400
+2456,3096,My Man Godfrey (1957),1957,Comedy,66
+2457,3097,"Shop Around the Corner, The (1940)",1940,Comedy|Romance,159
+2458,3098,"Natural, The (1984)",1984,Drama,355
+2459,3099,Shampoo (1975),1975,Comedy|Romance,111
+2460,3100,"River Runs Through It, A (1992)",1992,Drama,392
+2461,3101,Fatal Attraction (1987),1987,Thriller,490
+2462,3102,Jagged Edge (1985),1985,Thriller,153
+2463,3103,Stanley & Iris (1990),1990,Drama|Romance,19
+2464,3104,Midnight Run (1988),1988,Action|Adventure|Comedy|Crime,524
+2465,3105,Awakenings (1990),1990,Drama,431
+2466,3106,Come See the Paradise (1990),1990,Drama|Romance,11
+2467,3107,Backdraft (1991),1991,Action|Drama,411
+2468,3108,"Fisher King, The (1991)",1991,Comedy|Drama|Romance,544
+2469,3109,"River, The (1984)",1984,Drama,20
+2470,3110,Country (1984),1984,Drama,15
+2471,3111,Places in the Heart (1984),1984,Drama,136
+2472,3112,'Night Mother (1986),1986,Drama,31
+2473,3113,End of Days (1999),1999,Action|Thriller,112
+2474,3114,Toy Story 2 (1999),1999,Animation|Children's|Comedy,1248
+2475,3115,Flawless (1999),1999,Drama,43
+2476,3117,Ride with the Devil (1999),1999,Drama|Romance|War,32
+2477,3118,Tumbleweeds (1999),1999,Drama,36
+2478,3120,"Distinguished Gentleman, The (1992)",1992,Comedy,42
+2479,3121,"Hitch-Hiker, The (1953)",1953,Film-Noir,8
+2480,3122,Santa Fe Trail (1940),1940,Drama|Romance|Western,12
+2481,3124,Agnes Browne (1999),1999,Comedy|Drama,17
+2482,3125,"End of the Affair, The (1999)",1999,Drama,113
+2483,3127,Holy Smoke (1999),1999,Drama,28
+2484,3128,"Map of the World, A (1999)",1999,Drama,24
+2485,3129,Sweet and Lowdown (1999),1999,Comedy|Drama,171
+2486,3130,Bonfire of the Vanities (1990),1990,Comedy,12
+2487,3132,Daddy Long Legs (1919),1919,Comedy,22
+2488,3133,Go West (1925),1925,Comedy,25
+2489,3134,"Grand Illusion (Grande illusion, La) (1937)",1937,Drama|War,138
+2490,3135,"Great Santini, The (1979)",1979,Drama,142
+2491,3137,"Sea Wolves, The (1980)",1980,Action|War,12
+2492,3138,Stealing Home (1988),1988,Drama,23
+2493,3139,Tarzan the Fearless (1933),1933,Action|Adventure,7
+2494,3140,"Three Ages, The (1923)",1923,Comedy,6
+2495,3141,"Two Jakes, The (1990)",1990,Drama,19
+2496,3142,U2: Rattle and Hum (1988),1988,Documentary|Musical,59
+2497,3143,Hell in the Pacific (1968),1968,Drama|War,20
+2498,3144,"Glass Bottom Boat, The (1966)",1966,Comedy|Romance,19
+2499,3145,"Cradle Will Rock, The (1999)",1999,Drama,113
+2500,3146,Deuce Bigalow: Male Gigolo (1999),1999,Comedy,94
+2501,3147,"Green Mile, The (1999)",1999,Drama|Thriller,957
+2502,3148,"Cider House Rules, The (1999)",1999,Drama,520
+2503,3150,"War Zone, The (1999)",1999,Drama,35
+2504,3152,"Last Picture Show, The (1971)",1971,Drama,256
+2505,3153,"7th Voyage of Sinbad, The (1958)",1958,Action|Adventure|Fantasy,147
+2506,3155,Anna and the King (1999),1999,Drama|Romance,163
+2507,3156,Bicentennial Man (1999),1999,Comedy|Drama|Sci-Fi,126
+2508,3157,Stuart Little (1999),1999,Children's|Comedy,194
+2509,3158,"Emperor and the Assassin, The (Jing ke ci qin wang) (1999)",1999,Drama,27
+2510,3159,Fantasia 2000 (1999),1999,Animation|Children's|Musical,288
+2511,3160,Magnolia (1999),1999,Drama,757
+2512,3161,Onegin (1999),1999,Drama,7
+2513,3163,Topsy-Turvy (1999),1999,Drama,188
+2514,3165,Boiling Point (1993),1993,Action|Drama,11
+2515,3167,Carnal Knowledge (1971),1971,Drama,99
+2516,3168,Easy Rider (1969),1969,Adventure|Drama,311
+2517,3169,"Falcon and the Snowman, The (1984)",1984,Drama,131
+2518,3171,Room at the Top (1959),1959,Drama,18
+2519,3173,Any Given Sunday (1999),1999,Drama,182
+2520,3174,Man on the Moon (1999),1999,Comedy|Drama,471
+2521,3175,Galaxy Quest (1999),1999,Adventure|Comedy|Sci-Fi,1124
+2522,3176,"Talented Mr. Ripley, The (1999)",1999,Drama|Mystery|Thriller,710
+2523,3177,Next Friday (1999),1999,Comedy,32
+2524,3178,"Hurricane, The (1999)",1999,Drama,350
+2525,3179,Angela's Ashes (1999),1999,Drama,104
+2526,3181,Titus (1999),1999,Drama,99
+2527,3182,Mr. Death: The Rise and Fall of Fred A. Leuchter Jr. (1999),1999,Documentary,85
+2528,3183,"Third Miracle, The (1999)",1999,Drama,31
+2529,3185,Snow Falling on Cedars (1999),1999,Drama,180
+2530,3186,"Girl, Interrupted (1999)",1999,Drama,214
+2531,3188,"Life and Times of Hank Greenberg, The (1998)",1998,Documentary,33
+2532,3189,My Dog Skip (1999),1999,Comedy,169
+2533,3190,Supernova (2000),2000,Adventure|Sci-Fi,15
+2534,3192,"Terrorist, The (Malli) (1998)",1998,Drama,18
+2535,3194,"Way We Were, The (1973)",1973,Drama,105
+2536,3196,Stalag 17 (1953),1953,Drama|War,328
+2537,3197,"Presidio, The (1988)",1988,Action,107
+2538,3198,Papillon (1973),1973,Drama,250
+2539,3199,Pal Joey (1957),1957,Comedy|Musical|Romance,34
+2540,3200,"Last Detail, The (1973)",1973,Comedy|Drama,116
+2541,3201,Five Easy Pieces (1970),1970,Drama,256
+2542,3203,Dead Calm (1989),1989,Thriller,312
+2543,3204,"Boys from Brazil, The (1978)",1978,Thriller,120
+2544,3206,Against All Odds (1984),1984,Romance,53
+2545,3208,Loaded Weapon 1 (1993),1993,Action|Comedy,70
+2546,3210,Fast Times at Ridgemont High (1982),1982,Comedy,586
+2547,3211,"Cry in the Dark, A (1988)",1988,Drama,38
+2548,3213,Batman: Mask of the Phantasm (1993),1993,Animation|Children's,133
+2549,3214,American Flyers (1985),1985,Drama,42
+2550,3217,"Star Is Born, A (1937)",1937,Drama,39
+2551,3218,Poison (1991),1991,Drama,14
+2552,3219,Pacific Heights (1990),1990,Thriller,189
+2553,3221,"Draughtsman's Contract, The (1982)",1982,Drama,14
+2554,3222,Carmen (1984),1984,Drama,25
+2555,3223,"Zed & Two Noughts, A (1985)",1985,Drama,16
+2556,3224,Woman in the Dunes (Suna no onna) (1964),1964,Drama,56
+2557,3225,Down to You (2000),2000,Comedy|Romance,34
+2558,3230,"Odessa File, The (1974)",1974,Thriller,49
+2559,3235,Where the Buffalo Roam (1980),1980,Comedy,22
+2560,3238,Eye of the Beholder (1999),1999,Thriller,27
+2561,3240,"Big Tease, The (1999)",1999,Comedy,12
+2562,3241,"Cup, The (Phörpa) (1999)",1999,Comedy,32
+2563,3243,Encino Man (1992),1992,Comedy,49
+2564,3244,"Goodbye Girl, The (1977)",1977,Comedy|Romance,199
+2565,3245,I Am Cuba (Soy Cuba/Ya Kuba) (1964),1964,Drama,5
+2566,3246,Malcolm X (1992),1992,Drama,334
+2567,3247,Sister Act (1992),1992,Comedy|Crime,250
+2568,3248,Sister Act 2: Back in the Habit (1993),1993,Comedy,36
+2569,3249,"Hand That Rocks the Cradle, The (1992)",1992,Thriller,124
+2570,3250,Alive (1993),1993,Drama,168
+2571,3251,Agnes of God (1985),1985,Drama|Mystery,131
+2572,3252,Scent of a Woman (1992),1992,Drama,353
+2573,3253,Wayne's World (1992),1992,Comedy,647
+2574,3254,Wayne's World 2 (1993),1993,Comedy,112
+2575,3255,"League of Their Own, A (1992)",1992,Comedy|Drama,666
+2576,3256,Patriot Games (1992),1992,Action|Thriller,690
+2577,3257,"Bodyguard, The (1992)",1992,Action|Drama|Romance|Thriller,162
+2578,3258,Death Becomes Her (1992),1992,Comedy,82
+2579,3259,Far and Away (1992),1992,Drama|Romance,185
+2580,3260,Howards End (1992),1992,Drama,298
+2581,3261,Singles (1992),1992,Comedy|Drama|Romance,214
+2582,3262,Twin Peaks: Fire Walk with Me (1992),1992,Drama|Mystery,59
+2583,3263,White Men Can't Jump (1992),1992,Comedy,251
+2584,3264,Buffy the Vampire Slayer (1992),1992,Comedy|Horror,179
+2585,3265,Hard-Boiled (Lashou shentan) (1992),1992,Action|Crime,251
+2586,3266,Man Bites Dog (C'est arrivé près de chez vous) (1992),1992,Action|Comedy|Crime|Drama,94
+2587,3267,"Mariachi, El (1992)",1992,Action|Thriller,289
+2588,3268,Stop! Or My Mom Will Shoot (1992),1992,Action|Comedy,13
+2589,3269,Forever Young (1992),1992,Adventure|Romance|Sci-Fi,178
+2590,3270,"Cutting Edge, The (1992)",1992,Drama,87
+2591,3271,Of Mice and Men (1992),1992,Drama,227
+2592,3272,Bad Lieutenant (1992),1992,Crime|Drama,73
+2593,3273,Scream 3 (2000),2000,Horror|Mystery|Thriller,139
+2594,3274,Single White Female (1992),1992,Action,140
+2595,3275,"Boondock Saints, The (1999)",1999,Action|Comedy,54
+2596,3276,Gun Shy (2000),2000,Comedy,11
+2597,3281,"Brandon Teena Story, The (1998)",1998,Documentary,36
+2598,3282,Different for Girls (1996),1996,Comedy,7
+2599,3283,Minnie and Moskowitz (1971),1971,Action,7
+2600,3284,They Might Be Giants (1971),1971,Comedy|Romance,29
+2601,3285,"Beach, The (2000)",2000,Adventure|Drama,96
+2602,3286,Snow Day (2000),2000,Comedy,16
+2603,3287,"Tigger Movie, The (2000)",2000,Animation|Children's,25
+2604,3289,Not One Less (Yi ge dou bu neng shao) (1999),1999,Drama,35
+2605,3296,To Sir with Love (1967),1967,Drama,129
+2606,3298,Boiler Room (2000),2000,Drama,299
+2607,3299,Hanging Up (2000),2000,Comedy|Drama,18
+2608,3300,Pitch Black (2000),2000,Action|Sci-Fi,253
+2609,3301,"Whole Nine Yards, The (2000)",2000,Comedy|Crime,273
+2610,3302,Beautiful People (1999),1999,Comedy,21
+2611,3304,Blue Collar (1978),1978,Crime|Drama,30
+2612,3306,"Circus, The (1928)",1928,Comedy,19
+2613,3307,City Lights (1931),1931,Comedy|Drama|Romance,235
+2614,3308,"Flamingo Kid, The (1984)",1984,Comedy|Drama,108
+2615,3309,"Dog's Life, A (1920)",1920,Comedy,15
+2616,3310,"Kid, The (1921)",1921,Action,42
+2617,3311,"Man from Laramie, The (1955)",1955,Western,22
+2618,3316,Reindeer Games (2000),2000,Action|Thriller,69
+2619,3317,Wonder Boys (2000),2000,Comedy|Drama,345
+2620,3318,Deterrence (1998),1998,Thriller,22
+2621,3319,Judy Berlin (1999),1999,Drama,7
+2622,3320,Mifune (Mifunes sidste sang) (1999),1999,Comedy|Romance,26
+2623,3324,Drowning Mona (2000),2000,Comedy,51
+2624,3325,"Next Best Thing, The (2000)",2000,Comedy|Drama,23
+2625,3326,What Planet Are You From? (2000),2000,Comedy|Sci-Fi,48
+2626,3327,Beyond the Mat (2000),2000,Documentary,78
+2627,3328,Ghost Dog: The Way of the Samurai (1999),1999,Crime|Drama,207
+2628,3329,"Year My Voice Broke, The (1987)",1987,Drama,20
+2629,3330,Splendor in the Grass (1961),1961,Drama,70
+2630,3333,"Killing of Sister George, The (1968)",1968,Drama,9
+2631,3334,Key Largo (1948),1948,Crime|Drama|Film-Noir|Thriller,357
+2632,3338,For All Mankind (1989),1989,Documentary,25
+2633,3339,Cross of Iron (1977),1977,War,25
+2634,3340,Bride of the Monster (1956),1956,Horror|Sci-Fi,26
+2635,3341,Born Yesterday (1950),1950,Comedy,134
+2636,3342,Birdy (1984),1984,Drama|War,145
+2637,3343,And God Created Woman (1988),1988,Comedy|Drama|Romance,5
+2638,3344,Blood Feast (1963),1963,Horror,5
+2639,3345,"Charlie, the Lonesome Cougar (1967)",1967,Adventure|Children's,8
+2640,3347,Never Cry Wolf (1983),1983,Drama,162
+2641,3349,"Perils of Pauline, The (1947)",1947,Comedy,13
+2642,3350,"Raisin in the Sun, A (1961)",1961,Drama,110
+2643,3351,Two Thousand Maniacs! (1964),1964,Horror,6
+2644,3354,Mission to Mars (2000),2000,Sci-Fi,159
+2645,3355,"Ninth Gate, The (2000)",2000,Thriller,80
+2646,3357,East-West (Est-ouest) (1999),1999,Drama|Romance,64
+2647,3358,Defending Your Life (1991),1991,Comedy|Romance,263
+2648,3359,Breaking Away (1979),1979,Drama,406
+2649,3360,Hoosiers (1986),1986,Drama,416
+2650,3361,Bull Durham (1988),1988,Comedy,730
+2651,3362,Dog Day Afternoon (1975),1975,Comedy|Crime|Drama,558
+2652,3363,American Graffiti (1973),1973,Comedy|Drama,734
+2653,3364,"Asphalt Jungle, The (1950)",1950,Crime|Film-Noir,106
+2654,3365,"Searchers, The (1956)",1956,Western,181
+2655,3366,Where Eagles Dare (1969),1969,Action|Adventure|War,177
+2656,3367,"Devil's Brigade, The (1968)",1968,War,15
+2657,3368,"Big Country, The (1958)",1958,Romance|Western,36
+2658,3370,Betrayed (1988),1988,Drama|Thriller,42
+2659,3371,Bound for Glory (1976),1976,Drama,30
+2660,3372,"Bridge at Remagen, The (1969)",1969,Action|War,30
+2661,3375,Destination Moon (1950),1950,Sci-Fi,30
+2662,3379,On the Beach (1959),1959,Drama,68
+2663,3384,"Taking of Pelham One Two Three, The (1974)",1974,Action,171
+2664,3385,Volunteers (1985),1985,Comedy,20
+2665,3386,JFK (1991),1991,Drama|Mystery,473
+2666,3387,Who's Harry Crumb? (1989),1989,Comedy,35
+2667,3388,Harry and the Hendersons (1987),1987,Comedy,56
+2668,3389,Let's Get Harry (1986),1986,Action|Adventure,8
+2669,3391,Who's That Girl? (1987),1987,Comedy,10
+2670,3392,She-Devil (1989),1989,Comedy,13
+2671,3393,Date with an Angel (1987),1987,Comedy|Fantasy,7
+2672,3394,Blind Date (1987),1987,Comedy|Romance,41
+2673,3395,Nadine (1987),1987,Comedy,10
+2674,3396,"Muppet Movie, The (1979)",1979,Children's|Comedy,496
+2675,3397,"Great Muppet Caper, The (1981)",1981,Children's|Comedy,226
+2676,3398,"Muppets Take Manhattan, The (1984)",1984,Children's|Comedy,186
+2677,3399,Sesame Street Presents Follow That Bird (1985),1985,Children's|Comedy,32
+2678,3400,We're Back! A Dinosaur's Story (1993),1993,Animation|Children's,6
+2679,3401,Baby... Secret of the Lost Legend (1985),1985,Adventure|Sci-Fi,6
+2680,3402,Turtle Diary (1985),1985,Drama,10
+2681,3403,Raise the Titanic (1980),1980,Drama|Thriller,6
+2682,3404,Titanic (1953),1953,Action|Drama,113
+2683,3405,"Night to Remember, A (1958)",1958,Action|Drama,96
+2684,3406,Captain Horatio Hornblower (1951),1951,Action|Adventure|War,69
+2685,3408,Erin Brockovich (2000),2000,Drama,903
+2686,3409,Final Destination (2000),2000,Drama|Thriller,197
+2687,3410,Soft Fruit (1999),1999,Comedy|Drama,7
+2688,3412,"Bear, The (1988)",1988,Adventure,79
+2689,3414,Love Is a Many-Splendored Thing (1955),1955,Romance,17
+2690,3415,"Mirror, The (Zerkalo) (1975)",1975,Drama,16
+2691,3416,"Trial, The (Le Procès) (1963)",1963,Drama,37
+2692,3417,"Crimson Pirate, The (1952)",1952,Adventure|Comedy|Sci-Fi,39
+2693,3418,Thelma & Louise (1991),1991,Action|Drama,860
+2694,3419,Something for Everyone (1970),1970,Comedy|Crime,6
+2695,3420,...And Justice for All (1979),1979,Drama|Thriller,117
+2696,3421,Animal House (1978),1978,Comedy,899
+2697,3422,She's Gotta Have It (1986),1986,Comedy|Romance,95
+2698,3423,School Daze (1988),1988,Drama,23
+2699,3424,Do the Right Thing (1989),1989,Comedy|Drama,526
+2700,3425,Mo' Better Blues (1990),1990,Drama,29
+2701,3426,Jungle Fever (1991),1991,Drama|Romance,87
+2702,3427,Coogan's Bluff (1968),1968,Crime,31
+2703,3428,"Champ, The (1979)",1979,Drama,15
+2704,3429,Creature Comforts (1990),1990,Animation|Comedy,228
+2705,3430,Death Wish (1974),1974,Action|Drama,102
+2706,3431,Death Wish II (1982),1982,Action|Drama,19
+2707,3432,Death Wish 3 (1985),1985,Action|Drama,12
+2708,3433,Death Wish 4: The Crackdown (1987),1987,Action|Drama,11
+2709,3434,Death Wish V: The Face of Death (1994),1994,Action|Drama,10
+2710,3435,Double Indemnity (1944),1944,Crime|Film-Noir,486
+2711,3436,Dying Young (1991),1991,Drama|Romance,28
+2712,3438,Teenage Mutant Ninja Turtles (1990),1990,Action|Children's|Fantasy,115
+2713,3439,Teenage Mutant Ninja Turtles II: The Secret of the Ooze (1991),1991,Action|Children's|Fantasy,24
+2714,3440,Teenage Mutant Ninja Turtles III (1993),1993,Action|Children's|Fantasy,15
+2715,3441,Red Dawn (1984),1984,Action|War,216
+2716,3444,Bloodsport (1988),1988,Action,97
+2717,3445,Eyes of Laura Mars (1978),1978,Mystery|Thriller,49
+2718,3446,Funny Bones (1995),1995,Comedy,21
+2719,3447,"Good Earth, The (1937)",1937,Drama,46
+2720,3448,"Good Morning, Vietnam (1987)",1987,Comedy|Drama|War,684
+2721,3449,"Good Mother, The (1988)",1988,Drama,9
+2722,3450,Grumpy Old Men (1993),1993,Comedy,389
+2723,3451,Guess Who's Coming to Dinner (1967),1967,Comedy|Drama,243
+2724,3452,Romeo Must Die (2000),2000,Action|Romance,111
+2725,3453,Here on Earth (2000),2000,Drama|Romance,17
+2726,3454,Whatever It Takes (2000),2000,Comedy|Romance,11
+2727,3456,"Color of Paradise, The (Rang-e Khoda) (1999)",1999,Drama,46
+2728,3457,Waking the Dead (1999),1999,Drama,49
+2729,3459,Gothic (1986),1986,Drama|Horror,17
+2730,3461,Lord of the Flies (1963),1963,Adventure|Drama|Thriller,209
+2731,3462,Modern Times (1936),1936,Comedy,242
+2732,3464,Solar Crisis (1993),1993,Sci-Fi|Thriller,4
+2733,3466,Heart and Souls (1993),1993,Comedy|Fantasy,118
+2734,3467,Hud (1963),1963,Drama|Western,212
+2735,3468,"Hustler, The (1961)",1961,Drama,376
+2736,3469,Inherit the Wind (1960),1960,Drama,225
+2737,3470,Dersu Uzala (1974),1974,Adventure|Drama,78
+2738,3471,Close Encounters of the Third Kind (1977),1977,Drama|Sci-Fi,1054
+2739,3473,Jonah Who Will Be 25 in the Year 2000 (1976),1976,Comedy,12
+2740,3474,Retroactive (1997),1997,Sci-Fi|Thriller,7
+2741,3475,"Place in the Sun, A (1951)",1951,Drama|Romance,98
+2742,3476,Jacob's Ladder (1990),1990,Horror|Mystery|Thriller,376
+2743,3477,Empire Records (1995),1995,Comedy|Drama,101
+2744,3478,"Bamba, La (1987)",1987,Drama,113
+2745,3479,Ladyhawke (1985),1985,Adventure|Fantasy|Romance,319
+2746,3480,Lucas (1986),1986,Drama,90
+2747,3481,High Fidelity (2000),2000,Comedy,964
+2748,3483,"Road to El Dorado, The (2000)",2000,Animation|Children's,60
+2749,3484,"Skulls, The (2000)",2000,Thriller,81
+2750,3486,Devil Girl From Mars (1954),1954,Sci-Fi,5
+2751,3487,"Dorado, El (1967)",1967,Western,44
+2752,3489,Hook (1991),1991,Adventure|Fantasy,230
+2753,3491,My Chauffeur (1986),1986,Comedy,18
+2754,3492,"Son of the Sheik, The (1926)",1926,Adventure,9
+2755,3494,True Grit (1969),1969,Adventure|Western,193
+2756,3495,Roadside Prophets (1992),1992,Comedy|Drama,8
+2757,3496,Madame Sousatzka (1988),1988,Drama,20
+2758,3497,Max Dugan Returns (1983),1983,Comedy,29
+2759,3498,Midnight Express (1978),1978,Drama,219
+2760,3499,Misery (1990),1990,Horror,595
+2761,3500,Mr. Saturday Night (1992),1992,Comedy|Drama,39
+2762,3501,Murphy's Romance (1985),1985,Comedy|Romance,141
+2763,3502,My Life (1993),1993,Drama,44
+2764,3503,Solaris (Solyaris) (1972),1972,Drama|Sci-Fi,74
+2765,3504,Network (1976),1976,Comedy|Drama,497
+2766,3505,No Way Out (1987),1987,Thriller,246
+2767,3506,North Dallas Forty (1979),1979,Comedy|Drama,72
+2768,3507,"Odd Couple, The (1968)",1968,Comedy,288
+2769,3508,"Outlaw Josey Wales, The (1976)",1976,Western,268
+2770,3509,Black and White (1999),1999,Drama,25
+2771,3510,Frequency (2000),2000,Drama|Thriller,513
+2772,3511,Ready to Rumble (2000),2000,Comedy,13
+2773,3512,Return to Me (2000),2000,Drama|Romance,267
+2774,3513,Rules of Engagement (2000),2000,Drama|Thriller,173
+2775,3514,Joe Gould's Secret (2000),2000,Drama,25
+2776,3515,Me Myself I (2000),2000,Comedy,81
+2777,3516,"Bell, Book and Candle (1958)",1958,Comedy|Romance,149
+2778,3518,"End of Violence, The (1997)",1997,Drama|Thriller,15
+2779,3519,Force 10 from Navarone (1978),1978,Action|War,90
+2780,3520,How to Stuff a Wild Bikini (1965),1965,Comedy,8
+2781,3521,Mystery Train (1989),1989,Comedy|Crime|Drama,138
+2782,3524,Arthur (1981),1981,Comedy|Romance,259
+2783,3525,Bachelor Party (1984),1984,Comedy,126
+2784,3526,Parenthood (1989),1989,Comedy|Drama,532
+2785,3527,Predator (1987),1987,Action|Sci-Fi|Thriller,753
+2786,3528,"Prince of Tides, The (1991)",1991,Drama|Romance,127
+2787,3529,"Postman Always Rings Twice, The (1981)",1981,Crime|Thriller,76
+2788,3531,All the Vermeers in New York (1990),1990,Comedy|Drama|Romance,9
+2789,3532,Freedom for Us (À nous la liberté ) (1931),1931,Comedy,14
+2790,3534,28 Days (2000),2000,Comedy,158
+2791,3535,American Psycho (2000),2000,Comedy|Horror|Thriller,277
+2792,3536,Keeping the Faith (2000),2000,Comedy|Romance,308
+2793,3537,Where the Money Is (2000),2000,Comedy|Drama,13
+2794,3538,East is East (1999),1999,Comedy,105
+2795,3539,"Filth and the Fury, The (2000)",2000,Documentary,24
+2796,3540,Passion of Mind (1999),1999,Romance|Thriller,10
+2797,3543,Diner (1982),1982,Comedy|Drama,596
+2798,3544,Shakes the Clown (1991),1991,Comedy,36
+2799,3545,Cabaret (1972),1972,Musical|War,305
+2800,3546,What Ever Happened to Baby Jane? (1962),1962,Drama|Thriller,140
+2801,3547,Prick Up Your Ears (1987),1987,Drama,52
+2802,3548,Auntie Mame (1958),1958,Comedy|Drama,177
+2803,3549,Guys and Dolls (1955),1955,Musical,173
+2804,3550,"Hunger, The (1983)",1983,Horror,70
+2805,3551,Marathon Man (1976),1976,Thriller,298
+2806,3552,Caddyshack (1980),1980,Comedy,648
+2807,3553,Gossip (2000),2000,Drama|Thriller,15
+2808,3554,Love and Basketball (2000),2000,Drama|Romance,67
+2809,3555,U-571 (2000),2000,Action|Thriller,471
+2810,3556,"Virgin Suicides, The (1999)",1999,Comedy|Drama,180
+2811,3557,Jennifer 8 (1992),1992,Thriller,26
+2812,3559,Limelight (1952),1952,Drama,20
+2813,3562,Committed (2000),2000,Comedy|Drama,8
+2814,3565,Where the Heart Is (2000),2000,Comedy|Drama,109
+2815,3566,"Big Kahuna, The (2000)",2000,Comedy|Drama,143
+2816,3567,Bossa Nova (1999),1999,Comedy,16
+2817,3568,Smiling Fish and Goat on Fire (1999),1999,Drama,12
+2818,3569,"Idiots, The (Idioterne) (1998)",1998,Comedy|Drama,17
+2819,3570,"Last September, The (1999)",1999,Drama,4
+2820,3571,Time Code (2000),2000,Drama,64
+2821,3576,"Hidden, The (1987)",1987,Action|Horror|Sci-Fi,174
+2822,3577,Two Moon Juction (1988),1988,Drama,12
+2823,3578,Gladiator (2000),2000,Action|Drama,1426
+2824,3579,I Dreamed of Africa (2000),2000,Drama,8
+2825,3580,Up at the Villa (2000),2000,Drama,9
+2826,3584,Breathless (1983),1983,Action|Drama|Romance|Thriller,25
+2827,3585,"Great Locomotive Chase, The (1956)",1956,Adventure|War,11
+2828,3586,"Idolmaker, The (1980)",1980,Drama,15
+2829,3587,Inferno (1980),1980,Horror,9
+2830,3588,"King of Marvin Gardens, The (1972)",1972,Crime|Drama,23
+2831,3590,"Lords of Flatbush, The (1974)",1974,Comedy,18
+2832,3591,Mr. Mom (1983),1983,Comedy|Drama,292
+2833,3593,Battlefield Earth (2000),2000,Action|Sci-Fi,18
+2834,3594,Center Stage (2000),2000,Drama,74
+2835,3596,Screwed (2000),2000,Comedy,16
+2836,3597,Whipped (2000),2000,Comedy,11
+2837,3598,Hamlet (2000),2000,Drama,90
+2838,3599,Anchors Aweigh (1945),1945,Comedy|Musical,54
+2839,3600,Blue Hawaii (1961),1961,Comedy|Musical,25
+2840,3602,G. I. Blues (1960),1960,Musical,13
+2841,3604,Gypsy (1962),1962,Musical,69
+2842,3605,King Creole (1958),1958,Drama|Musical,18
+2843,3606,On the Town (1949),1949,Musical,121
+2844,3608,Pee-wee's Big Adventure (1985),1985,Comedy,446
+2845,3611,Saludos Amigos (1943),1943,Animation|Children's|Comedy,6
+2846,3612,"Slipper and the Rose, The (1976)",1976,Adventure|Musical|Romance,17
+2847,3613,Things Change (1988),1988,Comedy,66
+2848,3614,Honeymoon in Vegas (1992),1992,Comedy|Romance,197
+2849,3615,Dinosaur (2000),2000,Animation|Children's,135
+2850,3616,Loser (2000),2000,Comedy|Romance,22
+2851,3617,Road Trip (2000),2000,Comedy,185
+2852,3618,Small Time Crooks (2000),2000,Comedy,181
+2853,3619,"Hollywood Knights, The (1980)",1980,Comedy,33
+2854,3620,"Myth of Fingerprints, The (1997)",1997,Comedy|Drama,16
+2855,3622,"Twelve Chairs, The (1970)",1970,Comedy,55
+2856,3623,Mission: Impossible 2 (2000),2000,Action|Thriller,544
+2857,3624,Shanghai Noon (2000),2000,Action,479
+2858,3625,Better Living Through Circuitry (1999),1999,Documentary,11
+2859,3626,8 1/2 Women (1999),1999,Comedy,14
+2860,3627,Carnival of Souls (1962),1962,Horror|Thriller,62
+2861,3628,Flying Tigers (1942),1942,Action|Drama|War,51
+2862,3629,"Gold Rush, The (1925)",1925,Comedy,220
+2863,3632,Monsieur Verdoux (1947),1947,Comedy,27
+2864,3633,On Her Majesty's Secret Service (1969),1969,Action,171
+2865,3634,Seven Days in May (1964),1964,Thriller,139
+2866,3635,"Spy Who Loved Me, The (1977)",1977,Action,266
+2867,3637,Vagabond (Sans toit ni loi) (1985),1985,Drama,14
+2868,3638,Moonraker (1979),1979,Action|Romance|Sci-Fi,253
+2869,3639,"Man with the Golden Gun, The (1974)",1974,Action,259
+2870,3640,"King in New York, A (1957)",1957,Comedy|Drama,5
+2871,3643,"Fighting Seabees, The (1944)",1944,Action|Drama|War,46
+2872,3644,Dark Command (1940),1940,Western,7
+2873,3645,Cleo From 5 to 7 (Cléo de 5 à 7) (1962),1962,Drama,11
+2874,3646,Big Momma's House (2000),2000,Comedy,33
+2875,3649,American Gigolo (1980),1980,Drama,102
+2876,3653,"Endless Summer, The (1966)",1966,Documentary,94
+2877,3654,"Guns of Navarone, The (1961)",1961,Action|Drama|War,382
+2878,3655,Blow-Out (La Grande Bouffe) (1973),1973,Drama,34
+2879,3658,Quatermass and the Pit (1967),1967,Sci-Fi,43
+2880,3659,Quatermass II (1957),1957,Sci-Fi|Thriller,19
+2881,3660,Puppet Master (1989),1989,Horror|Sci-Fi|Thriller,48
+2882,3661,Puppet Master II (1990),1990,Horror|Sci-Fi|Thriller,14
+2883,3662,Puppet Master III: Toulon's Revenge (1991),1991,Horror|Sci-Fi|Thriller,13
+2884,3663,Puppet Master 4 (1993),1993,Horror|Sci-Fi|Thriller,4
+2885,3668,Romeo and Juliet (1968),1968,Drama|Romance,239
+2886,3669,Stay Tuned (1992),1992,Comedy,7
+2887,3670,"Story of G.I. Joe, The (1945)",1945,War,13
+2888,3671,Blazing Saddles (1974),1974,Comedy|Western,821
+2889,3672,Benji (1974),1974,Adventure|Children's,44
+2890,3673,Benji the Hunted (1987),1987,Adventure|Children's,6
+2891,3674,For the Love of Benji (1977),1977,Adventure|Children's,9
+2892,3675,White Christmas (1954),1954,Musical,179
+2893,3676,Eraserhead (1977),1977,Drama|Horror,103
+2894,3677,Baraka (1992),1992,Documentary,33
+2895,3678,"Man with the Golden Arm, The (1955)",1955,Drama,59
+2896,3679,"Decline of Western Civilization, The (1981)",1981,Documentary,51
+2897,3680,"Decline of Western Civilization Part II: The Metal Years, The (1988)",1988,Documentary,32
+2898,3681,For a Few Dollars More (1965),1965,Western,239
+2899,3682,Magnum Force (1973),1973,Western,129
+2900,3683,Blood Simple (1984),1984,Drama|Film-Noir,521
+2901,3684,"Fabulous Baker Boys, The (1989)",1989,Drama|Romance,162
+2902,3685,Prizzi's Honor (1985),1985,Comedy|Drama|Romance,301
+2903,3686,Flatliners (1990),1990,Thriller,166
+2904,3688,Porky's (1981),1981,Comedy,83
+2905,3689,Porky's II: The Next Day (1983),1983,Comedy,12
+2906,3690,Porky's Revenge (1985),1985,Comedy,13
+2907,3691,Private School (1983),1983,Comedy,6
+2908,3692,Class of Nuke 'Em High (1986),1986,Comedy|Horror,8
+2909,3693,"Toxic Avenger, The (1985)",1985,Comedy|Horror,44
+2910,3694,"Toxic Avenger, Part II, The (1989)",1989,Comedy|Horror,6
+2911,3695,"Toxic Avenger Part III: The Last Temptation of Toxie, The (1989)",1989,Comedy|Horror,5
+2912,3696,Night of the Creeps (1986),1986,Comedy|Horror|Sci-Fi,17
+2913,3697,Predator 2 (1990),1990,Action|Sci-Fi|Thriller,163
+2914,3698,"Running Man, The (1987)",1987,Action|Adventure|Sci-Fi,272
+2915,3699,Starman (1984),1984,Adventure|Drama|Romance|Sci-Fi,436
+2916,3700,"Brother from Another Planet, The (1984)",1984,Drama|Sci-Fi,138
+2917,3701,Alien Nation (1988),1988,Crime|Drama|Sci-Fi,191
+2918,3702,Mad Max (1979),1979,Action|Sci-Fi,637
+2919,3703,Mad Max 2 (a.k.a. The Road Warrior) (1981),1981,Action|Sci-Fi,619
+2920,3704,Mad Max Beyond Thunderdome (1985),1985,Action|Sci-Fi,259
+2921,3705,Bird on a Wire (1990),1990,Action|Adventure|Romance|Thriller,55
+2922,3706,Angel Heart (1987),1987,Film-Noir|Mystery|Thriller,208
+2923,3707,Nine 1/2 Weeks (1986),1986,Drama,87
+2924,3708,Firestarter (1984),1984,Horror|Thriller,80
+2925,3709,Sleepwalkers (1992),1992,Horror,12
+2926,3710,Action Jackson (1988),1988,Action|Comedy,12
+2927,3711,Sarafina! (1992),1992,Drama,15
+2928,3712,Soapdish (1991),1991,Comedy,141
+2929,3713,"Long Walk Home, The (1990)",1990,Drama,51
+2930,3714,Clara's Heart (1988),1988,Drama,24
+2931,3715,Burglar (1987),1987,Comedy,16
+2932,3716,Fatal Beauty (1987),1987,Action|Crime,8
+2933,3717,Gone in 60 Seconds (2000),2000,Action|Crime,200
+2934,3718,American Pimp (1999),1999,Documentary,28
+2935,3719,Love's Labour's Lost (2000),2000,Comedy|Romance,16
+2936,3720,Sunshine (1999),1999,Drama,53
+2937,3723,Hamlet (1990),1990,Drama,167
+2938,3724,Coming Home (1978),1978,Drama|War,119
+2939,3725,American Pop (1981),1981,Animation|Musical,41
+2940,3726,Assault on Precinct 13 (1976),1976,Action|Thriller,52
+2941,3727,Near Dark (1987),1987,Comedy|Horror,99
+2942,3728,One False Move (1991),1991,Thriller,112
+2943,3729,Shaft (1971),1971,Action|Crime,104
+2944,3730,"Conversation, The (1974)",1974,Drama|Mystery,367
+2945,3731,Cutter's Way (1981),1981,Drama|Thriller,20
+2946,3732,"Fury, The (1978)",1978,Horror,21
+2947,3733,"Paper Chase, The (1973)",1973,Drama,201
+2948,3734,Prince of the City (1981),1981,Drama,28
+2949,3735,Serpico (1973),1973,Crime|Drama,363
+2950,3736,"Big Carnival, The (1951)",1951,Drama,28
+2951,3737,Lonely Are the Brave (1962),1962,Drama|Western,36
+2952,3738,"Sugarland Express, The (1974)",1974,Drama,37
+2953,3739,Trouble in Paradise (1932),1932,Comedy|Romance,27
+2954,3740,Big Trouble in Little China (1986),1986,Action|Comedy,292
+2955,3741,Badlands (1973),1973,Crime|Drama,182
+2956,3742,"Battleship Potemkin, The (Bronenosets Potyomkin) (1925)",1925,Drama|War,162
+2957,3743,Boys and Girls (2000),2000,Comedy|Romance,14
+2958,3744,Shaft (2000),2000,Action|Crime,167
+2959,3745,Titan A.E. (2000),2000,Adventure|Animation|Sci-Fi,250
+2960,3746,Butterfly (La Lengua de las Mariposas) (2000),2000,Drama|War,40
+2961,3747,Jesus' Son (1999),1999,Drama,91
+2962,3749,Time Regained (Le Temps Retrouvé) (1999),1999,Drama,8
+2963,3751,Chicken Run (2000),2000,Animation|Children's|Comedy,904
+2964,3752,"Me, Myself and Irene (2000)",2000,Comedy,194
+2965,3753,"Patriot, The (2000)",2000,Action|Drama|War,755
+2966,3754,"Adventures of Rocky and Bullwinkle, The (2000)",2000,Animation|Children's|Comedy,47
+2967,3755,"Perfect Storm, The (2000)",2000,Action|Adventure|Thriller,433
+2968,3756,"Golden Bowl, The (2000)",2000,Drama,9
+2969,3758,Communion (1989),1989,Drama|Sci-Fi|Thriller,31
+2970,3759,Fun and Fancy Free (1947),1947,Animation|Children's|Musical,13
+2971,3760,"Kentucky Fried Movie, The (1977)",1977,Comedy,159
+2972,3761,"Blood In, Blood Out (a.k.a. Bound by Honor) (1993)",1993,Crime|Drama,7
+2973,3763,F/X (1986),1986,Action|Crime|Thriller,383
+2974,3764,F/X 2 (1992),1992,Action|Crime|Thriller,40
+2975,3765,"Hot Spot, The (1990)",1990,Drama|Romance,13
+2976,3766,Missing in Action (1984),1984,Action|War,36
+2977,3767,Missing in Action 2: The Beginning (1985),1985,Action|War,9
+2978,3768,Braddock: Missing in Action III (1988),1988,Action|War,8
+2979,3769,Thunderbolt and Lightfoot (1974),1974,Action,88
+2980,3770,Dreamscape (1984),1984,Adventure|Crime|Sci-Fi|Thriller,169
+2981,3771,"Golden Voyage of Sinbad, The (1974)",1974,Action|Adventure,66
+2982,3773,House Party (1990),1990,Comedy,37
+2983,3775,Make Mine Music (1946),1946,Animation|Children's|Musical,9
+2984,3776,Melody Time (1948),1948,Animation|Children's|Musical,12
+2985,3780,Rocketship X-M (1950),1950,Sci-Fi,16
+2986,3781,Shaft in Africa (1973),1973,Action|Crime,8
+2987,3782,Shaft's Big Score! (1972),1972,Action|Crime,9
+2988,3783,Croupier (1998),1998,Crime|Drama,183
+2989,3784,"Kid, The (2000)",2000,Comedy,69
+2990,3785,Scary Movie (2000),2000,Comedy|Horror,206
+2991,3786,But I'm a Cheerleader (1999),1999,Comedy,75
+2992,3787,Shower (Xizhao) (1999),1999,Comedy,44
+2993,3788,Blowup (1966),1966,Drama|Mystery,160
+2994,3789,"Pawnbroker, The (1965)",1965,Drama,123
+2995,3790,Groove (2000),2000,Drama,25
+2996,3791,Footloose (1984),1984,Drama,131
+2997,3792,Duel in the Sun (1946),1946,Western,42
+2998,3793,X-Men (2000),2000,Action|Sci-Fi,982
+2999,3794,Chuck & Buck (2000),2000,Comedy|Drama,58
+3000,3795,"Five Senses, The (1999)",1999,Drama,33
+3001,3796,"Wisdom of Crocodiles, The (a.k.a. Immortality) (2000)",2000,Romance|Thriller,8
+3002,3798,What Lies Beneath (2000),2000,Thriller,209
+3003,3799,Pokémon the Movie 2000 (2000),2000,Animation|Children's,6
+3004,3801,Anatomy of a Murder (1959),1959,Drama|Mystery,166
+3005,3802,Freejack (1992),1992,Action|Sci-Fi,41
+3006,3803,Greaser's Palace (1972),1972,Drama,5
+3007,3804,H.O.T.S. (1979),1979,Comedy,10
+3008,3805,Knightriders (1981),1981,Action|Adventure|Drama,8
+3009,3806,MacKenna's Gold (1969),1969,Western,22
+3010,3807,Sinbad and the Eye of the Tiger (1977),1977,Action|Adventure,46
+3011,3808,Two Women (La Ciociara) (1961),1961,Drama|War,32
+3012,3809,What About Bob? (1991),1991,Comedy,390
+3013,3810,White Sands (1992),1992,Drama|Thriller,25
+3014,3811,Breaker Morant (1980),1980,Drama|War,280
+3015,3812,Everything You Always Wanted to Know About Sex (1972),1972,Comedy,146
+3016,3813,Interiors (1978),1978,Drama,29
+3017,3814,Love and Death (1975),1975,Comedy,163
+3018,3816,"Official Story, The (La Historia Oficial) (1985)",1985,Drama,25
+3019,3817,"Other Side of Sunday, The (Søndagsengler) (1996)",1996,Comedy|Drama,7
+3020,3819,Tampopo (1986),1986,Comedy,188
+3021,3821,Nutty Professor II: The Klumps (2000),2000,Comedy,57
+3022,3822,"Girl on the Bridge, The (La Fille sur le Pont) (1999)",1999,Drama|Romance,46
+3023,3823,Wonderland (1999),1999,Drama,37
+3024,3824,Autumn in New York (2000),2000,Drama|Romance,10
+3025,3825,Coyote Ugly (2000),2000,Drama,52
+3026,3826,Hollow Man (2000),2000,Horror|Sci-Fi|Thriller,68
+3027,3827,Space Cowboys (2000),2000,Action|Sci-Fi,220
+3028,3830,Psycho Beach Party (2000),2000,Comedy|Horror|Thriller,7
+3029,3831,Saving Grace (2000),2000,Comedy,108
+3030,3832,"Black Sabbath (Tre Volti Della Paura, I) (1963)",1963,Horror,8
+3031,3833,"Brain That Wouldn't Die, The (1962)",1962,Horror|Sci-Fi,11
+3032,3834,Bronco Billy (1980),1980,Adventure|Drama|Romance,36
+3033,3835,"Crush, The (1993)",1993,Thriller,38
+3034,3836,Kelly's Heroes (1970),1970,Action|Comedy|War,267
+3035,3837,Phantasm II (1988),1988,Horror,26
+3036,3838,Phantasm III: Lord of the Dead (1994),1994,Horror,7
+3037,3839,Phantasm IV: Oblivion (1998),1998,Horror,12
+3038,3840,Pumpkinhead (1988),1988,Horror,20
+3039,3841,Air America (1990),1990,Action|Comedy,60
+3040,3843,Sleepaway Camp (1983),1983,Horror,6
+3041,3844,Steel Magnolias (1989),1989,Drama,222
+3042,3845,And God Created Woman (Et Dieu&#8230;Créa la Femme) (1956),1956,Drama,13
+3043,3846,Easy Money (1983),1983,Comedy,51
+3044,3847,"Ilsa, She Wolf of the SS (1974)",1974,Horror,10
+3045,3848,Silent Fall (1994),1994,Drama|Thriller,8
+3046,3849,"Spiral Staircase, The (1946)",1946,Thriller,33
+3047,3851,I'm the One That I Want (2000),2000,Comedy,26
+3048,3852,"Tao of Steve, The (2000)",2000,Comedy,119
+3049,3853,"Tic Code, The (1998)",1998,Drama,7
+3050,3854,Aimée & Jaguar (1999),1999,Drama|Romance,13
+3051,3855,"Affair of Love, An (Une Liaison Pornographique) (1999)",1999,Drama|Romance,24
+3052,3857,Bless the Child (2000),2000,Thriller,19
+3053,3858,Cecil B. Demented (2000),2000,Comedy,27
+3054,3859,"Eyes of Tammy Faye, The (2000)",2000,Documentary,60
+3055,3860,"Opportunists, The (1999)",1999,Crime,6
+3056,3861,"Replacements, The (2000)",2000,Comedy,90
+3057,3862,About Adam (2000),2000,Comedy,9
+3058,3863,"Cell, The (2000)",2000,Sci-Fi|Thriller,274
+3059,3864,Godzilla 2000 (Gojira ni-sen mireniamu) (1999),1999,Action|Adventure|Sci-Fi,37
+3060,3865,"Original Kings of Comedy, The (2000)",2000,Comedy|Documentary,64
+3061,3867,All the Rage (a.k.a. It's the Rage) (1999),1999,Drama,5
+3062,3868,"Naked Gun: From the Files of Police Squad!, The (1988)",1988,Comedy,427
+3063,3869,"Naked Gun 2 1/2: The Smell of Fear, The (1991)",1991,Comedy,151
+3064,3870,Our Town (1940),1940,Drama,29
+3065,3871,Shane (1953),1953,Drama|Western,193
+3066,3872,"Suddenly, Last Summer (1959)",1959,Drama,69
+3067,3873,Cat Ballou (1965),1965,Comedy|Western,166
+3068,3874,"Couch in New York, A (1996)",1996,Comedy|Romance,9
+3069,3877,Supergirl (1984),1984,Action|Adventure|Fantasy,14
+3070,3878,X: The Unknown (1956),1956,Sci-Fi,4
+3071,3879,"Art of War, The (2000)",2000,Action,34
+3072,3880,"Ballad of Ramblin' Jack, The (2000)",2000,Documentary,10
+3073,3882,Bring It On (2000),2000,Comedy,104
+3074,3884,"Crew, The (2000)",2000,Comedy,4
+3075,3885,Love & Sex (2000),2000,Comedy|Romance,13
+3076,3886,Steal This Movie! (2000),2000,Drama,15
+3077,3889,Highlander: Endgame (2000),2000,Action|Adventure|Fantasy,22
+3078,3893,Nurse Betty (2000),2000,Comedy|Thriller,302
+3079,3894,Solas (1999),1999,Drama,10
+3080,3895,"Watcher, The (2000)",2000,Crime|Thriller,9
+3081,3896,"Way of the Gun, The (2000)",2000,Crime|Thriller,87
+3082,3897,Almost Famous (2000),2000,Comedy|Drama,798
+3083,3898,Bait (2000),2000,Action|Comedy,9
+3084,3900,Crime and Punishment in Suburbia (2000),2000,Comedy|Drama,11
+3085,3901,Duets (2000),2000,Comedy|Drama,23
+3086,3902,Goya in Bordeaux (Goya en Bodeos) (1999),1999,Drama,7
+3087,3903,Urbania (2000),2000,Drama,25
+3088,3906,Under Suspicion (2000),2000,Crime,9
+3089,3908,Urban Legends: Final Cut (2000),2000,Horror,12
+3090,3909,Woman on Top (2000),2000,Comedy|Romance,14
+3091,3910,Dancer in the Dark (2000),2000,Drama|Musical,120
+3092,3911,Best in Show (2000),2000,Comedy,477
+3093,3912,Beautiful (2000),2000,Comedy|Drama,6
+3094,3913,Barenaked in America (1999),1999,Documentary,13
+3095,3914,"Broken Hearts Club, The (2000)",2000,Drama,35
+3096,3915,Girlfight (2000),2000,Drama,60
+3097,3916,Remember the Titans (2000),2000,Drama,300
+3098,3917,Hellraiser (1987),1987,Horror,121
+3099,3918,Hellbound: Hellraiser II (1988),1988,Horror,49
+3100,3919,Hellraiser III: Hell on Earth (1992),1992,Horror,9
+3101,3920,"Faraway, So Close (In Weiter Ferne, So Nah!) (1993)",1993,Drama|Fantasy,38
+3102,3921,Beach Party (1963),1963,Comedy,11
+3103,3922,Bikini Beach (1964),1964,Comedy,8
+3104,3923,Return of the Fly (1959),1959,Horror|Sci-Fi,17
+3105,3924,Pajama Party (1964),1964,Comedy,8
+3106,3925,Stranger Than Paradise (1984),1984,Comedy,85
+3107,3926,Voyage to the Bottom of the Sea (1961),1961,Adventure|Sci-Fi,73
+3108,3927,Fantastic Voyage (1966),1966,Adventure|Sci-Fi,185
+3109,3928,Abbott and Costello Meet Frankenstein (1948),1948,Comedy|Horror,104
+3110,3929,"Bank Dick, The (1940)",1940,Comedy,107
+3111,3930,"Creature From the Black Lagoon, The (1954)",1954,Horror,100
+3112,3932,"Invisible Man, The (1933)",1933,Horror|Sci-Fi,147
+3113,3934,Kronos (1957),1957,Sci-Fi,11
+3114,3935,Kronos (1973),1973,Horror,7
+3115,3936,"Phantom of the Opera, The (1943)",1943,Drama|Thriller,70
+3116,3937,Runaway (1984),1984,Sci-Fi|Thriller,31
+3117,3943,Bamboozled (2000),2000,Comedy,40
+3118,3946,Get Carter (2000),2000,Action|Drama|Thriller,12
+3119,3947,Get Carter (1971),1971,Thriller,29
+3120,3948,Meet the Parents (2000),2000,Comedy,482
+3121,3949,Requiem for a Dream (2000),2000,Drama,217
+3122,3950,Tigerland (2000),2000,Drama,30
+3123,3951,Two Family House (2000),2000,Drama,25
+3124,3952,"Contender, The (2000)",2000,Drama|Thriller,242

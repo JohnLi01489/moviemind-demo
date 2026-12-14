@@ -1,0 +1,32 @@
+{
+  "n_users": 6034,
+  "n_items": 3125,
+  "n_train": 562308,
+  "n_val": 6034,
+  "n_test": 6034,
+  "density": 0.029820775604905536,
+  "rating_threshold": 4,
+  "min_user_positives": 5,
+  "min_item_positives": 5,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Animation",
+    "Children's",
+    "Comedy",
+    "Crime",
+    "Documentary",
+    "Drama",
+    "Fantasy",
+    "Film-Noir",
+    "Horror",
+    "Musical",
+    "Mystery",
+    "Romance",
+    "Sci-Fi",
+    "Thriller",
+    "War",
+    "Western"
+  ],
+  "split": "leave_one_out_time"
+}
